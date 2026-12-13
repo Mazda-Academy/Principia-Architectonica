@@ -18,7 +18,7 @@ The ground updates itself, so additions to Principia Architectonica are admitted
 - **Necessity.** Nothing enters unless it does work nothing already within the work does.
 - **Structural-only.** The work admits definitions, distinctions, derivations, and predictions. Illustrations, applications, interpretations, and rhetoric belong outside it.
 - **Perenniality.** Nothing enters that would expire with current events, school polemics, or fashion.
-- **Defeat conditions.** A claim must state what would remove it.
+- **Examination.** Each claim states what would remove it at its own level: structures by a leaner structure doing their work, events by their non-occurrence, observations by contrary observation.
 - **No legislation.** The work examines structure and does not prescribe verdicts or what must be done.
 - **Derivation closure.** An addition must show its relation to an axiom, invariant, or established result within the work.
 - **Terminological discipline.** No necessary term is admitted twice; terms are defined once and used uniformly.

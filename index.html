@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Principia Architectonica</title>
+</head>
+<body>
+<!-- Principia Architectonica — licensed under the MIT License (see LICENSE). -->
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-title">Principia Architectonica</div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Documents">
+    <button role="tab" data-doc="statement" class="tab" aria-selected="false"><span class="tab-label">Statement</span></button>
+    <button role="tab" data-doc="intro" class="tab" aria-selected="false"><span class="tab-label">Intro</span></button>
+    <button role="tab" data-doc="architectonics" class="tab active" aria-selected="true"><span class="tab-num">I</span><span class="tab-label">Architectonics</span></button>
+    <button role="tab" data-doc="being&amp;value" class="tab" aria-selected="false"><span class="tab-num">II</span><span class="tab-label">Being &amp; Value</span></button>
+    <button role="tab" data-doc="love&amp;beauty" class="tab" aria-selected="false"><span class="tab-num">III</span><span class="tab-label">Love &amp; Beauty</span></button>
+    <button role="tab" data-doc="division&amp;dissolution" class="tab" aria-selected="false"><span class="tab-num">IV</span><span class="tab-label">Division &amp; Dissolution</span></button>
+    <button role="tab" data-doc="immanence&amp;transcendence" class="tab" aria-selected="false"><span class="tab-num">V</span><span class="tab-label">Immanence &amp; Transcendence</span></button>
+    <button role="tab" data-doc="outro" class="tab" aria-selected="false"><span class="tab-label">Outro</span></button>
+  </nav>
+  <div class="top-actions">
+    <div class="top-row"><div class="export-wrap"><button id="exportAllBtn" class="ghost-btn" title="Export the whole book">Export All</button><div id="exportAllMenu" class="export-menu" hidden><button data-fmt="pdf" title="Download the whole book as PDF">pdf</button><button data-fmt="epub" title="Download the whole book as EPUB">epub</button><button data-fmt="md" title="Download the whole book as Markdown">md</button></div></div></div>
+    <div class="action-row">
+      <button id="tocToggleBtn" class="ghost-btn" title="Table of contents">Contents</button>
+      <div class="export-wrap"><button id="exportBtn" class="ghost-btn" title="Export the current document">Export</button><div id="exportMenu" class="export-menu" hidden><button data-fmt="pdf" title="Download the current document as PDF">pdf</button><button data-fmt="epub" title="Download the current document as EPUB">epub</button><button data-fmt="md" title="Download the current document as Markdown">md</button></div></div>
+      <button id="kernelBtn" class="ghost-btn" title="Formal core: the diagram and the code">Architectonic</button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside id="tocPane" class="toc-pane">
+    <div class="toc-head">Contents</div>
+    <div id="tocEl" class="toc-list"><p class="toc-loading">Loading…</p></div>
+    <div id="docMetaEl" class="doc-meta"></div>
+  </aside>
+  <main class="reading">
+    <div id="statusEl" class="status" hidden></div>
+    <article id="docEl" class="doc" aria-live="polite"></article>
+    <div class="pager">
+      <button id="prevBtn" class="pager-btn">← Previous</button>
+      <button id="nextBtn" class="pager-btn">Next →</button>
+    </div>
+  </main>
+</div>
+<div id="kernelOverlay" class="kov-overlay" hidden>
+  <div class="kov-modal" role="dialog" aria-modal="true" aria-label="Formal core">
+    <button id="kernelCloseBtn" class="kov-close" title="Close">✕</button>
+    <div class="export-wrap kov-export">
+      <button id="kernelExportBtn" class="ghost-btn" title="Export the Architectonic">Export</button>
+      <div id="kernelExportMenu" class="export-menu" hidden>
+        <button data-fmt="pdf" title="Download the Architectonic as PDF">pdf</button>
+        <button data-fmt="epub" title="Download the Architectonic as EPUB">epub</button>
+        <button data-fmt="md" title="Download the Architectonic as Markdown">md</button>
+      </div>
+    </div>
+<h2 id="appendix-the-formal-core">Architectonic</h2>
+    <div id="kernelExportStatus" class="status" role="status" aria-live="polite" hidden></div>
+<pre class="kcode">Open : Contribution → Synthesis
+Γ ⊢ stated : examinable; surviving : revises the whole; unstated : does not enter.</pre>
+<details class="kbr"><summary>00 · PRIMITIVES</summary>
+<pre class="kcode">R : Field
+p : Pos    T : Pos → Int    C : Pos → Ext
+Ω : Int × Ext → World
+H : S → X → Rel    D : Rel → Attitude    V : S → X → Worth    Telos : S → Rel
+Λ : S → X → Form
+V_aes : S → X → Worth
+Ψ : Sing × Sing → State
+A : Agent    Deed : A → World    Bind : Maxim → Prop
+G : Maxim → Features    ~_G : Case → Case → Prop
+Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoint (Valuer/Lover/Subject by branch); X bearer-kind; Rel having-relation; Attitude pro-attitude; Worth worth-form; Form pure form; Sing singularity; State intensive outcome; Agent deliberating subject; Maxim practical principle; Prop proposition; Features relevance ground; Case positioned case</pre>
+</details>
+<details class="kbr"><summary>01 · STRUCTURE</summary>
+<div id="kernelCore"></div>
+</details>
+<details class="kbr"><summary>02 · BRANCHES</summary>
+<div id="kernelApps"></div>
+</details>
+<details class="kbr"><summary>03 · CHAIN</summary>
+<p class="formula">R → Δ_R → Influx(N) → Ω_t(i, e) → H(S, x) → V(S, x) → Λ(S, x) → V_aes(S, x) → Bind(Π) → Ψ_t(a, b) → Deed(A) → c₁ ~_G c₂</p>
+<svg viewBox="0 0 1000 660" width="100%" role="img" aria-label="Dependence map: Architectonics to the praxeologies" style="max-width:1000px;height:auto;display:block;margin:8px auto;">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+<g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" stroke-linejoin="round">
+<a href="#architectonics"><rect x="340" y="12" width="320" height="58" rx="18" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="500" y="51" text-anchor="middle" font-size="31" font-weight="700" fill="currentColor">Architectonics</text></a>
+<a href="#architectonics"><rect x="290" y="92" width="420" height="56" rx="14" fill="none" stroke="currentColor" stroke-width="2"/><text x="500" y="129" text-anchor="middle" font-size="25" fill="currentColor">Ontology &#8660; Epistemology</text></a>
+<a href="#immanence&amp;transcendence/2-gnosology"><rect x="760" y="60" width="220" height="64" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="870" y="99" text-anchor="middle" font-size="20" fill="currentColor">Gnosology</text></a>
+<a href="#architectonics"><rect x="8" y="200" width="220" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="118" y="243" text-anchor="middle" font-size="20" fill="currentColor">Structuralism</text></a>
+<a href="#immanence&amp;transcendence/3-theology"><rect x="8" y="300" width="220" height="56" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="118" y="336" text-anchor="middle" font-size="22" fill="currentColor">Theology</text></a>
+<a href="#being&amp;value"><rect x="242" y="200" width="218" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="351" y="243" text-anchor="middle" font-size="20" fill="currentColor">Ontics</text></a>
+<a href="#being&amp;value"><rect x="474" y="200" width="220" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="584" y="243" text-anchor="middle" font-size="20" fill="currentColor">Axiology</text></a>
+<a href="#love&amp;beauty/2-agapology"><rect x="736" y="168" width="244" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="858" y="205" text-anchor="middle" font-size="20" fill="currentColor">Agapology</text></a>
+<a href="#love&amp;beauty/erotology"><rect x="736" y="235" width="244" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="858" y="272" text-anchor="middle" font-size="20" fill="currentColor">Erotology</text></a>
+<a href="#love&amp;beauty"><rect x="736" y="302" width="244" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="858" y="339" text-anchor="middle" font-size="20" fill="currentColor">Aesthetics</text></a>
+<a href="#division&amp;dissolution"><rect x="474" y="300" width="220" height="56" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><text x="584" y="336" text-anchor="middle" font-size="22" fill="currentColor">Ethics</text></a>
+<a href="#being&amp;value"><rect x="242" y="300" width="218" height="56" rx="12" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="351" y="336" text-anchor="middle" font-size="20" fill="currentColor">Biology</text></a>
+<a href="#division&amp;dissolution"><rect x="280" y="386" width="220" height="56" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><text x="390" y="422" text-anchor="middle" font-size="22" fill="currentColor">Praxeology</text></a>
+<a href="#division&amp;dissolution"><rect x="600" y="386" width="200" height="56" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><text x="700" y="422" text-anchor="middle" font-size="22" fill="currentColor">Deontology</text></a>
+<a href="#immanence&amp;transcendence/1-strategics"><rect x="812" y="386" width="168" height="56" rx="12" fill="none" stroke="currentColor" stroke-width="2"/><text x="896" y="422" text-anchor="middle" font-size="22" fill="currentColor">Strategics</text></a>
+<a href="#division&amp;dissolution"><rect x="20" y="478" width="230" height="64" rx="10" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/><text x="135" y="506" text-anchor="middle" font-size="19" fill="currentColor">Economic</text><text x="135" y="528" text-anchor="middle" font-size="19" fill="currentColor">Praxeology</text></a>
+<a href="#division&amp;dissolution"><rect x="270" y="478" width="240" height="64" rx="10" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/><text x="390" y="506" text-anchor="middle" font-size="19" fill="currentColor">Political</text><text x="390" y="528" text-anchor="middle" font-size="19" fill="currentColor">Praxeology</text></a>
+<a href="#division&amp;dissolution"><rect x="530" y="478" width="225" height="64" rx="10" fill="currentColor" fill-opacity="0.12" stroke="currentColor" stroke-width="1.5"/><text x="642" y="506" text-anchor="middle" font-size="19" fill="currentColor">Social</text><text x="642" y="528" text-anchor="middle" font-size="19" fill="currentColor">Praxeology</text></a>
+<a href="#division&amp;dissolution"><rect x="775" y="478" width="205" height="64" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="877" y="506" text-anchor="middle" font-size="19" fill="currentColor">Prescriptive</text><text x="877" y="528" text-anchor="middle" font-size="19" fill="currentColor">Sociology</text></a>
+<a href="#division&amp;dissolution"><rect x="20" y="566" width="230" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="135" y="607" text-anchor="middle" font-size="20" fill="currentColor">Economics</text></a>
+<a href="#division&amp;dissolution"><rect x="270" y="566" width="240" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="390" y="607" text-anchor="middle" font-size="20" fill="currentColor">Political Science</text></a>
+<a href="#division&amp;dissolution"><rect x="530" y="566" width="225" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="642" y="597" text-anchor="middle" font-size="19" fill="currentColor">Descriptive</text><text x="642" y="619" text-anchor="middle" font-size="19" fill="currentColor">Sociology</text></a>
+</g>
+<g stroke="currentColor" stroke-width="2.5" fill="none">
+<line x1="500" y1="70" x2="500" y2="92" marker-end="url(#arr)"/>
+<polyline points="290,120 118,120 118,200" marker-end="url(#arr)"/>
+<line x1="228" y1="235" x2="242" y2="235" marker-end="url(#arr)"/>
+<line x1="460" y1="235" x2="474" y2="235" marker-end="url(#arr)"/>
+<line x1="694" y1="232" x2="715" y2="232"/>
+<line x1="715" y1="199" x2="715" y2="333"/>
+<line x1="715" y1="199" x2="736" y2="199" marker-end="url(#arr)"/>
+<line x1="715" y1="266" x2="736" y2="266" marker-end="url(#arr)"/>
+<line x1="715" y1="333" x2="736" y2="333" marker-end="url(#arr)"/>
+<line x1="584" y1="270" x2="584" y2="300" marker-end="url(#arr)"/>
+<line x1="584" y1="356" x2="584" y2="371"/>
+<line x1="390" y1="371" x2="700" y2="371"/>
+<line x1="390" y1="371" x2="390" y2="386" marker-end="url(#arr)"/>
+<line x1="700" y1="371" x2="700" y2="386" marker-end="url(#arr)"/>
+<line x1="390" y1="442" x2="390" y2="462"/>
+<line x1="135" y1="462" x2="642" y2="462"/>
+<line x1="135" y1="462" x2="135" y2="478" marker-end="url(#arr)"/>
+<line x1="390" y1="462" x2="390" y2="478" marker-end="url(#arr)"/>
+<line x1="642" y1="462" x2="642" y2="478" marker-end="url(#arr)"/>
+<line x1="118" y1="270" x2="118" y2="300" marker-end="url(#arr)"/>
+<line x1="351" y1="270" x2="351" y2="300" marker-end="url(#arr)"/>
+<line x1="710" y1="100" x2="760" y2="100" marker-end="url(#arr)"/>
+<line x1="760" y1="76" x2="660" y2="54" marker-end="url(#arr)"/>
+<line x1="800" y1="414" x2="812" y2="414" marker-end="url(#arr)"/>
+<line x1="830" y1="478" x2="740" y2="442" marker-end="url(#arr)"/>
+<line x1="135" y1="566" x2="135" y2="544" marker-end="url(#arr)"/>
+<line x1="390" y1="566" x2="390" y2="544" marker-end="url(#arr)"/>
+<line x1="642" y1="566" x2="642" y2="544" marker-end="url(#arr)"/>
+</g>
+</svg>
+</details>
+  </div>
+</div>
+<style>
+  html { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    text-align: left;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: Canvas;
+    color: CanvasText;
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 20;
+    display: grid; grid-template-columns: auto auto; justify-content: space-between; align-items: start;
+    grid-template-areas: "brand actions" "tabs tabs";
+    gap: 10px 16px;
+    padding: 10px 16px;
+    border-bottom: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+    background: color-mix(in srgb, Canvas 92%, CanvasText 2%);
+    backdrop-filter: blur(8px);
+  }
+  .brand { grid-area: brand; }
+  .tabs { grid-area: tabs; }
+  .top-actions { grid-area: actions; }
+  .topbar > * { min-width: 0; }
+  @media (min-width: 861px) {
+    .topbar { grid-template-columns: auto 1fr auto; grid-template-areas: "brand tabs actions"; align-items: center; }
+  }
+  .brand-title { font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px; }
+  .brand-sub { font-size: 12px; opacity: 0.65; }
+  .tabs { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+  .tab {
+    display: flex; align-items: center; gap: 8px;
+    border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+    background: transparent; color: inherit;
+    border-radius: 999px; padding: 7px 14px;
+    cursor: pointer; font-size: 13.5px;
+  }
+  .tab-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 22px; height: 22px; border-radius: 50%;
+    font-size: 11px; font-weight: 700;
+    border: 1px solid color-mix(in srgb, CanvasText 30%, transparent);
+    flex: none;
+  }
+  .tab.active { background: CanvasText; color: Canvas; border-color: CanvasText; }
+  .tab.active .tab-num { border-color: currentColor; }
+  .top-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; margin-left: auto; }
+  .top-row { display: flex; gap: 6px; justify-content: flex-end; }
+  .action-row { display: flex; gap: 8px; }
+  .ghost-btn {
+    border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+    background: transparent; color: inherit;
+    border-radius: 8px; padding: 7px 12px; cursor: pointer; font-size: 13px;
+  }
+  .ghost-btn:hover { background: color-mix(in srgb, CanvasText 8%, transparent); }
+  .export-wrap { position: relative; display: inline-flex; }
+  .export-menu {
+    position: absolute; top: calc(100% + 4px); left: 0; z-index: 40;
+    display: inline-flex; gap: 2px; padding: 2px;
+    background: Canvas; color: CanvasText;
+    border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+    border-radius: 8px;
+    box-shadow: 0 8px 28px rgb(0 0 0 / 0.22);
+    white-space: nowrap;
+  }
+  .export-menu[hidden] { display: none; }
+  .export-menu button {
+    border: none; background: transparent; color: inherit;
+    padding: 4px 8px; cursor: pointer; font-size: 12.5px; border-radius: 6px;
+  }
+  .export-menu button:hover { background: color-mix(in srgb, CanvasText 10%, transparent); }
+  .layout {
+    display: grid; grid-template-columns: 300px minmax(0, 1fr);
+    max-width: 1180px; margin: 0 auto; min-height: calc(100vh - 57px);
+  }
+  .toc-pane {
+    border-right: 1px solid color-mix(in srgb, CanvasText 14%, transparent);
+    padding: 18px 14px 40px 18px;
+    position: sticky; top: 57px; align-self: start;
+    max-height: calc(100vh - 57px); overflow: auto;
+  }
+  .toc-head { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.6; margin-bottom: 10px; }
+  .toc-list a {
+    display: block; color: inherit; text-decoration: none;
+    font-size: 13px; line-height: 1.35; padding: 5px 8px; border-radius: 7px;
+    border-left: 2px solid transparent;
+  }
+  .toc-list a:hover { background: color-mix(in srgb, CanvasText 7%, transparent); }
+  .toc-list a.level-h3 { padding-left: 22px; font-size: 12.5px; opacity: 0.85; }
+  .toc-list a.level-h4 { padding-left: 34px; font-size: 12px; opacity: 0.8; }
+  .toc-list a.current { border-left-color: currentColor; background: color-mix(in srgb, CanvasText 8%, transparent); }
+  .doc-meta { margin-top: 18px; font-size: 12px; opacity: 0.65; line-height: 1.5; border-top: 1px solid color-mix(in srgb, CanvasText 12%, transparent); padding-top: 12px; }
+  .reading { padding: 26px 28px 60px; min-width: 0; }
+  .status { font-size: 13px; opacity: 0.75; padding: 10px 12px; border: 1px dashed color-mix(in srgb, CanvasText 30%, transparent); border-radius: 10px; margin-bottom: 14px; }
+  .doc { max-width: 760px; }
+  .doc-header h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.1; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .doc-subtitle { font-size: 16px; opacity: 0.75; margin: 0 0 4px; font-style: italic; font-family: Georgia, "Times New Roman", serif; }
+  .doc-author { font-size: 13px; opacity: 0.6; margin: 0 0 18px; }
+  .doc-kicker { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; margin: 0 0 18px; }
+  .doc-toc { display: none; }
+  .doc-body { font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.72; }
+  .doc-body h2 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; line-height: 1.3; margin: 34px 0 10px; letter-spacing: -0.01em; scroll-margin-top: 80px; }
+  .doc-body h3 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; margin: 24px 0 8px; scroll-margin-top: 80px; }
+  .doc-body h4 { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14px; margin: 20px 0 6px; scroll-margin-top: 80px; }
+  .doc-body p { margin: 0 0 1em; overflow-wrap: break-word; }
+  .doc-body hr { border: none; border-top: 1px solid color-mix(in srgb, CanvasText 16%, transparent); margin: 30px 0; }
+  .doc-body .formula {
+    text-align: center; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 15px; padding: 12px; margin: 16px 0;
+    border: 1px solid color-mix(in srgb, CanvasText 14%, transparent); border-radius: 10px;
+    background: color-mix(in srgb, CanvasText 4%, transparent);
+    overflow-x: auto;
+  }
+  .doc-body .formal {
+    border-left: 3px solid color-mix(in srgb, CanvasText 35%, transparent);
+    padding: 10px 14px; margin: 14px 0;
+    background: color-mix(in srgb, CanvasText 4%, transparent);
+    border-radius: 0 10px 10px 0;
+  }
+  .doc-body .formal p { margin: 0; font-size: 16px; }
+  .doc-body .bullet { padding-left: 22px; position: relative; }
+  .doc-body .table-row { font-size: 15.5px; padding-left: 18px; border-left: 2px solid color-mix(in srgb, CanvasText 18%, transparent); }
+  .pager { display: flex; gap: 10px; margin-top: 44px; max-width: 760px; }
+  .pager-btn {
+    flex: 1; border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+    background: transparent; color: inherit; border-radius: 10px;
+    padding: 11px; cursor: pointer; font-size: 14px;
+  }
+  .pager-btn:hover { background: color-mix(in srgb, CanvasText 7%, transparent); }
+  .pager-btn:disabled { opacity: 0.4; cursor: default; }
+  @media (max-width: 860px) {
+    .layout { grid-template-columns: 1fr; }
+    .topbar {
+      grid-template-columns: 1fr;
+      grid-template-areas: "brand" "actions" "tabs";
+      gap: 8px; padding: 10px 12px;
+    }
+    .brand-title { font-size: 12px; }
+    .top-actions { flex-direction: row; flex-wrap: wrap; align-items: center; margin-left: 0; width: 100%; }
+    .top-row, .action-row { display: contents; }
+    .tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; padding-bottom: 4px; margin: 0 -12px; padding-left: 12px; padding-right: 12px; }
+    .tab { flex: none; }
+    .toc-pane {
+      position: fixed; z-index: 30; top: 0; left: 0; bottom: 0; width: min(320px, 86vw);
+      height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh;
+      overflow-y: auto; overflow-x: hidden;
+      -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y;
+      background: Canvas; border-right: 1px solid color-mix(in srgb, CanvasText 18%, transparent);
+      transform: translateX(-105%); transition: transform 0.2s ease;
+    }
+    .toc-pane.open { transform: none; box-shadow: 0 10px 40px rgb(0 0 0 / 0.25); }
+    .reading { padding: 20px 18px 60px; }
+    .top-actions { margin-left: 0; }
+  }
+  .kov-overlay {
+    position: fixed; inset: 0; z-index: 50;
+    background: rgb(0 0 0 / 0.45);
+    overflow-y: auto; overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; overscroll-behavior: contain; touch-action: pan-y;
+    padding: 6vh 16px 16px;
+  }
+  .kov-overlay[hidden] { display: none; }
+  .kov-modal {
+    width: min(960px, 100%); position: relative; margin: 0 auto;
+    background: Canvas; color: CanvasText;
+    border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
+    border-radius: 12px; padding: 20px 22px 26px;
+    box-shadow: 0 24px 70px rgb(0 0 0 / 0.35);
+  }
+  .kov-modal h2 { font-size: 20px; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .kov-modal p { font-family: Georgia, "Times New Roman", serif; font-size: 16px; line-height: 1.7; overflow-wrap: break-word; }
+  .kov-modal .formula {
+    text-align: center; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 15px; padding: 12px; margin: 16px 0;
+    border: 1px solid color-mix(in srgb, CanvasText 14%, transparent); border-radius: 10px;
+    background: color-mix(in srgb, CanvasText 4%, transparent);
+    overflow-x: auto; white-space: nowrap;
+  }
+  .kov-modal .kcode {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px; line-height: 1.7; text-align: left;
+    padding: 12px 14px; margin: 12px 0; overflow-x: auto;
+    border: 1px solid color-mix(in srgb, CanvasText 14%, transparent); border-radius: 10px;
+    background: color-mix(in srgb, CanvasText 4%, transparent);
+  }
+  .kbr { border: 1px solid color-mix(in srgb, CanvasText 20%, transparent); border-radius: 10px; margin: 10px 0; overflow: hidden; }
+  .kbr > summary { cursor: pointer; list-style: none; padding: 10px 14px; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; background: color-mix(in srgb, CanvasText 4%, transparent); }
+  .kbr > summary::-webkit-details-marker { display: none; }
+  .kbr > summary::before { content: "▸ "; opacity: 0.6; }
+  .kbr[open] > summary::before { content: "▾ "; }
+  .kbr > summary:hover { background: color-mix(in srgb, CanvasText 8%, transparent); }
+  .kbr.sub { margin: 8px 12px 12px; }
+  .kbr .kcode { border: none; border-radius: 0; margin: 0; }
+  .kov-close {
+    position: absolute; top: 10px; right: 12px;
+    border: none; background: transparent; color: inherit;
+    font-size: 15px; cursor: pointer; padding: 6px 10px; border-radius: 8px;
+  }
+  .kov-close:hover { background: color-mix(in srgb, CanvasText 8%, transparent); }
+  .kov-export { position: absolute; top: 12px; right: 54px; }
+  @media (max-width: 640px) { .kov-modal { padding: 16px 14px 22px; } }
+</style>
+
+<script>
+(function () {
+  var DOCS = [
+    { id: "statement", tab: "Statement", file: "documents/prose/statement.html" },
+    { id: "intro", tab: "Intro", file: "documents/prose/intro.html" },
+    { id: "architectonics", tab: "Architectonics", file: "documents/prose/architectonics.html" },
+    { id: "being&value", tab: "Being & Value", file: "documents/prose/being-value.html" },
+    { id: "love&beauty", tab: "Love & Beauty", file: "documents/prose/love-beauty.html" },
+    { id: "division&dissolution", tab: "Division & Dissolution", file: "documents/prose/division-dissolution.html" },
+    { id: "immanence&transcendence", tab: "Immanence & Transcendence", file: "documents/prose/immanence-transcendence.html" },
+    { id: "outro", tab: "Outro", file: "documents/prose/outro.html" }
+  ];
+  var cache = {};
+  var currentId = null;
+
+  var docEl = document.getElementById("docEl");
+  var tocEl = document.getElementById("tocEl");
+  var metaEl = document.getElementById("docMetaEl");
+  var statusEl = document.getElementById("statusEl");
+  var tocPane = document.getElementById("tocPane");
+
+  function showStatus(msg) {
+    statusEl.hidden = !msg;
+    statusEl.textContent = msg || "";
+  }
+
+  function docById(id) {
+    for (var i = 0; i < DOCS.length; i++) if (DOCS[i].id === id) return DOCS[i];
+    return DOCS[0];
+  }
+
+  function setActiveTab(id) {
+    var btns = document.querySelectorAll(".tab");
+    btns.forEach(function (b) {
+      var on = b.getAttribute("data-doc") === id;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    var idx = DOCS.findIndex(function (d) { return d.id === id; });
+    document.getElementById("prevBtn").disabled = idx <= 0;
+    document.getElementById("nextBtn").disabled = idx >= DOCS.length - 1;
+  }
+
+  function buildToc() {
+    tocEl.innerHTML = "";
+    var heads = docEl.querySelectorAll("h2, h3, h4");
+    if (!heads.length) {
+      tocEl.innerHTML = '<p class="toc-loading">No headings found.</p>';
+      return;
+    }
+    heads.forEach(function (h) {
+      if (!h.id) h.id = "s-" + Math.random().toString(36).slice(2, 8);
+      var a = document.createElement("a");
+      a.href = "#" + currentId + "/" + h.id;
+      a.textContent = h.textContent;
+      a.className = h.tagName === "H4" ? "level-h4" : h.tagName === "H3" ? "level-h3" : "level-h2";
+      a.addEventListener("click", function (ev) {
+        ev.preventDefault();
+        document.getElementById(h.id).scrollIntoView({ behavior: "smooth", block: "start" });
+        history.replaceState(null, "", "#" + currentId + "/" + h.id);
+        if (window.innerWidth <= 860) tocPane.classList.remove("open");
+      });
+      tocEl.appendChild(a);
+    });
+    // highlight on scroll
+    var links = Array.prototype.slice.call(tocEl.querySelectorAll("a"));
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute("href").split("/")[1]] = a; });
+    if ("IntersectionObserver" in window) {
+      var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            links.forEach(function (l) { l.classList.remove("current"); });
+            var a = map[e.target.id];
+            if (a) a.classList.add("current");
+          }
+        });
+      }, { rootMargin: "-70px 0px -70% 0px" });
+      heads.forEach(function (h) { obs.observe(h); });
+    }
+  }
+
+  function updateMeta(html) {
+    var tmp = document.createElement("div");
+    tmp.innerHTML = html;
+    var text = tmp.textContent || "";
+    var words = text.trim().split(/\s+/).filter(Boolean).length;
+    var h2 = tmp.querySelectorAll("h2").length;
+    var h3 = tmp.querySelectorAll("h3, h4").length;
+    metaEl.textContent = words.toLocaleString() + " words · " + h2 + " sections" + (h3 ? " · " + h3 + " subsections" : "");
+  }
+
+  async function loadDoc(id, anchor) {
+    var def = docById(id);
+    currentId = def.id;
+    setActiveTab(def.id);
+    if (cache[def.id]) {
+      docEl.innerHTML = cache[def.id];
+      buildToc();
+      updateMeta(cache[def.id]);
+      showStatus("");
+      scrollToAnchor(anchor);
+      return;
+    }
+    showStatus("Loading " + def.tab + "…");
+    try {
+      var res = await fetch(def.file, { cache: "no-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      var html = await res.text();
+      cache[def.id] = html;
+      docEl.innerHTML = html;
+      buildToc();
+      updateMeta(html);
+      showStatus("");
+      window.scrollTo(0, 0);
+      scrollToAnchor(anchor);
+    } catch (err) {
+      showStatus("Could not load " + def.file + " (" + err.message + "). If the preview was just refreshed, wait a moment and try again.");
+    }
+  }
+
+  function scrollToAnchor(anchor) {
+    if (!anchor) return;
+    var t = document.getElementById(anchor);
+    if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 30);
+  }
+
+  function fromHash() {
+    var h = (location.hash || "").replace(/^#/, "");
+    if (!h) return { id: DOCS[0].id, anchor: null };
+    var parts = h.split("/");
+    return { id: docById(parts[0]).id, anchor: parts[1] || null };
+  }
+
+  document.querySelectorAll(".tab").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var id = b.getAttribute("data-doc");
+      history.replaceState(null, "", "#" + id);
+      loadDoc(id, null);
+      if (window.innerWidth <= 860) tocPane.classList.remove("open");
+    });
+  });
+
+  document.getElementById("prevBtn").addEventListener("click", function () {
+    var i = DOCS.findIndex(function (d) { return d.id === currentId; });
+    if (i > 0) { history.replaceState(null, "", "#" + DOCS[i - 1].id); loadDoc(DOCS[i - 1].id, null); }
+  });
+  document.getElementById("nextBtn").addEventListener("click", function () {
+    var i = DOCS.findIndex(function (d) { return d.id === currentId; });
+    if (i < DOCS.length - 1) { history.replaceState(null, "", "#" + DOCS[i + 1].id); loadDoc(DOCS[i + 1].id, null); }
+  });
+  document.getElementById("tocToggleBtn").addEventListener("click", function () {
+    tocPane.classList.toggle("open");
+  });
+  document.addEventListener("click", function (ev) {
+    if (window.innerWidth > 860) return;
+    if (!tocPane.classList.contains("open")) return;
+    if (ev.target.closest("#tocPane")) return;
+    if (ev.target.closest("#tocToggleBtn")) return;
+    tocPane.classList.remove("open");
+  });
+
+  var kernelOverlay = document.getElementById("kernelOverlay");
+  var kernelCore = document.getElementById("kernelCore");
+  var kernelApps = document.getElementById("kernelApps");
+  var kernelExportStatus = document.getElementById("kernelExportStatus");
+  var kernelLoadPromise = null;
+  function showKernelExportStatus(msg) {
+    kernelExportStatus.hidden = !msg;
+    kernelExportStatus.textContent = msg || "";
+  }
+  async function loadKernelPart(path) {
+    var res = await fetch(path, { cache: "no-cache" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    return await res.text();
+  }
+  function loadKernelFormal() {
+    if (!kernelLoadPromise) {
+      kernelLoadPromise = (async function () {
+        var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
+        var appsHtml = "";
+        var parts = ["ontics", "axiology", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+        for (var i = 0; i < parts.length; i++) {
+          appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
+        }
+        kernelCore.innerHTML = coreHtml;
+        kernelApps.innerHTML = appsHtml;
+      })().catch(function (err) {
+        kernelCore.innerHTML = "";
+        kernelApps.innerHTML = "";
+        kernelLoadPromise = null;
+        throw err;
+      });
+    }
+    return kernelLoadPromise;
+  }
+  document.getElementById("kernelBtn").addEventListener("click", function () {
+    kernelOverlay.hidden = false;
+    showKernelExportStatus("");
+    loadKernelFormal().catch(function (err) {
+      showKernelExportStatus("Could not load the formal core (" + err.message + ").");
+    });
+  });
+  document.getElementById("kernelCloseBtn").addEventListener("click", function () {
+    kernelOverlay.hidden = true;
+  });
+  kernelOverlay.addEventListener("click", function (ev) {
+    if (ev.target === kernelOverlay || ev.target.closest("a")) kernelOverlay.hidden = true;
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !kernelOverlay.hidden) kernelOverlay.hidden = true;
+    if (ev.key === "Escape") closeExportMenus();
+  });
+
+  async function htmlFor(def) {
+    if (cache[def.id]) return cache[def.id];
+    var res = await fetch(def.file, { cache: "no-cache" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    var html = await res.text();
+    cache[def.id] = html;
+    return html;
+  }
+
+  var ROMAN = ["", "", "I", "II", "III", "IV", "V", ""];
+
+  function closeExportMenus() {
+    document.getElementById("exportMenu").hidden = true;
+    document.getElementById("exportAllMenu").hidden = true;
+    document.getElementById("kernelExportMenu").hidden = true;
+  }
+
+  function wireExport(btnId, menuId, runExport) {
+    var btn = document.getElementById(btnId);
+    var menu = document.getElementById(menuId);
+    btn.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      var open = menu.hidden;
+      closeExportMenus();
+      if (open) menu.hidden = false;
+    });
+    menu.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      var t = ev.target.closest ? ev.target.closest("[data-fmt]") : null;
+      var fmt = t && t.getAttribute("data-fmt");
+      if (fmt) {
+        menu.hidden = true;
+        runExport(fmt);
+      }
+    });
+  }
+
+  wireExport("exportBtn", "exportMenu", function (fmt) {
+    exportDocs([docById(currentId)], false, fmt);
+  });
+  wireExport("exportAllBtn", "exportAllMenu", function (fmt) {
+    exportDocs(DOCS.slice(), true, fmt);
+  });
+  wireExport("kernelExportBtn", "kernelExportMenu", exportKernel);
+  document.addEventListener("click", closeExportMenus);
+
+  function docKey(def) {
+    return def.file.split("/").pop().replace(/\.html$/, "");
+  }
+
+  function docSub(html) {
+    var m = /<p class="doc-subtitle">([\s\S]*?)<\/p>/.exec(html);
+    return m ? m[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim() : "";
+  }
+
+  function markdownInline(node) {
+    if (node.nodeType === Node.TEXT_NODE) {
+      return node.nodeValue.replace(/\s+/g, " ").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+    if (node.nodeType !== Node.ELEMENT_NODE) return "";
+    var tag = node.tagName.toLowerCase();
+    var content = Array.from(node.childNodes).map(markdownInline).join("");
+    if (tag === "strong" || tag === "b") return "**" + content + "**";
+    if (tag === "em" || tag === "i") return "*" + content + "*";
+    if (tag === "code") return "`" + content.replace(/`/g, "\\`") + "`";
+    if (tag === "sup" || tag === "sub") return "<" + tag + ">" + content + "</" + tag + ">";
+    if (tag === "br") return "  \n";
+    if (tag === "a") {
+      var href = node.getAttribute("href") || "";
+      return href ? "[" + content + "](" + href.replace(/\)/g, "%29") + ")" : content;
+    }
+    return content;
+  }
+
+  function markdownBlocks(node) {
+    var blocks = [];
+    Array.from(node.childNodes).forEach(function (child) {
+      if (child.nodeType !== Node.ELEMENT_NODE) {
+        if (child.nodeType === Node.TEXT_NODE && child.nodeValue.trim()) blocks.push(child.nodeValue.trim());
+        return;
+      }
+      var tag = child.tagName.toLowerCase();
+      var content;
+      if (/^h[1-6]$/.test(tag)) {
+        blocks.push("#".repeat(Number(tag[1])) + " " + markdownInline(child).trim());
+      } else if (tag === "p") {
+        blocks.push(markdownInline(child).trim());
+      } else if (tag === "pre") {
+        var code = child.textContent.replace(/\s+$/, "");
+        var matches = code.match(/`{3,}/g) || [];
+        var fence = "`".repeat(Math.max(3, ...matches.map(function (item) { return item.length + 1; })));
+        blocks.push(fence + "\n" + code + "\n" + fence);
+      } else if (tag === "ul" || tag === "ol") {
+        var index = 0;
+        Array.from(child.children).filter(function (item) { return item.tagName.toLowerCase() === "li"; }).forEach(function (item) {
+          index++;
+          var marker = tag === "ul" ? "-" : index + ".";
+          var nested = Array.from(item.children).filter(function (element) {
+            return element.tagName.toLowerCase() === "ul" || element.tagName.toLowerCase() === "ol";
+          });
+          var line = Array.from(item.childNodes).filter(function (part) {
+            return !(part.nodeType === Node.ELEMENT_NODE && nested.indexOf(part) !== -1);
+          }).map(function (part) {
+            return part.nodeType === Node.ELEMENT_NODE ? markdownInline(part) : part.nodeValue;
+          }).join("").replace(/\s+/g, " ").trim();
+          blocks.push(marker + " " + line);
+          nested.forEach(function (list) {
+            blocks.push(markdownBlocks(list).split("\n").map(function (item) { return "  " + item; }).join("\n"));
+          });
+        });
+      } else if (tag === "blockquote") {
+        content = markdownBlocks(child);
+        blocks.push(content.split("\n").map(function (line) { return "> " + line; }).join("\n"));
+      } else if (tag === "table") {
+        var rows = Array.from(child.querySelectorAll("tr")).map(function (row) {
+          return Array.from(row.querySelectorAll("th, td")).map(function (cell) {
+            return markdownInline(cell).trim().replace(/\|/g, "\\|").replace(/\s+/g, " ");
+          });
+        }).filter(function (row) { return row.length; });
+        if (rows.length) {
+          var width = Math.max.apply(null, rows.map(function (row) { return row.length; }));
+          rows = rows.map(function (row) { while (row.length < width) row.push(""); return row; });
+          blocks.push("| " + rows[0].join(" | ") + " |");
+          blocks.push("| " + rows[0].map(function () { return "---"; }).join(" | ") + " |");
+          rows.slice(1).forEach(function (row) { blocks.push("| " + row.join(" | ") + " |"); });
+        }
+      } else if (tag === "hr") {
+        blocks.push("---");
+      } else {
+        content = markdownBlocks(child);
+        if (content) blocks.push(content);
+      }
+    });
+    return blocks.filter(Boolean).join("\n\n");
+  }
+
+  function htmlToMarkdown(html) {
+    var parsed = new DOMParser().parseFromString(html, "text/html");
+    var header = parsed.querySelector(".doc-header");
+    var body = parsed.querySelector(".doc-body");
+    return [header, body].filter(Boolean).map(markdownBlocks).filter(Boolean).join("\n\n").trim();
+  }
+
+  function unwrapExportElement(el) {
+    while (el.firstChild) el.parentNode.insertBefore(el.firstChild, el);
+    el.remove();
+  }
+
+  // Architectonic export keeps the overlay's boxed shape: each details/summary
+  // section becomes a bordered box with its header, and the monospace pres
+  // stay pres so the PDF/EPUB exporters lay out boxes (not headings).
+  // The overlay contract line, the h2 title and the SVG map are display-only
+  // and are dropped from the export.
+  function kernelHtmlForExport() {
+    var modal = kernelOverlay.querySelector(".kov-modal").cloneNode(true);
+    modal.querySelectorAll("button, .kov-export, #kernelExportStatus, svg, #appendix-the-formal-core").forEach(function (el) { el.remove(); });
+    var pres = modal.querySelectorAll("pre.kcode");
+    if (pres.length && !pres[0].closest("details")) pres[0].remove();
+    modal.querySelectorAll("#kernelCore, #kernelApps").forEach(unwrapExportElement);
+    modal.querySelectorAll("details.kbr").forEach(function (section) {
+      var summary = section.querySelector(":scope > summary");
+      // Outer boxes become h2, inner (sub) boxes h3: real headings so the
+      // PDF contents page + outline and the EPUB nav list them.
+      var tag = section.classList.contains("sub") ? "h3" : "h2";
+      if (summary) {
+        var head = document.createElement(tag);
+        head.className = "ksum";
+        var title = summary.textContent.trim();
+        head.id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "box";
+        head.textContent = title; // static export: no disclosure marker
+        summary.replaceWith(head);
+      }
+      var box = document.createElement("div");
+      box.className = "kbox";
+      while (section.firstChild) box.appendChild(section.firstChild);
+      section.replaceWith(box);
+    });
+    return '<header class="doc-header"><h1>Architectonic</h1><p class="doc-subtitle">First Principles of Architectonics</p></header>'
+      + '<div class="doc-body">' + modal.innerHTML + "</div>";
+  }
+
+  function downloadBlob(blob, name) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
+  }
+
+  async function exportKernel(fmt) {
+    var btn = document.getElementById("kernelExportBtn");
+    btn.disabled = true;
+    showKernelExportStatus(fmt === "pdf" ? "Preparing PDF…" : fmt === "epub" ? "Preparing EPUB…" : "Preparing Markdown…");
+    try {
+      var blob;
+      if (fmt === "md") {
+        var res = await fetch("markdown/architectonic/Architectonic.md", { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        blob = new Blob([await res.text()], { type: "text/markdown;charset=utf-8" });
+      } else {
+        if (fmt !== "pdf" && fmt !== "epub") throw new Error("Unsupported format");
+        await loadKernelFormal();
+        var book = {
+          title: "Principia Architectonica",
+          subtitle: "First Principles of Architectonics",
+          author: "Moein Abbasi",
+          identifier: "principia-architectonica-formal",
+          docs: [{
+            key: "architectonic",
+            doctitle: "Architectonic",
+            title: "Architectonic",
+            html: kernelHtmlForExport()
+          }]
+        };
+        if (fmt === "pdf") {
+          var pdf = await import("./assets/js/pdf.js");
+          book.head = "Principia Architectonica";
+          blob = await pdf.buildPdf(book);
+        } else {
+          var epub = await import("./assets/js/epub.js");
+          blob = await epub.buildEpub(book);
+        }
+      }
+      downloadBlob(blob, "Architectonic." + fmt);
+      showKernelExportStatus("");
+    } catch (err) {
+      showKernelExportStatus("Could not build the Architectonic " + fmt.toUpperCase() + " (" + err.message + ").");
+    } finally {
+      btn.disabled = false;
+    }
+  }
+
+  async function exportDocs(defs, full, fmt) {
+    var btn = document.getElementById(full ? "exportAllBtn" : "exportBtn");
+    btn.disabled = true;
+    showStatus(fmt === "pdf" ? "Preparing PDF…" : fmt === "epub" ? "Preparing EPUB…" : "Preparing Markdown…");
+    try {
+      var items = [];
+      for (var i = 0; i < defs.length; i++) {
+        var html = await htmlFor(defs[i]);
+        var num = ROMAN[DOCS.indexOf(defs[i])];
+        items.push({
+          key: docKey(defs[i]),
+          doctitle: num ? (num + ". " + defs[i].tab) : defs[i].tab,
+          title: defs[i].tab,
+          html: html
+        });
+      }
+      var firstSub = full ? "" : docSub(items[0].html);
+      var blob;
+      if (fmt === "md") {
+        var markdown;
+        if (full) {
+          var markdownRes = await fetch("markdown/prose/Principia-Architectonica.md", { cache: "no-cache" });
+          if (!markdownRes.ok) throw new Error("HTTP " + markdownRes.status);
+          markdown = await markdownRes.text();
+        } else {
+          markdown = htmlToMarkdown(items[0].html) + "\n";
+        }
+        blob = new Blob([markdown], { type: "text/markdown;charset=utf-8" });
+      } else if (fmt === "pdf") {
+        var mod = await import("./assets/js/pdf.js");
+        blob = await mod.buildPdf({
+          title: full ? "Principia Architectonica" : items[0].title,
+          subtitle: full ? "First Principles of Architectonics" : (firstSub || "From Principia Architectonica"),
+          author: "Moein Abbasi",
+          head: "Principia Architectonica",
+          identifier: full ? "principia-architectonica" : ("principia-architectonica-" + items[0].key),
+          docs: items
+        });
+      } else {
+        var emod = await import("./assets/js/epub.js");
+        blob = await emod.buildEpub({
+          title: full ? "Principia Architectonica" : items[0].title,
+          subtitle: full ? "First Principles of Architectonics" : (firstSub || "From Principia Architectonica"),
+          author: "Moein Abbasi",
+          identifier: full ? "principia-architectonica" : ("principia-architectonica-" + items[0].key),
+          docs: items
+        });
+      }
+      var name = full ? ("Principia Architectonica." + fmt) : (items[0].title + "." + fmt);
+      downloadBlob(blob, name);
+      showStatus("");
+    } catch (err) {
+      showStatus("Could not build the " + (fmt === "pdf" ? "PDF" : fmt === "epub" ? "EPUB" : "Markdown") + " (" + err.message + ").");
+    }
+    btn.disabled = false;
+  }
+  window.addEventListener("hashchange", function () {
+    var s = fromHash();
+    if (s.id !== currentId) loadDoc(s.id, s.anchor);
+    else scrollToAnchor(s.anchor);
+  });
+
+  var start = fromHash();
+  loadDoc(start.id, start.anchor);
+  window.loadDoc = loadDoc;
+})();
+</script>
+<noscript>This reading edition requires JavaScript.</noscript>
+</body>
+</html>

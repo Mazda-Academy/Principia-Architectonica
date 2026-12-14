@@ -100,11 +100,11 @@ The field of these invariants is the ontic field: positions bound to one another
 
 **Recognition.** From the multiplicity of its couplings, a position extracts what it is: the settled sense of its own standing, made explicit against the noise of influx. Recognition is this core brought to self-awareness — the world's return to itself in the position that articulates it.
 
-### 1.4. Enactive Theory
+### 1.4. Enaction
 
-Ontics generates a theory: enactive theory. It states, in general form, how interior and exterior produce one another — and how, in life, subject and object come into being at all — and it is the instrument by which ontic claims are tested.
+Ontics articulates enaction. It states, in general form, how interior and exterior produce one another — and how, in life, subject and object come into being at all — and it is the instrument by which ontic claims are tested.
 
-The theory is:
+Enaction holds:
 
 A node enacts its world: interior transparency and exterior configuration are co-produced through recurrent coupling across the boundary, and neither represents nor causes the other.
 
@@ -112,7 +112,7 @@ This is enaction in the sense of Varela, Thompson, and Rosch: what is known is b
 
 A function of a higher order is therefore introduced:
 
-Ω\_t(i, e)
+Ω_t(i, e)
 
 Unlike a standard function that reduces its arguments to a singular value, Ω operates over a temporal index t. It demands that both arguments remain distinct poles — i = T(p), the interior transparency of a position p, and e = C(p), its exterior configuration — while sustaining a determinate articulation over successive intervals. The function does not output a truth-value; it outputs the enacted world: the stable circuit of salience and navigability the coupling sustains.
 
@@ -120,7 +120,7 @@ Enaction is not representation. The interior does not mirror a ready-made exteri
 
 Life is the site of this production in its original form. Subject and object do not precede their relation; both come into being within it. A subject without a world has no where and no when — no configured exterior against which transparency could determine itself. A world without a subject is configuration without a position from which it is articulated — nothing for which anything could be salient. The living node configures its surroundings into a world at the same time as it renders itself transparent as the subject of that world; the two emerge together or not at all.
 
-The theory proceeds through four mechanisms.
+Enaction proceeds through four mechanisms.
 
 **Co-enactment.** Interior and exterior arise together in each cycle. A shift in transparency re-weights the exterior — new differences become salient, others recede — and the re-weighted exterior returns a changed influx that reshapes transparency in turn. Neither move is first; the cycle has no independent starting point. Perception is exploration rather than reception: solidity, distance, and presence are disclosed through the node's own movement and the expectations that movement sustains.
 
@@ -140,11 +140,11 @@ De Jaegher and Di Paolo extend sense-making into the social domain: interaction 
 
 The transition from one state to the next is therefore:
 
-Ω\_t → Ω\_{t+1}
+Ω_t → Ω_{t+1}
 
 The transition is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. It is re-enacted in each cycle through recurrent coupling across the boundary: transparency re-weighting configuration, configuration returning changed influx, each shift reshaping the other in turn.
 
-**Origination.** Every stable subject-object pair is the residue of such a joint emergence. What counts as the subject — the locus of transparency — and what counts as its world — the configuration it navigates — are settled together across cycles of coupling, not fixed in advance. Enactive theory is thereby a theory of life in the strict sense: not a theory of organisms as one topic among others, but a theory of the process by which interiority and exteriority first become determinate.
+**Origination.** Every stable subject-object pair is the residue of such a joint emergence. What counts as the subject — the locus of transparency — and what counts as its world — the configuration it navigates — are settled together across cycles of coupling, not fixed in advance. Enaction is thereby concerned with life in the strict sense: not with organisms as one topic among others, but with the process by which interiority and exteriority first become determinate.
 
 **The living node.** The minimal subject is the position that maintains its own boundary: admitting influx, excluding dissolution, regulating permeability from within. Through this self-maintenance the node holds itself apart from its surroundings enough to stand over against them, and holds itself open enough to be shaped by them. Subject and object are the two faces of this single maintenance — the node as transparent to itself, the world as configured for it. Maintenance is already directedness: continuance held as an end before any end is chosen. Maintenance is needful: the node must take in what it does not already hold, and it can fail — continuance is never secured once but only sustained. Its norms bind for exactly this reason: what cannot be lost bears no significance. Its directedness is its dependence taken up as an end, freedom emerging with need rather than against it. Jonas names this condition needful freedom. The node produces and maintains its own parts — boundary, organs of influx, and the very processes that sustain them. This self-production is why cognition belongs to every living system and not only to those with minds: to maintain oneself as distinct is already to distinguish what matters.
 
@@ -152,11 +152,11 @@ Maturana and Varela name this self-production autopoiesis: the network of proces
 
 The same ground excludes what merely executes. Were correct operation enough for understanding, the simplest engine of correct operations would understand — yet it undergoes nothing: no boundary maintained from within, no succession risked, no influx that matters to its continuance. What is missing is therefore not further operations but undergoing itself, and no accumulation of operations supplies it. An engine that executed the field's grammar in full would derive without apprehending, for apprehension is the undergoing the execution never performs.
 
-**Consciousness and Being.** Enactive theory yields the identity of consciousness and Being. Being is disclosed only through consciousness: without a position of transparency, configuration articulates nothing for anything. Consciousness is possible only through Being: without configured exteriority, transparency has no content and no where or when. The two are not separate orders but the same field taken from its two sides — Being rendered transparent to itself, transparency configured as world. Awareness and will are the poles of the former aspect; space and time the poles of the latter; and their joint differentiation is what life is.
+**Consciousness and Being.** Enaction yields the identity of consciousness and Being. Being is disclosed only through consciousness: without a position of transparency, configuration articulates nothing for anything. Consciousness is possible only through Being: without configured exteriority, transparency has no content and no where or when. The two are not separate orders but the same field taken from its two sides — Being rendered transparent to itself, transparency configured as world. Awareness and will are the poles of the former aspect; space and time the poles of the latter; and their joint differentiation is what life is.
 
 **The semiotic ascent.** Signification ascends by levels, each presupposing the one below. Life brings forth significance relative to continuance; consciousness takes significance up under identity, what is disclosed directed by will; the sign stabilizes significance between positions, so that what is salient for one can be borne to another and held steady across generations; language articulates signs into a system that can be turned upon anything, including itself. No level replaces the one beneath it: language is still the act of a living node that must maintain itself, and every utterance spends the maintenance it presupposes. Meaning at every level is significance for a subject that maintains itself. Zlatev names this ascent the semiotic hierarchy: life, consciousness, sign function, language.
 
-The theory predicts, for any investigated domain:
+Enaction predicts, for any investigated domain:
 
 1. Covariance under coupling: measures of interior transparency and measures of exterior configuration covary while coupling holds, and decouple when coupling is broken.
 
@@ -170,7 +170,7 @@ The theory predicts, for any investigated domain:
 
 6. Participatory emergence: coupled positions generate coordinations — shared salience, joint navigation — that no participant exhibits in isolation, and dissolution of the coupling dissolves them.
 
-Each prediction is falsifiable in its domain: persistent covariance failure, unilateral shifts, depth without transparency, or collision resolved by elimination counts against the theory as applied there. Findings correct the theory, and the corrected theory opens new findings. This is the self-correction of the science.
+Each prediction is falsifiable in its domain: persistent covariance failure, unilateral shifts, depth without transparency, or collision resolved by elimination counts against enaction as applied there. Findings correct enaction, and the corrected enaction opens new findings. This is the self-correction of the science.
 
 Every domain derives its protocol from one schema: name the transparency indicator, name the configuration indicator, state the coupling manipulation with its control, and fix in advance the outcome that rejects the prediction. In perception the schema runs as follows: transparency is measured by discriminative performance under the node's own exploration — thresholds of notice and report; configuration is measured by the structured differences the arrangement presents — positions, resistances, gradients; the manipulation contrasts active exploration against time-matched passive transport through the same arrangement, holding influx constant across both conditions so that only coupling through movement differs; the prediction is that salience and navigability recover with active exploration and not with passive transport; persistent equal recovery — or transparency shifting while configuration is held fixed and coupling broken — rejects the prediction as applied there.
 
@@ -188,7 +188,7 @@ The inquiry proceeds through systematic scientific methods, including:
 
 · Systematic observation and empirical data collection across interior and exterior manifestations.
 
-· The formulation and testing of structural models and hypotheses, above all those of enactive theory.
+· The formulation and testing of structural models and hypotheses, above all those of enaction.
 
 · Controlled experiments and observational studies, including boundary-restriction and decoupling designs.
 
@@ -220,7 +220,7 @@ However, empirical findings cannot independently establish structural claims.
 
 Material correlations do not establish the articulation they instance. Neural correlates of a perception do not establish what the perception enacts; behavioral regularities do not establish the coupling that sustains them. Empirical descriptions of prevailing configurations do not establish the structure of the field they modulate.
 
-Ontics gathers its own evidence about how interior and exterior operate in coupled conduct across individuals, groups, and institutions, while the examination of structural claims proceeds according to enactive theory.
+Ontics gathers its own evidence about how interior and exterior operate in coupled conduct across individuals, groups, and institutions, while the examination of structural claims proceeds according to enaction.
 
 ## 2. Axiology: The Philosophical Study of Value
 
@@ -264,7 +264,7 @@ Fittingness excludes inducements. Payment for desiring, advantage in desiring, o
 
 Fittingness is ascertained by three independent marks, each checkable without consulting the others. Coherence: the desire stands with S's broader valuational system rather than against it — with what S otherwise retains, seeks, and protects. Knowledge: the desire is formed under sufficient acquaintance with the bearer and with what the having-relation to it contains. Integrity of formation: the desire arose through S's own deliberative formation rather than through conditions that bypass it — coercion, deception, or manipulation of the attitude itself. A desire is fitting when it meets all three together; failure on any one defeats fittingness even where the others hold, as desire formed by deception fails though it coheres.
 
-D\_fit(H(S, x)) := coherence ∧ knowledge ∧ integrity of formation
+D_fit(H(S, x)) := coherence ∧ knowledge ∧ integrity of formation
 
 ### 2.2. The Two Faces of Positive Value
 
@@ -272,11 +272,11 @@ Positive value has two faces, both modifications of the same having-relation.
 
 Retention value: x has retention value for S if and only if S has H(S, x) and S desires to keep, continue, or not lose H(S, x). I possess gold and do not want to lose it.
 
-V\_ret(S, x) := H(S, x) ∧ D(keep H(S, x))
+V_ret(S, x) := H(S, x) ∧ D(keep H(S, x))
 
 Acquisition value: x has acquisition value for S if and only if S lacks H(S, x) and S desires to obtain H(S, x). I lack money and want to have it.
 
-V\_acq(S, x) := ¬H(S, x) ∧ D(obtain H(S, x))
+V_acq(S, x) := ¬H(S, x) ∧ D(obtain H(S, x))
 
 These are not two separate kinds of value. They are two modal profiles of one relation: the desired having-relation is present in retention mode and absent in acquisition mode.
 
@@ -308,7 +308,7 @@ Augmentation is not a third primitive. It is the synthesis of retention and acqu
 
 x has augmentation value for S if and only if S has H(S, x), desires to retain H(S, x), and also desires to acquire a further determination H⁺(S, x) of the same bearer — greater depth, duration, intensity, expression, or extension.
 
-V\_aug(S, x) := H(S, x) ∧ D(H⁺(S, x))
+V_aug(S, x) := H(S, x) ∧ D(H⁺(S, x))
 
 H(S, x) → H⁺(S, x)
 
@@ -366,7 +366,7 @@ Psychological expression does not replace the axiology. It shows how the having-
 
 One thing is more valuable than another for S when it occupies a stronger place in S's desire-structure:
 
-x ≻\_S y := x occupies a stronger place than y in S's desire-structure
+x ≻_S y := x occupies a stronger place than y in S's desire-structure
 
 Relevant dimensions include strength of the pro-attitude; stability and durability of the desire; centrality to S's other values; non-substitutability; coherence with S's broader valuational system; and depth or richness of the having-relation. Such standing is the valence landscape restricted to having-relations. This yields valuableness-for-a-valuer, not an objective ranking: nothing here is attitude-independent, and nothing requires agreement — the comparison is checkable without being impersonal. Some values may be only partially comparable or incommensurable.
 
@@ -424,7 +424,7 @@ But inquiry stops where the verdict begins. Frequencies of approach do not estab
 
 ## Conclusion: Being and Value
 
-Ontics investigates the interior-exterior differentiation itself — the single field in its two complementary dimensions — and generates the theory by which that differentiation is tested.
+Ontics investigates the interior-exterior differentiation itself — the single field in its two complementary dimensions — and articulates enaction, by which that differentiation is tested.
 
 Their position is structuralism rather than physicalism: ontological in its account of structure as such, ontic in its account of beings through the regional sciences; dualistic in the differentiation it sustains, monistic in the single relational whole that no pole generates from itself alone and both differentiate jointly. Spirit and nature are thereby intelligible not as rival substances nor as appearance and underlying mechanism, but as the interior and exterior aspects of one self-relational field, co-produced through enaction.
 

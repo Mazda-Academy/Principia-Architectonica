@@ -6,7 +6,7 @@ Author: Moein Abbasi
 
 ## Preface
 
-Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
+Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Spirit and Nature carried its spirit and nature: the living maintained, the arriving taken, and the exterior configured — investigated by biology, psychology, and physics. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
 
 The question following from that architecture is this. If the field differentiates into distinct nodes defined solely by their relational positions, what must obtain for two such nodes to sustain a persistent coordination across successive moments? The dyad is the minimal case of this problem, and its resolution requires a formal investigation of how autonomous singularities maintain both separation and connection without falling into the corruptions that terminate relation altogether.
 
@@ -118,7 +118,7 @@ If a Begriffsschrift for relational synthesis is to be constructed, it must be i
 
 A function of a higher order is therefore introduced:
 
-Ψ\_t(x, y)
+Ψ_t(x, y)
 
 Unlike a standard mathematical function that reduces its arguments to a singular truthvalue, Ψ operates over a temporal index t. It demands that both arguments x and y remain distinct, autonomous intensive systems while establishing a persistent relational state over successive intervals. The function does not output a truth-value; it outputs the intensive state of the relational field.
 
@@ -128,11 +128,11 @@ Let a be an autonomous singularity. The proposition a = a yields a truth-value b
 
 To generate an intensive temporal series, the identity requires an independent counterpresence b. The relational statement is considered:
 
-Ψ\_t(a, b)
+Ψ_t(a, b)
 
 Here, the Reference of the expression is the actual relational state at time t, while the Sense is the virtual mode of differentiation through which a and b are structurally coordinated. The sense is the intensive difference that persists across the actual states.
 
-The transition from Ψ\_t to Ψ\_{t+1} is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. The structural integrity of Ψ requires that the transition be re-affirmed by the immanent outputs of both a and b through continuous deliberation. Repetition is the form this deliberation takes across the temporal index: each successive state is the renewed actualization of the relation, structurally analogous to what preceded it yet qualitatively transformed, because the deliberation that produces it originates anew from the singularities themselves rather than following from antecedent conditions. This grammatical constraint formalizes Repetition as the eternal return of difference: the persistence of the relational field is not a continuous identity, but a continuous renewal, structurally analogous yet qualitatively transformed in each temporal occurrence. Such renewal is passion thriving: the same field affirmed anew out of fullness, never maintained from need.
+The transition from Ψ_t to Ψ_{t+1} is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. The structural integrity of Ψ requires that the transition be re-affirmed by the immanent outputs of both a and b through continuous deliberation. Repetition is the form this deliberation takes across the temporal index: each successive state is the renewed actualization of the relation, structurally analogous to what preceded it yet qualitatively transformed, because the deliberation that produces it originates anew from the singularities themselves rather than following from antecedent conditions. This grammatical constraint formalizes Repetition as the eternal return of difference: the persistence of the relational field is not a continuous identity, but a continuous renewal, structurally analogous yet qualitatively transformed in each temporal occurrence. Such renewal is passion thriving: the same field affirmed anew out of fullness, never maintained from need.
 
 ### 1.5. Recapitulation: The Grammar of Relational Synthesis
 
@@ -142,7 +142,7 @@ It is the absolute formal law that dictates how separation is overcome without t
 
 The dialectic resolves; repetition returns the same as different. This framework formalizes the latter as the transcendental condition for all genuine duration across autonomous systems.
 
-The relational function Ψ\_t(a, b) requires the reciprocal affirmation of effection and affection, the preservation of boundaries against captivation, and the maintenance of permeability against domination. Repetition, on this account, is not the retrieval of an identical past but the eternal return of difference—the continuous renewal of the relational field through immanent affirmation, each moment drawing its renewing power from the selforiginating capacity of the singularities themselves rather than from antecedent determination.
+The relational function Ψ_t(a, b) requires the reciprocal affirmation of effection and affection, the preservation of boundaries against captivation, and the maintenance of permeability against domination. Repetition, on this account, is not the retrieval of an identical past but the eternal return of difference—the continuous renewal of the relational field through immanent affirmation, each moment drawing its renewing power from the selforiginating capacity of the singularities themselves rather than from antecedent determination.
 
 The structure thereby derived coincides with the order of organic life itself: the living cell maintains itself by the same twofold movement, holding its membrane against dissolution while admitting the world through it, perishing by closure as by dissolution. Abstract derivation and concrete order thus agree with one another, and the grammar is synthetic a priori in character: necessary in its form, yet informative about the world rather than empty within it.
 
@@ -440,7 +440,7 @@ Reciprocal inconsistency occurs when an individual claims a permission or exempt
 
 Relevant equivalence is fixed by the principle's own ground. Let G be the features on which the principle's permission or restriction turns — the conditions it invokes, never the persons it addresses. Two cases are relevantly equivalent when they agree on every feature in G and differ, if at all, only outside it. A difference defeats equivalence only if it belongs to G: urgency defeats equivalence with the ordinary case where the principle turns on stakes, but identity never defeats it, since a ground that turned on who acts would state an exemption rather than a principle, and exemptions do not universalize. The hard case tests the rule rather than breaking it: coercion does not make a relevantly different case of promise-breaking but removes the case from the principle's scope, since a coerced utterance is not self-originating output and no promise was given.
 
-c₁ ~\_G c₂ := agreement on every feature in G
+c₁ ~_G c₂ := agreement on every feature in G
 
 These distinctions are important because not every undesirable consequence constitutes a contradiction. Nor does every conflict of interests establish that an action is morally impermissible.
 

@@ -242,7 +242,7 @@ A perceiver tastes schematics: discrimination and form are co-produced through a
 
 Aesthetic value is direct value with retention and acquisition suspended:
 
-V\_aes(S, x) := D(contemplate H(S, x)) ∧ ¬D(keep H(S, x)) ∧ ¬D(obtain H(S, x))
+V_aes(S, x) := D(contemplate H(S, x)) ∧ ¬D(keep H(S, x)) ∧ ¬D(obtain H(S, x))
 
 The agreeable wants to retain — to consume what pleases. The good wants to acquire — to use what serves. The beautiful wants only to contemplate: the having-relation held in presence, without interest in keeping, consuming, possessing, or using. Purposiveness without purpose is deliberation-form without deed-closure: taste traces schematic chains, aspect to aspect, toward no end — free play instead of resolve.
 

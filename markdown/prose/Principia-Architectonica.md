@@ -41,9 +41,9 @@ The ground they converge upon is synthetic: a single relational field within whi
 
 Every formal joint seated in the text is mirrored in the architectonic, and nothing stands in the architectonic without its textual joint. The architectonic carries only form — never lineage, instruments, methods, or prose. Direction is prose-first: a joint is seated in the text, then mirrored in the architectonic; it enters both or neither.
 
-The work establishes only its own sciences. Physics, psychology, and the rest are not established here and need not be: each is a local modulation of the field, taking structure from the work while keeping its own methods, frameworks, and findings. They accrue as dependent works — taking positions and invariants from the structure, returning findings to its inquiries — without entering it. Their own paradigms may live within the structure on the same terms: judged by fit, never admitted. What a science finds instruments the work; what the work states no science replaces.
+The work establishes only its own sciences: the architectonic, the sciences of being and worth, of spirit and nature, of love and contemplation, of conduct, and of strategy, knowing, and the ground. Beyond these, each domain is a local modulation of the field, taking structure from the work while keeping its own methods, frameworks, and findings. They accrue as dependent works — taking positions and invariants from the structure, returning findings to its inquiries — without entering it. Their own paradigms may live within the structure on the same terms: judged by fit, never admitted. What a science finds instruments the work; what the work states no science replaces.
 
-No new field enters the text: the documents state the system whole, and new domains accrue as dependent works, not new chapters. The architectonic, by contrast, may grow new fields — when demand is high and contributors bring theories and models worth synthesizing, the form takes them in under the same contract, each addition judged as strictly as the first joints.
+No further field enters the text: the documents state the system whole, and new domains accrue as dependent works, not new chapters. The architectonic, by contrast, may grow new fields — when demand is high and contributors bring theories and models worth synthesizing, the form takes them in under the same contract, each addition judged as strictly as the first joints.
 
 ### 4. The License
 
@@ -161,167 +161,167 @@ The mathematical formalization of architectonics is conducted within topos theor
 
 #### 1.3. The Rational Topos
 
-Let C\_R be a small category with finite limits. Let J\_R be a Grothendieck topology on C\_R. The rational topos is defined as:
+Let C_R be a small category with finite limits. Let J_R be a Grothendieck topology on C_R. The rational topos is defined as:
 
-R = Sh(C\_R, J\_R)
+R = Sh(C_R, J_R)
 
 Axiom 1 (Rational Topos Axiom). R is a Grothendieck topos.
 
-Theorem 1. R satisfies the Giraud axioms: finite limits, Cartesian closure, subobject classifier Omega\_R.
+Theorem 1. R satisfies the Giraud axioms: finite limits, Cartesian closure, subobject classifier Omega_R.
 
-Proof: By the Giraud axioms for Grothendieck topoi. Finite limits are pointwise; Cartesian closure follows from sheafification of internal Hom; Omega\_R(A) is the sheaf of J\_R-covering sieves.
+Proof: By the Giraud axioms for Grothendieck topoi. Finite limits are pointwise; Cartesian closure follows from sheafification of internal Hom; Omega_R(A) is the sheaf of J_R-covering sieves.
 
 #### 1.4. Smooth Structure on R
 
-Let Man\_R be the category of smooth rational manifolds. Let SD\_R be the category of synthetic differential rational spaces. Define a functor F\_R: Man\_R -> R embedding smooth rational manifolds into R. The smooth structure on R is the essential image of F\_R, with infinitesimals inherited from SD\_R.
+Let Man_R be the category of smooth rational manifolds. Let SD_R be the category of synthetic differential rational spaces. Define a functor F_R: Man_R -> R embedding smooth rational manifolds into R. The smooth structure on R is the essential image of F_R, with infinitesimals inherited from SD_R.
 
 Axiom 2 (Smooth Rational Topos Axiom). R with the above structure is a smooth topos.
 
 Theorem 2. R is a smooth topos.
 
-Proof: SD\_R is a smooth topos; F\_R preserves smooth structure.
+Proof: SD_R is a smooth topos; F_R preserves smooth structure.
 
-Definition 1. The internal rational real line R\_R in R is the sheaf A -> C^infinity\_R(A, R).
+Definition 1. The internal rational real line R_R in R is the sheaf A -> C^infinity_R(A, R).
 
-Theorem 3. The internal derivative d\_R: R\_R -> Omega^1\_R exists.
+Theorem 3. The internal derivative d_R: R_R -> Omega^1_R exists.
 
 Proof: Defined as the limit of difference quotient using infinitesimals.
 
 #### 1.5. The Rational Field
 
-Definition 2. A rational field is a global element Phi\_R: 1 -> R\_R. The local rational density is ||Phi\_R(x)||^2.
+Definition 2. A rational field is a global element Phi_R: 1 -> R_R. The local rational density is ||Phi_R(x)||^2.
 
-Definition 3 (Rational Edge Set). E\_R subset V\_R times V\_R is defined by:
+Definition 3 (Rational Edge Set). E_R subset V_R times V_R is defined by:
 
-E\_R = { (u,v) | u,v in V\_R, integral over gamma\_{u->v} of ||Phi\_R(x)||^2 dx > theta\_R }
+E_R = { (u,v) | u,v in V_R, integral over gamma_{u->v} of ||Phi_R(x)||^2 dx > theta_R }
 
-where gamma\_{u->v} is the geodesic path in R, theta\_R > 0, and the integral is internal.
+where gamma_{u->v} is the geodesic path in R, theta_R > 0, and the integral is internal.
 
-Axiom 3 (Stationary Rational Action). S\_R[Phi\_R] = integral (||partial\_R Phi\_R||^2 + (lambda\_R/2)||Phi\_R||^4) dV\_R is stationary under variation in Phi\_R.
+Axiom 3 (Stationary Rational Action). S_R[Phi_R] = integral (||partial_R Phi_R||^2 + (lambda_R/2)||Phi_R||^4) dV_R is stationary under variation in Phi_R.
 
-Theorem 4 (Rational Field Equation). Box\_R Phi\_R + lambda\_R ||Phi\_R||^2 Phi\_R = 0.
+Theorem 4 (Rational Field Equation). Box_R Phi_R + lambda_R ||Phi_R||^2 Phi_R = 0.
 
-Proof: Euler-Lagrange variation of the Axiom 3 action in Phi\_R.
+Proof: Euler-Lagrange variation of the Axiom 3 action in Phi_R.
 
-Definition 4. The rational field is closed iff E\_R = E\_R^\*, where E\_R^\* is the transitive closure. The closure is the maximal fixed point of Psi\_R(P) = P union (P o P).
+Definition 4. The rational field is closed iff E_R = E_R^*, where E_R^* is the transitive closure. The closure is the maximal fixed point of Psi_R(P) = P union (P o P).
 
-Theorem 5. There exists a unique fixed point Delta\_R = (Phi\_R, G\_R) such that Phi\_R satisfies the rational field equation and G\_R is the maximal graph embeddable in R under the threshold condition.
+Theorem 5. There exists a unique fixed point Delta_R = (Phi_R, G_R) such that Phi_R satisfies the rational field equation and G_R is the maximal graph embeddable in R under the threshold condition.
 
-Proof: The field equation has a unique solution by internal existence/uniqueness for nonlinear PDEs. The maximal graph is the limit of Delta\_{R(n+1)} = Psi\_R(Delta\_{Rn}), converging by the Banach fixed-point theorem; convergence is Axiom 12, realized by this iteration; Axiom 5 short-circuits length-2 paths: whatever is reached in two steps is already reached in one, so closure preserves the threshold theta\_R, and the Banach limit is maximal among embeddable graphs.
+Proof: The field equation has a unique solution by internal existence/uniqueness for nonlinear PDEs. The maximal graph is the limit of Delta_{R(n+1)} = Psi_R(Delta_{Rn}), converging by the Banach fixed-point theorem; convergence is Axiom 12, realized by this iteration; Axiom 5 short-circuits length-2 paths: whatever is reached in two steps is already reached in one, so closure preserves the threshold theta_R, and the Banach limit is maximal among embeddable graphs.
 
 #### 1.6. The Three Architectonic Invariants
 
-Definition 5 (Mathesis). Mathesis is Delta\_R = (Phi\_R, G\_R). It is the static rational field.
+Definition 5 (Mathesis). Mathesis is Delta_R = (Phi_R, G_R). It is the static rational field.
 
-Theorem 6. Mathesis corresponds to Omega\_R, the subobject classifier of R. Every rational configuration is a subobject classified by Mathesis.
+Theorem 6. Mathesis corresponds to Omega_R, the subobject classifier of R. Every rational configuration is a subobject classified by Mathesis.
 
-Proof: By the Giraud axioms, Omega\_R classifies all subobjects; Mathesis is the tuple (Phi\_R, G\_R); configurations embed in G\_R by Theorem 5, hence are subobjects of Delta\_R = Mathesis, there classified.
+Proof: By the Giraud axioms, Omega_R classifies all subobjects; Mathesis is the tuple (Phi_R, G_R); configurations embed in G_R by Theorem 5, hence are subobjects of Delta_R = Mathesis, there classified.
 
-Definition 6 (Logos). Logos is a coalgebra (X\_R, delta\_R: X\_R -> F\_R(X\_R)) where X\_R is the state space of Phi\_R, F\_R is a functor encoding inferential dynamics, and delta\_R is the transition function generating temporal patterning.
+Definition 6 (Logos). Logos is a coalgebra (X_R, delta_R: X_R -> F_R(X_R)) where X_R is the state space of Phi_R, F_R is a functor encoding inferential dynamics, and delta_R is the transition function generating temporal patterning.
 
-Axiom 4 (Stationary Inferential Action). S\_R[Phi\_R] = integral (1/2) partial\_{mu R} Phi\_R partial\_R^mu Phi\_R dV\_R is stationary under variation in Phi\_R.
+Axiom 4 (Stationary Inferential Action). S_R[Phi_R] = integral (1/2) partial_{mu R} Phi_R partial_R^mu Phi_R dV_R is stationary under variation in Phi_R.
 
-Theorem 7 (Inferential Wave Equation). partial^2 Phi\_R / partial t^2 = c\_R^2 nabla\_R^2 Phi\_R.
+Theorem 7 (Inferential Wave Equation). partial^2 Phi_R / partial t^2 = c_R^2 nabla_R^2 Phi_R.
 
-Proof: Euler-Lagrange variation of the Axiom 4 action in Phi\_R gives Box\_R Phi\_R = 0.
+Proof: Euler-Lagrange variation of the Axiom 4 action in Phi_R gives Box_R Phi_R = 0.
 
-Definition 7. The Logos functor L: R times R -> R is the flow of the inferential wave equation. Edge weights become w\_R(e, t) = w\_{R0}(e) cos(omega\_{Re} t + phi\_{Re}).
+Definition 7. The Logos functor L: R times R -> R is the flow of the inferential wave equation. Edge weights become w_R(e, t) = w_{R0}(e) cos(omega_{Re} t + phi_{Re}).
 
 Theorem 8. Every non-isolated object in R belongs to at least one oscillatory cycle. Proof: The wave equation has oscillatory solutions; any edge forms an oscillator.
 
 Definition 8 (Topos). Topos is the structural field that harmonizes Mathesis and Logos. It is the boundary condition: every cut corresponds to a translation between stasis and traversal.
 
-Definition 9 (Rational Boundary Functor). For S subset R, kappa\_R(S) = { v in R \ S | there exists u in S, (u,v) in E\_R }.
+Definition 9 (Rational Boundary Functor). For S subset R, kappa_R(S) = { v in R \ S | there exists u in S, (u,v) in E_R }.
 
-Axiom 5 (Rational Boundary Axiom). kappa\_R(S) != empty iff S != empty and S != R; kappa\_R(kappa\_R(S)) subset S.
+Axiom 5 (Rational Boundary Axiom). kappa_R(S) != empty iff S != empty and S != R; kappa_R(kappa_R(S)) subset S.
 
-Definition 10. A rational interface is a natural transformation t\_{RS}: kappa\_R(S) -> kappa\_R(R \ S) with transport t\_{Ruv} = integral\_u^v nabla\_R Phi\_R · dx.
+Definition 10. A rational interface is a natural transformation t_{RS}: kappa_R(S) -> kappa_R(R \ S) with transport t_{Ruv} = integral_u^v nabla_R Phi_R · dx.
 
-Theorem 9. For any cut (S, R \ S), ||kappa\_R(S)|| = ||kappa\_R(R \ S)|| when finite.
+Theorem 9. For any cut (S, R \ S), ||kappa_R(S)|| = ||kappa_R(R \ S)|| when finite.
 
-Proof: By symmetry from Boundary Axiom: ||kappa\_R(S)|| := orientation-free flux through one interface traversed both ways.
+Proof: By symmetry from Boundary Axiom: ||kappa_R(S)|| := orientation-free flux through one interface traversed both ways.
 
 #### 1.7. Architectonic Categories and Dynamics
 
-Definition 11 (Node). A node v in V\_R is the equivalence class of incident morphisms.
+Definition 11 (Node). A node v in V_R is the equivalence class of incident morphisms.
 
 Theorem 10. v = w iff they have identical morphism profiles.
 
 Proof: By Definition 11, the node is its incident class; identical classes, identical nodes; Yoneda lemma.
 
-Definition 12 (Polarity). Assign signed weights w\_R(f) = -w\_R(f^{-1}). Define D\_R = (1/2)(A\_R - A\_R^T).
+Definition 12 (Polarity). Assign signed weights w_R(f) = -w_R(f^{-1}). Define D_R = (1/2)(A_R - A_R^T).
 
-Axiom 6 (Polarity Axiom). For distinct u,v, either D\_{Ruv} != 0 or there exists a chain with alternating signs.
+Axiom 6 (Polarity Axiom). For distinct u,v, either D_{Ruv} != 0 or there exists a chain with alternating signs.
 
-Definition 13 (Valence). V\_R(v) = sum\_u A\_{Rvu}. Gradient (nabla\_R V\_R)(v) = sum\_{u in N(v)} (V\_R(u) - V\_R(v)).
+Definition 13 (Valence). V_R(v) = sum_u A_{Rvu}. Gradient (nabla_R V_R)(v) = sum_{u in N(v)} (V_R(u) - V_R(v)).
 
-Axiom 7 (Valence Landscape). Delta\_R V\_R = 0 in regions without nodes, Delta\_R V\_R = rho\_R at nodes.
+Axiom 7 (Valence Landscape). Delta_R V_R = 0 in regions without nodes, Delta_R V_R = rho_R at nodes.
 
-Definition 14 (Barrier). A minimal cut B subset V\_R with kappa\_R(B) = B.
+Definition 14 (Barrier). A minimal cut B subset V_R with kappa_R(B) = B.
 
 Theorem 11. Every finite connected rational topos contains a minimal cut.
 
 Proof: Take any two objects; the set of objects on all paths between them forms a cut; minimal cut is the intersection.
 
-Definition 15 (Path). A sequence of edges from v to w. Path space Gamma\_R(v,w).
+Definition 15 (Path). A sequence of edges from v to w. Path space Gamma_R(v,w).
 
-Theorem 12. Gamma\_R(v,w) != empty iff there is an edge v -> w.
+Theorem 12. Gamma_R(v,w) != empty iff there is an edge v -> w.
 
 Proof: Transitive closure.
 
-Definition 16 (Antinomy Zone). For adjacent regions S,T, C\_R = kappa\_R(S) intersect kappa\_R(T) with nabla\_R V\_{RS} · nabla\_R V\_{RT} < 0.
+Definition 16 (Antinomy Zone). For adjacent regions S,T, C_R = kappa_R(S) intersect kappa_R(T) with nabla_R V_{RS} · nabla_R V_{RT} < 0.
 
-Theorem 13. At an antinomy zone, curvature K\_R = det(nabla\_R^2 V\_R) is negative, forcing bifurcation.
+Theorem 13. At an antinomy zone, curvature K_R = det(nabla_R^2 V_R) is negative, forcing bifurcation.
 
 Proof: Opposing gradients force a transverse saddle (Definition 16); nondegenerate saddle carries negative Hessian determinant; Poincaré-Hopf.
 
-Definition 17 (Memory Tensor). M\_{Rv} = integral\_{kappa\_R(v)} nabla\_R V\_R tensor nabla\_R V\_R dq.
+Definition 17 (Memory Tensor). M_{Rv} = integral_{kappa_R(v)} nabla_R V_R tensor nabla_R V_R dq.
 
-Definition 18 (Metric). g\_R = g\_{R0} + epsilon\_R sum\_v M\_{Rv} delta\_v.
+Definition 18 (Metric). g_R = g_{R0} + epsilon_R sum_v M_{Rv} delta_v.
 
-Axiom 8 (Stationary Structural Action). S\_R[g\_R] = integral (R\_R - 2V\_R) dvol\_R is stationary under variation in g\_R.
+Axiom 8 (Stationary Structural Action). S_R[g_R] = integral (R_R - 2V_R) dvol_R is stationary under variation in g_R.
 
-Theorem 14 (Einstein Equation of Structure). Ric(g\_R) - (1/2) R\_R g\_R = nabla\_R dV\_R.
+Theorem 14 (Einstein Equation of Structure). Ric(g_R) - (1/2) R_R g_R = nabla_R dV_R.
 
-Proof: Variation of the Axiom 8 action in g\_R gives Ric(g\_R) - (1/2) R\_R g\_R from R\_R and nabla\_R dV\_R from V\_R.
+Proof: Variation of the Axiom 8 action in g_R gives Ric(g_R) - (1/2) R_R g_R from R_R and nabla_R dV_R from V_R.
 
 Theorem 15. Geometry is shaped by valence gradients and vice versa.
 
-Proof: Mutual dependence via the equations: g\_R fixes nabla\_R and dvol\_R through which V\_R propagates, and V\_R sources curvature through Axiom 8.
+Proof: Mutual dependence via the equations: g_R fixes nabla_R and dvol_R through which V_R propagates, and V_R sources curvature through Axiom 8.
 
 #### 1.8. Transformational Dynamics of Architectonics
 
-Definition 19 (Emanation). E\_R(Delta\_R) = { S subset Delta\_R | S maximal proper subobject with kappa\_R(S) != empty }.
+Definition 19 (Emanation). E_R(Delta_R) = { S subset Delta_R | S maximal proper subobject with kappa_R(S) != empty }.
 
-Axiom 9. Delta\_R = union\_S S union union\_{S != T} kappa\_R(S) intersect kappa\_R(T).
+Axiom 9. Delta_R = union_S S union union_{S != T} kappa_R(S) intersect kappa_R(T).
 
-Definition 20 (Oscillator). (nu\_R, pi\_R, nu\_R) with dynamic d/dt rho\_R(v,t) = alpha\_R (rho\_{R0} - rho\_R(v,t)) sin(omega\_R t).
+Definition 20 (Oscillator). (nu_R, pi_R, nu_R) with dynamic d/dt rho_R(v,t) = alpha_R (rho_{R0} - rho_R(v,t)) sin(omega_R t).
 
 Theorem 16. Every non-isolated node belongs to at least one oscillator.
 
 Proof: Any edge forms an oscillator; oscillation follows from wave equation.
 
-Theorem 17 (Incompleteness). For any finite S subset Delta\_R, S cannot access the whole without dissolving its boundary.
+Theorem 17 (Incompleteness). For any finite S subset Delta_R, S cannot access the whole without dissolving its boundary.
 
-Proof: If S accesses the whole, E\_S = E\_R, so S = Delta\_R, but then kappa\_R(Delta\_R) = empty, contradicting node existence.
+Proof: If S accesses the whole, E_S = E_R, so S = Delta_R, but then kappa_R(Delta_R) = empty, contradicting node existence.
 
-Definition 21 (Movement). X\_R(m) = -nabla\_R V\_R(m). Geodesic equation nabla\_{dot{gamma}\_R} dot{gamma}\_R = -nabla\_R V\_R(gamma\_R).
+Definition 21 (Movement). X_R(m) = -nabla_R V_R(m). Geodesic equation nabla_{dot{gamma}_R} dot{gamma}_R = -nabla_R V_R(gamma_R).
 
 Theorem 18. Incompleteness generates a non-zero valence gradient at the boundary.
 
 Proof: Since there is a path to the complement, the valence function is non-constant.
 
-Definition 22 (Containment). C subset Delta\_R is contained iff connected, kappa\_R(C) finite non-empty, and &lt;V\_R&gt;\_C > &lt;V\_R&gt;\_{Delta\_R \ C}.
+Definition 22 (Containment). C subset Delta_R is contained iff connected, kappa_R(C) finite non-empty, and <V_R>_C > <V_R>_{Delta_R \ C}.
 
 Axiom 10. Every oscillator with finite period stabilizes into a contained structure.
 
-Definition 23 (Iteration). X^n = { (X\_1,...,X\_n) | X\_i is isomorphic to X and EC(X\_i, X\_{i+1}) }.
+Definition 23 (Iteration). X^n = { (X_1,...,X_n) | X_i is isomorphic to X and EC(X_i, X_{i+1}) }.
 
 Theorem 19. If X is contained, X^n exists for all n.
 
 Proof: Induction; external connection preserved by isomorphism.
 
-Definition 24 (Sampled Factorial Expansion). X^{S} = { X\_sigma | sigma in S }, S sampled permutations of size O(k log k).
+Definition 24 (Sampled Factorial Expansion). X^{S} = { X_sigma | sigma in S }, S sampled permutations of size O(k log k).
 
 Theorem 20. For k >= 3, X^{S} is a connected chain of externally connected copies.
 
@@ -329,43 +329,43 @@ Proof: Erdős-Szekeres yields a monotone subsequence, ordering the copies into a
 
 Definition 25 (Kinetic Equilibrium).
 
-dM\_{Rv}/dt = alpha\_{Rv} J\_{Rv} - beta\_{Rv} M\_{Rv}, J\_{Rv} = integral\_{kappa\_R(v)} X\_R^{?} · dkappa\_R
+dM_{Rv}/dt = alpha_{Rv} J_{Rv} - beta_{Rv} M_{Rv}, J_{Rv} = integral_{kappa_R(v)} X_R^{?} · dkappa_R
 
 Theorem 21 (Solution).
 
-M\_{Rv}(t) = M\_{Rv}(0) exp(-beta\_{Rv} t) + alpha\_{Rv} integral\_0^t exp(-beta\_{Rv}(t - tau)) J\_{Rv}(tau) dtau
+M_{Rv}(t) = M_{Rv}(0) exp(-beta_{Rv} t) + alpha_{Rv} integral_0^t exp(-beta_{Rv}(t - tau)) J_{Rv}(tau) dtau
 
 Proof: Direct integration.
 
-Definition 26 (Core). X\_{R?} = intersection\_{sigma in S} conv{ c\_{R i\_{sigma(1)}}, ..., c\_{R i\_{sigma(k)}} }.
+Definition 26 (Core). X_{R?} = intersection_{sigma in S} conv{ c_{R i_{sigma(1)}}, ..., c_{R i_{sigma(k)}} }.
 
 Theorem 22. The core is non-empty.
 
 Proof: Finite family (Definition 24); Helly's theorem.
 
-Axiom 11 (Collapse). X^{S} => X\_{?} is a fundamental transformation.
+Axiom 11 (Collapse). X^{S} => X_{?} is a fundamental transformation.
 
-Definition 27 (Deconstruction). neg\_R X = kappa\_R^{-1}(kappa\_R(X)) oplus M\_R, with M\_R = integral\_{X\_{R?}} nabla\_R V\_R tensor nabla\_R V\_R dq.
+Definition 27 (Deconstruction). neg_R X = kappa_R^{-1}(kappa_R(X)) oplus M_R, with M_R = integral_{X_{R?}} nabla_R V_R tensor nabla_R V_R dq.
 
-Theorem 23. neg\_R X is a subobject with enhanced metric; neg\_R^2 X = X when memory is integrated; fixed points are boundary-less structures (only Mathesis).
+Theorem 23. neg_R X is a subobject with enhanced metric; neg_R^2 X = X when memory is integrated; fixed points are boundary-less structures (only Mathesis).
 
 Proof: By definition and boundary functor properties.
 
 Definition 28 (Enhanced Seed).
 
-nu\_R^{enh} = nu\_R + sum\_X w\_R(X) exp(-||X - nu\_R||^2 / sigma\_R^2)
+nu_R^{enh} = nu_R + sum_X w_R(X) exp(-||X - nu_R||^2 / sigma_R^2)
 
-Axiom 12 (Enrichment). After each cycle, nu\_R <- nu\_R^{enh}. The sequence converges to Delta\_R. Metric evolves as g\_R^{(n+1)} = g\_R^{(n)} + epsilon\_R sum\_v M\_{Rv}^{(n)} delta\_v.
+Axiom 12 (Enrichment). After each cycle, nu_R <- nu_R^{enh}. The sequence converges to Delta_R. Metric evolves as g_R^{(n+1)} = g_R^{(n)} + epsilon_R sum_v M_{Rv}^{(n)} delta_v.
 
-Theorem 24. The sequence converges to Delta\_R.
+Theorem 24. The sequence converges to Delta_R.
 
 Proof: Gaussian trace is a contraction; Banach fixed-point theorem.
 
-Theorem 25 (Cycle Closure). The cycle nu\_R -> omega\_R -> pi\_R -> kappa\_R -> X^n > X^{S} -> X\_{R?} -> nu\_R^{enh} is a monad in the category of rational networks.
+Theorem 25 (Cycle Closure). The cycle nu_R -> omega_R -> pi_R -> kappa_R -> X^n > X^{S} -> X_{R?} -> nu_R^{enh} is a monad in the category of rational networks.
 
 Proof: Composition of adjunctions yields a monad.
 
-Definition 29 (Telos). Delta\_R^\* such that Delta\_R^\* is isomorphic to Delta\_R and Aut(Delta\_R^\*) = {identity}.
+Definition 29 (Telos). Delta_R^* such that Delta_R^* is isomorphic to Delta_R and Aut(Delta_R^*) = {identity}.
 
 Theorem 26. Mathesis is already the telos.
 
@@ -375,11 +375,11 @@ Proof: By the rational topos axiom.
 
 Theorem 27. The axioms of Architectonics are mutually consistent.
 
-Proof: Construct a model: take C\_R to be a small site (e.g., the category of finite rational structures with the canonical topology; edges transitive, validating Axiom 5). Let R = Sh(C\_R, J\_R). Verify each axiom:
+Proof: Construct a model: take C_R to be a small site (e.g., the category of finite rational structures with the canonical topology; edges transitive, validating Axiom 5). Let R = Sh(C_R, J_R). Verify each axiom:
 
 · Axiom 1: holds by Giraud.
 
-· Axiom 2: R is smooth via embedding from SD\_R.
+· Axiom 2: R is smooth via embedding from SD_R.
 
 · Axiom 3: action stationary; field equation holds by Theorem 4; solutions exist.
 
@@ -767,11 +767,11 @@ The field of these invariants is the ontic field: positions bound to one another
 
 **Recognition.** From the multiplicity of its couplings, a position extracts what it is: the settled sense of its own standing, made explicit against the noise of influx. Recognition is this core brought to self-awareness — the world's return to itself in the position that articulates it.
 
-#### 1.4. Enactive Theory
+#### 1.4. Enaction
 
-Ontics generates a theory: enactive theory. It states, in general form, how interior and exterior produce one another — and how, in life, subject and object come into being at all — and it is the instrument by which ontic claims are tested.
+Ontics articulates enaction. It states, in general form, how interior and exterior produce one another — and how, in life, subject and object come into being at all — and it is the instrument by which ontic claims are tested.
 
-The theory is:
+Enaction holds:
 
 A node enacts its world: interior transparency and exterior configuration are co-produced through recurrent coupling across the boundary, and neither represents nor causes the other.
 
@@ -779,7 +779,7 @@ This is enaction in the sense of Varela, Thompson, and Rosch: what is known is b
 
 A function of a higher order is therefore introduced:
 
-Ω\_t(i, e)
+Ω_t(i, e)
 
 Unlike a standard function that reduces its arguments to a singular value, Ω operates over a temporal index t. It demands that both arguments remain distinct poles — i = T(p), the interior transparency of a position p, and e = C(p), its exterior configuration — while sustaining a determinate articulation over successive intervals. The function does not output a truth-value; it outputs the enacted world: the stable circuit of salience and navigability the coupling sustains.
 
@@ -787,7 +787,7 @@ Enaction is not representation. The interior does not mirror a ready-made exteri
 
 Life is the site of this production in its original form. Subject and object do not precede their relation; both come into being within it. A subject without a world has no where and no when — no configured exterior against which transparency could determine itself. A world without a subject is configuration without a position from which it is articulated — nothing for which anything could be salient. The living node configures its surroundings into a world at the same time as it renders itself transparent as the subject of that world; the two emerge together or not at all.
 
-The theory proceeds through four mechanisms.
+Enaction proceeds through four mechanisms.
 
 **Co-enactment.** Interior and exterior arise together in each cycle. A shift in transparency re-weights the exterior — new differences become salient, others recede — and the re-weighted exterior returns a changed influx that reshapes transparency in turn. Neither move is first; the cycle has no independent starting point. Perception is exploration rather than reception: solidity, distance, and presence are disclosed through the node's own movement and the expectations that movement sustains.
 
@@ -807,11 +807,11 @@ De Jaegher and Di Paolo extend sense-making into the social domain: interaction 
 
 The transition from one state to the next is therefore:
 
-Ω\_t → Ω\_{t+1}
+Ω_t → Ω_{t+1}
 
 The transition is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. It is re-enacted in each cycle through recurrent coupling across the boundary: transparency re-weighting configuration, configuration returning changed influx, each shift reshaping the other in turn.
 
-**Origination.** Every stable subject-object pair is the residue of such a joint emergence. What counts as the subject — the locus of transparency — and what counts as its world — the configuration it navigates — are settled together across cycles of coupling, not fixed in advance. Enactive theory is thereby a theory of life in the strict sense: not a theory of organisms as one topic among others, but a theory of the process by which interiority and exteriority first become determinate.
+**Origination.** Every stable subject-object pair is the residue of such a joint emergence. What counts as the subject — the locus of transparency — and what counts as its world — the configuration it navigates — are settled together across cycles of coupling, not fixed in advance. Enaction is thereby concerned with life in the strict sense: not with organisms as one topic among others, but with the process by which interiority and exteriority first become determinate.
 
 **The living node.** The minimal subject is the position that maintains its own boundary: admitting influx, excluding dissolution, regulating permeability from within. Through this self-maintenance the node holds itself apart from its surroundings enough to stand over against them, and holds itself open enough to be shaped by them. Subject and object are the two faces of this single maintenance — the node as transparent to itself, the world as configured for it. Maintenance is already directedness: continuance held as an end before any end is chosen. Maintenance is needful: the node must take in what it does not already hold, and it can fail — continuance is never secured once but only sustained. Its norms bind for exactly this reason: what cannot be lost bears no significance. Its directedness is its dependence taken up as an end, freedom emerging with need rather than against it. Jonas names this condition needful freedom. The node produces and maintains its own parts — boundary, organs of influx, and the very processes that sustain them. This self-production is why cognition belongs to every living system and not only to those with minds: to maintain oneself as distinct is already to distinguish what matters.
 
@@ -819,11 +819,11 @@ Maturana and Varela name this self-production autopoiesis: the network of proces
 
 The same ground excludes what merely executes. Were correct operation enough for understanding, the simplest engine of correct operations would understand — yet it undergoes nothing: no boundary maintained from within, no succession risked, no influx that matters to its continuance. What is missing is therefore not further operations but undergoing itself, and no accumulation of operations supplies it. An engine that executed the field's grammar in full would derive without apprehending, for apprehension is the undergoing the execution never performs.
 
-**Consciousness and Being.** Enactive theory yields the identity of consciousness and Being. Being is disclosed only through consciousness: without a position of transparency, configuration articulates nothing for anything. Consciousness is possible only through Being: without configured exteriority, transparency has no content and no where or when. The two are not separate orders but the same field taken from its two sides — Being rendered transparent to itself, transparency configured as world. Awareness and will are the poles of the former aspect; space and time the poles of the latter; and their joint differentiation is what life is.
+**Consciousness and Being.** Enaction yields the identity of consciousness and Being. Being is disclosed only through consciousness: without a position of transparency, configuration articulates nothing for anything. Consciousness is possible only through Being: without configured exteriority, transparency has no content and no where or when. The two are not separate orders but the same field taken from its two sides — Being rendered transparent to itself, transparency configured as world. Awareness and will are the poles of the former aspect; space and time the poles of the latter; and their joint differentiation is what life is.
 
 **The semiotic ascent.** Signification ascends by levels, each presupposing the one below. Life brings forth significance relative to continuance; consciousness takes significance up under identity, what is disclosed directed by will; the sign stabilizes significance between positions, so that what is salient for one can be borne to another and held steady across generations; language articulates signs into a system that can be turned upon anything, including itself. No level replaces the one beneath it: language is still the act of a living node that must maintain itself, and every utterance spends the maintenance it presupposes. Meaning at every level is significance for a subject that maintains itself. Zlatev names this ascent the semiotic hierarchy: life, consciousness, sign function, language.
 
-The theory predicts, for any investigated domain:
+Enaction predicts, for any investigated domain:
 
 1. Covariance under coupling: measures of interior transparency and measures of exterior configuration covary while coupling holds, and decouple when coupling is broken.
 
@@ -837,7 +837,7 @@ The theory predicts, for any investigated domain:
 
 6. Participatory emergence: coupled positions generate coordinations — shared salience, joint navigation — that no participant exhibits in isolation, and dissolution of the coupling dissolves them.
 
-Each prediction is falsifiable in its domain: persistent covariance failure, unilateral shifts, depth without transparency, or collision resolved by elimination counts against the theory as applied there. Findings correct the theory, and the corrected theory opens new findings. This is the self-correction of the science.
+Each prediction is falsifiable in its domain: persistent covariance failure, unilateral shifts, depth without transparency, or collision resolved by elimination counts against enaction as applied there. Findings correct enaction, and the corrected enaction opens new findings. This is the self-correction of the science.
 
 Every domain derives its protocol from one schema: name the transparency indicator, name the configuration indicator, state the coupling manipulation with its control, and fix in advance the outcome that rejects the prediction. In perception the schema runs as follows: transparency is measured by discriminative performance under the node's own exploration — thresholds of notice and report; configuration is measured by the structured differences the arrangement presents — positions, resistances, gradients; the manipulation contrasts active exploration against time-matched passive transport through the same arrangement, holding influx constant across both conditions so that only coupling through movement differs; the prediction is that salience and navigability recover with active exploration and not with passive transport; persistent equal recovery — or transparency shifting while configuration is held fixed and coupling broken — rejects the prediction as applied there.
 
@@ -855,7 +855,7 @@ The inquiry proceeds through systematic scientific methods, including:
 
 · Systematic observation and empirical data collection across interior and exterior manifestations.
 
-· The formulation and testing of structural models and hypotheses, above all those of enactive theory.
+· The formulation and testing of structural models and hypotheses, above all those of enaction.
 
 · Controlled experiments and observational studies, including boundary-restriction and decoupling designs.
 
@@ -887,7 +887,7 @@ However, empirical findings cannot independently establish structural claims.
 
 Material correlations do not establish the articulation they instance. Neural correlates of a perception do not establish what the perception enacts; behavioral regularities do not establish the coupling that sustains them. Empirical descriptions of prevailing configurations do not establish the structure of the field they modulate.
 
-Ontics gathers its own evidence about how interior and exterior operate in coupled conduct across individuals, groups, and institutions, while the examination of structural claims proceeds according to enactive theory.
+Ontics gathers its own evidence about how interior and exterior operate in coupled conduct across individuals, groups, and institutions, while the examination of structural claims proceeds according to enaction.
 
 ### 2. Axiology: The Philosophical Study of Value
 
@@ -931,7 +931,7 @@ Fittingness excludes inducements. Payment for desiring, advantage in desiring, o
 
 Fittingness is ascertained by three independent marks, each checkable without consulting the others. Coherence: the desire stands with S's broader valuational system rather than against it — with what S otherwise retains, seeks, and protects. Knowledge: the desire is formed under sufficient acquaintance with the bearer and with what the having-relation to it contains. Integrity of formation: the desire arose through S's own deliberative formation rather than through conditions that bypass it — coercion, deception, or manipulation of the attitude itself. A desire is fitting when it meets all three together; failure on any one defeats fittingness even where the others hold, as desire formed by deception fails though it coheres.
 
-D\_fit(H(S, x)) := coherence ∧ knowledge ∧ integrity of formation
+D_fit(H(S, x)) := coherence ∧ knowledge ∧ integrity of formation
 
 #### 2.2. The Two Faces of Positive Value
 
@@ -939,11 +939,11 @@ Positive value has two faces, both modifications of the same having-relation.
 
 Retention value: x has retention value for S if and only if S has H(S, x) and S desires to keep, continue, or not lose H(S, x). I possess gold and do not want to lose it.
 
-V\_ret(S, x) := H(S, x) ∧ D(keep H(S, x))
+V_ret(S, x) := H(S, x) ∧ D(keep H(S, x))
 
 Acquisition value: x has acquisition value for S if and only if S lacks H(S, x) and S desires to obtain H(S, x). I lack money and want to have it.
 
-V\_acq(S, x) := ¬H(S, x) ∧ D(obtain H(S, x))
+V_acq(S, x) := ¬H(S, x) ∧ D(obtain H(S, x))
 
 These are not two separate kinds of value. They are two modal profiles of one relation: the desired having-relation is present in retention mode and absent in acquisition mode.
 
@@ -975,7 +975,7 @@ Augmentation is not a third primitive. It is the synthesis of retention and acqu
 
 x has augmentation value for S if and only if S has H(S, x), desires to retain H(S, x), and also desires to acquire a further determination H⁺(S, x) of the same bearer — greater depth, duration, intensity, expression, or extension.
 
-V\_aug(S, x) := H(S, x) ∧ D(H⁺(S, x))
+V_aug(S, x) := H(S, x) ∧ D(H⁺(S, x))
 
 H(S, x) → H⁺(S, x)
 
@@ -1033,7 +1033,7 @@ Psychological expression does not replace the axiology. It shows how the having-
 
 One thing is more valuable than another for S when it occupies a stronger place in S's desire-structure:
 
-x ≻\_S y := x occupies a stronger place than y in S's desire-structure
+x ≻_S y := x occupies a stronger place than y in S's desire-structure
 
 Relevant dimensions include strength of the pro-attitude; stability and durability of the desire; centrality to S's other values; non-substitutability; coherence with S's broader valuational system; and depth or richness of the having-relation. Such standing is the valence landscape restricted to having-relations. This yields valuableness-for-a-valuer, not an objective ranking: nothing here is attitude-independent, and nothing requires agreement — the comparison is checkable without being impersonal. Some values may be only partially comparable or incommensurable.
 
@@ -1091,11 +1091,179 @@ But inquiry stops where the verdict begins. Frequencies of approach do not estab
 
 ### Conclusion: Being and Value
 
-Ontics investigates the interior-exterior differentiation itself — the single field in its two complementary dimensions — and generates the theory by which that differentiation is tested.
+Ontics investigates the interior-exterior differentiation itself — the single field in its two complementary dimensions — and articulates enaction, by which that differentiation is tested.
 
 Their position is structuralism rather than physicalism: ontological in its account of structure as such, ontic in its account of beings through the regional sciences; dualistic in the differentiation it sustains, monistic in the single relational whole that no pole generates from itself alone and both differentiate jointly. Spirit and nature are thereby intelligible not as rival substances nor as appearance and underlying mechanism, but as the interior and exterior aspects of one self-relational field, co-produced through enaction.
 
 Axiology articulates the worth of that differentiation — what the field’s configurations are for the valuers that inhabit it — through the having-relation in its present, absent, extended, threatened, and mediated forms, realized biologically as regulated access and psychologically as lived desire and significance.
+
+---
+
+## SPIRIT & NATURE
+
+Biology, Psychology, and Physics — The Regional Sciences of Spirit and Nature
+
+Author: Moein Abbasi
+
+### Preface
+
+Being and Value carried the field into its standing and its worth: being as such, investigated by ontics, and desirability of the having-relation, articulated by axiology.
+
+What stands and what is worth having meet, in every region, as spirit and nature: the interior and exterior aspects differentiated jointly, investigated here in the three sciences in which their joint differentiation is the subject — biology the living, psychology mind, physics the exterior in abstraction. First the living, in which interiority first maintains itself; then mind, in which interiority is developed to representation; then the exterior, pursued to its limit in abstraction from spirit. Ontics states the field as such; what follows states its three regional differentiations. All three presuppose the field ontics investigates. Biology and psychology take the worth axiology articulates up within their own movements — the living valuing before deliberation, mind taking what is worth taking — while physics pursues the exterior apart from worth, to its limit in abstraction from spirit.
+
+### 1. Biology
+
+#### 1.1. Definition and Foundational Axiom
+
+Biology is the science of the living node: the self-maintaining configuration within morphospace, enacted through development. Its subject is organic form as maintained, not mere matter as configured.
+
+Its foundational axiom is: the living maintains itself as one configuration within morphospace through irreversible development; interior and exterior differentiate jointly at its boundary, and neither pole generates the other alone.
+
+#### 1.2. The Invariants of Biology
+
+**Morphospace.** The mathesis of biology: the space of possible organic forms, within which each actual organism holds one configuration. What is actual is never the whole of the possible; the organism stands somewhere in morphospace, and its standing is maintained, not given.
+
+**Development.** The logos of biology: irreversible succession from seed through morphogenesis to maturity and dissolution — ontogeny, and across generations phylogeny. The form is enacted, not unfolded; neither contained in the origin as a miniature nor imposed from without alone, since environmental modulation enters every stage.
+
+**Organism.** The topos of biology: the unity of standing form and successive development — a morphospace position held through developmental traversal. The same membrane movement maintains the boundary against dissolution and admits the world; pure closure starves, pure openness dissolves. Spirit appears here minimally, as irritability and valence gradients, the first degrees of transparency; nature appears as configuration.
+
+#### 1.3. The Categories of Biology
+
+· Organism: the living whole; form maintained through development.
+
+· Function: the work a part does in the whole; form ordered toward ends.
+
+· Evolution: descent with modification; the long succession in which morphospace itself shifts.
+
+· Boundary: the membrane threshold at which interior and exterior differentiate jointly; what holds itself against dissolution while admitting the world.
+
+· Position: a form-place in morphospace; where the organism stands among the possible.
+
+· Stage: a succession-place in development; when the organism stands in its traversal from seed to dissolution.
+
+· Lineage: the descent line across generations, along which inherited configuration drifts.
+
+· Variation: departure from the inherited configuration; what development and lineage have to work on.
+
+#### 1.4. The Dynamics of Biology
+
+Maintenance holds the boundary: closure against dissolution, openness to influx, neither without the other. Development traverses the stages: ontogenetic succession enacted, not unfolded — neither contained in the origin as a miniature nor imposed from without alone, since environmental modulation enters every stage. Lineage drift extends the traversal across generations: autopoietic organization preserved while forms shift, descent with modification reconfiguring morphospace itself. No stage is surveyed from without while it is lived through; development is undergone by the organism, irreversibly, at its own locus. The organism reshapes the selective conditions its lineage inherits — constructed surroundings persist as ecological inheritance, so development is undergone in a world the living has partly made. Nor is variation raw material awaiting selection alone: ontogeny filters what can vary, and development biases the direction lineage drift can take.
+
+#### 1.5. Method: Real, Actual, Empirical
+
+Biology investigates its domain across the three levels: the Real of developmental and genetic networks and autopoietic organization, the generative mechanisms by which form maintains and shifts itself; the Actual of phenotypic events and lineage transitions, what occurs; the Empirical of organismic observation, niche-construction designs, and developmental-bias paradigms (Odling-Smee), what is met with. Biology ends where maintenance ends: the corpse and the crystal belong to chemistry, not to the living — dissolution honored as the boundary of the science, not its refutation.
+
+#### 1.6. The Corruptions of Biology
+
+**Mechanism.** Denies Organism: the whole as nothing but chemistry, maintenance as an appearance over parts. Defeat: exhibit maintenance doing work no part does alone — the boundary that admits and refuses, without which the parts themselves disperse.
+
+**Fixity.** Denies Evolution: types immutable, morphospace frozen, drift an illusion. Defeat: exhibit lineage drift — inherited configuration shifted across generations, the possible reconfigured by the actual.
+
+**Chance.** Denies Function: form as pure accident, no work anywhere, organs as coincidences. Defeat: exhibit the part whose removal collapses the work of the whole.
+
+### 2. Psychology
+
+#### 2.1. Definition and Foundational Axiom
+
+Psychology is the science of mind: the interior pole developed to representation, memory, and deliberation, investigated under the condition of phenomenal consciousness. Its positional framework is mind itself — standings held as concepts, memories, and anticipations.
+
+Its foundational axiom is: mind takes what arrives in terms of standing positions, disclosing the stimulus and revising the positions at once; nothing is taken that leaves both sides as it found them.
+
+#### 2.2. The Invariants of Psychology
+
+**Mind.** The mathesis of psychology: the positional framework itself — standings held as concepts, memories, and anticipations, each a position from which what arrives is taken. The mind stands somewhere toward every stimulus before the stimulus arrives.
+
+**Stimulus.** The logos of psychology: what arrives — sensible influx from without and formal influx from the mind's own standings, trains of thought included, since thought undergone is undergone succession like any other. Each arrival is undergone at the locus, irreversibly, and passes.
+
+**Interpretation.** The topos of psychology: the taking of what arrives in terms of standing positions, by which stimulus is disclosed and mind is revised at once. No genuine interpretation leaves both sides as it found them. Nature appears here as constraint, since the stimulus resists arbitrary reading.
+
+Consciousness is not among these invariants. Awareness and will are the interior as such, as ontics states them; psychology takes neither as its object — its object is mind as the standings by which what arrives is taken. The first-person character as lived belongs to phenomenology, which describes it from within; fixed as an object it ceases to be what it is, and its complete investigation is not psychology's aim. From consciousness psychology takes only the condition — that there is undergoing at all — and works entirely on the takings: mind, stimulus, interpretation.
+
+#### 2.3. The Categories of Psychology
+
+· Perception: the arrival of stimulus into position.
+
+· Memory: positions retained across succession — the trace by which the standing persists through what passes, without which nothing arriving could be taken as anything.
+
+· Thought: traversal among retained positions toward interpretation.
+
+· Position: a standing — concept, memory, anticipation — from which what arrives is taken.
+
+· Threshold: the boundary degree at which arrival registers; below it, influx passes untaken.
+
+· Transparency: the degree to which standings are rendered explicit to the locus, from dim undergoing to lucid grasp.
+
+#### 2.4. The Dynamics of Psychology
+
+Perception arrives, memory retains, thought traverses, interpretation unites — and revised positions condition what the next arrival is taken as. The loop runs one way: no interpretation precedes its stimulus, and no perception bypasses standing positions. Taking proceeds by anticipation corrected against arrival: standing positions predict, the stimulus corrects, and the model updates only where prediction fails. Each circuit leaves the mind standing elsewhere than it stood, which is why the same stimulus twice met is never twice the same taking.
+
+#### 2.5. Method: Real, Actual, Empirical
+
+Psychology investigates its domain across the three levels: the Real of cognitive architectures and transparency structures, the generative arrangements by which standings hold and shift; the Actual of lived intentional acts and affective states, what is undergone; the Empirical of behavioral and introspective report and prediction-error paradigms (Helmholtz's unconscious inference; Friston), what is shown and said. Psychology ends at the boundary of the taken: firings as firings belong to the organism's signaling, not to mind — they enter psychology only as taken, as stimulus, retention, or traversal.
+
+#### 2.6. The Corruptions of Psychology
+
+**Projection.** Denies Perception: nothing arrives; the mind reads only itself, and constraint is self-deception. Defeat: exhibit a reading forced by what arrived against the mind's prior standings — disclosure the standing positions did not contain.
+
+**Flux.** Denies Memory: nothing retained; each moment begins anew, and recognition is an illusion. Defeat: exhibit recognition — a taking-as that only retained positions make possible, unintelligible from the instant alone.
+
+**Behaviorism.** Denies Thought: input-output without interior traversal, mind as an empty interval between stimulus and response. Defeat: exhibit revision — the taker changed by what was taken, where no change in output accounts for the change in the taking.
+
+### 3. Physics
+
+#### 3.1. Definition and Foundational Axiom
+
+Physics is the science of exteriority in abstraction from spirit: configuration without standpoint, pursued to its limit. Its power is this abstraction: the exterior pole articulated without remainder, lawful to the last detail.
+
+Its foundational axiom is: the exterior is determinable as space, time, and their joint determination; every physical determination fixes a somewhere, a somewhen, or both jointly. Representation is not undergoing — a time with no undergoing is exteriority without standpoint, the reading without the passage.
+
+#### 3.2. The Invariants of Physics
+
+**Space.** The mathesis of physics: the form of coexistence — the pure potential for anything to be somewhere, the standing pole of physical determination.
+
+**Time.** The logos of physics: irreversible succession ordered as before and after — change bound to temporal order, the rule of becoming by which the later is fixed through the earlier. Representation is not undergoing: a time with no undergoing is exteriority without standpoint, the reading without the passage.
+
+**Spacetime.** The topos of physics: simultaneity and joint determination — somewhere and somewhen fixed as one determination. At the locus of observation physics encounters its own boundary: configuration requires a standpoint, and the reading requires a reader — spirit returns not as an object among objects but as the condition of the determination.
+
+#### 3.3. The Categories of Physics
+
+· Substance: permanence through change; that which persists as position.
+
+· Causality: irreversible succession; becoming bound to before and after.
+
+· Reciprocal interaction: mutual determination; positions fixed together.
+
+· Event: a joint determination — a somewhere and a somewhen fixed together; the atom of spacetime.
+
+· Trajectory: a succession of positions ordered in time; becoming traced.
+
+· Field: configuration extended across positions — metric fields and state vectors in their respective registers, the generative mechanisms of the Real.
+
+· Boundary: the locus of observation — the finite cut at which the unconditioned is restrictively sampled, and succession must be undergone irreversibly.
+
+· Pointer state: a sampling artifact — definiteness produced by finite restriction, found at the boundary, never in the unconditioned field.
+
+#### 3.4. The Dynamics of Physics
+
+Traversal is continuous: wave dynamics are primary, and the wave moves — timestamps and localized particles are sampling artifacts, cutoffs imposed by finite boundaries upon an unconditioned field, not its fundamental substrates. Decoherence is the boundary transformation: when the continuous field is accessed by a finite node, succession undergone irreversibly forces potentiality into pointer states. Nothing is destroyed; the field retains coherence unconditioned — definiteness is the price of the reading. The environment selects which definiteness results: interaction singles out the pointer states that survive it, environmentally-induced superselection discarding the rest. The two regional extractions clash as a genuine antinomy: the metric extraction isolates positional stasis, the wave extraction isolates dynamic traversal, and each is complete in its region yet incompatible as a whole. Their isomorphism is the resolution direction: a single stationary action extremized both ways yields metric curvature sourced by valence gradients on the one side and wave propagation on the other — and bulk-boundary duality reads bulk stasis and boundary dynamics as dual expressions of one transformation across the cut, bulk the domain of position and unity, boundary the domain of traversal.
+
+#### 3.5. Method: Real, Actual, Empirical
+
+Physics investigates its domain across the three levels: the Real of metric fields and state vectors, the generative mechanisms of configuration and traversal; the Actual of spacetime events and field interactions, what occurs; the Empirical of instrumental measurement, interference-loss and einselection paradigms (Zurek), and the conjectured bulk-boundary correspondence (Maldacena) as open program — what finite nodes register at their boundaries. Physics ends at the standpoint: the reader is its condition, never its object — a physics of the reader as reader would no longer be physics but psychology, and the crossing must be marked as a bridge, never blurred.
+
+#### 3.6. The Corruptions of Physics
+
+**Flux.** Denies Substance: nothing persists; pure becoming without permanence, positions without anything that holds them. Defeat: exhibit conservation — what persists through every traversal, the invariants contemplation extracts from variation.
+
+**Block.** Denies Causality: all times equally real; becoming illusory, succession a perspective trick of the locus. Defeat: exhibit irreversibility — decoherence runs one way; the boundary transformation undergone cannot be un-undergone, and no surveying standpoint exists from which the reading is unread.
+
+**Instrumentalism.** Denies Reciprocal interaction: laws as mere calculating devices, spacetime unity unreal, the joint determination a convenience. Defeat: exhibit confirmed joint determination beyond either side alone — a bulk-boundary correspondence answering where neither bulk theory nor boundary theory by itself foresaw.
+
+### 4. Conclusion: Spirit and Nature
+
+Spirit and nature are nowhere two substances and nowhere appearance and mechanism: in the living they differentiate jointly at the maintaining boundary, in mind at the taking of what arrives, in the exterior as configuration without standpoint. No pole generates the other in any of the three sciences — the organism maintains what chemistry does not supply, the reading is constrained by what the positions did not contain, the determination requires a standpoint physics does not supply.
+
+All three presuppose the field ontics investigates. The worth axiology articulates is at work within the first two — the living valuing before deliberation, mind taking what is worth taking — while the exterior stands configured for standpoints that weigh it, which physics reaches as its limit, not its ground. Love takes up the standing kept here in division, contemplation in suspension.
 
 ---
 
@@ -1343,7 +1511,7 @@ A perceiver tastes schematics: discrimination and form are co-produced through a
 
 Aesthetic value is direct value with retention and acquisition suspended:
 
-V\_aes(S, x) := D(contemplate H(S, x)) ∧ ¬D(keep H(S, x)) ∧ ¬D(obtain H(S, x))
+V_aes(S, x) := D(contemplate H(S, x)) ∧ ¬D(keep H(S, x)) ∧ ¬D(obtain H(S, x))
 
 The agreeable wants to retain — to consume what pleases. The good wants to acquire — to use what serves. The beautiful wants only to contemplate: the having-relation held in presence, without interest in keeping, consuming, possessing, or using. Purposiveness without purpose is deliberation-form without deed-closure: taste traces schematic chains, aspect to aspect, toward no end — free play instead of resolve.
 
@@ -1487,7 +1655,7 @@ Author: Moein Abbasi
 
 ### Preface
 
-Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
+Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Spirit and Nature carried its spirit and nature: the living maintained, the arriving taken, and the exterior configured — investigated by biology, psychology, and physics. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
 
 The question following from that architecture is this. If the field differentiates into distinct nodes defined solely by their relational positions, what must obtain for two such nodes to sustain a persistent coordination across successive moments? The dyad is the minimal case of this problem, and its resolution requires a formal investigation of how autonomous singularities maintain both separation and connection without falling into the corruptions that terminate relation altogether.
 
@@ -1599,7 +1767,7 @@ If a Begriffsschrift for relational synthesis is to be constructed, it must be i
 
 A function of a higher order is therefore introduced:
 
-Ψ\_t(x, y)
+Ψ_t(x, y)
 
 Unlike a standard mathematical function that reduces its arguments to a singular truthvalue, Ψ operates over a temporal index t. It demands that both arguments x and y remain distinct, autonomous intensive systems while establishing a persistent relational state over successive intervals. The function does not output a truth-value; it outputs the intensive state of the relational field.
 
@@ -1609,11 +1777,11 @@ Let a be an autonomous singularity. The proposition a = a yields a truth-value b
 
 To generate an intensive temporal series, the identity requires an independent counterpresence b. The relational statement is considered:
 
-Ψ\_t(a, b)
+Ψ_t(a, b)
 
 Here, the Reference of the expression is the actual relational state at time t, while the Sense is the virtual mode of differentiation through which a and b are structurally coordinated. The sense is the intensive difference that persists across the actual states.
 
-The transition from Ψ\_t to Ψ\_{t+1} is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. The structural integrity of Ψ requires that the transition be re-affirmed by the immanent outputs of both a and b through continuous deliberation. Repetition is the form this deliberation takes across the temporal index: each successive state is the renewed actualization of the relation, structurally analogous to what preceded it yet qualitatively transformed, because the deliberation that produces it originates anew from the singularities themselves rather than following from antecedent conditions. This grammatical constraint formalizes Repetition as the eternal return of difference: the persistence of the relational field is not a continuous identity, but a continuous renewal, structurally analogous yet qualitatively transformed in each temporal occurrence. Such renewal is passion thriving: the same field affirmed anew out of fullness, never maintained from need.
+The transition from Ψ_t to Ψ_{t+1} is not determined by the prior state alone. If it were, the system would be governed by mechanical succession. The structural integrity of Ψ requires that the transition be re-affirmed by the immanent outputs of both a and b through continuous deliberation. Repetition is the form this deliberation takes across the temporal index: each successive state is the renewed actualization of the relation, structurally analogous to what preceded it yet qualitatively transformed, because the deliberation that produces it originates anew from the singularities themselves rather than following from antecedent conditions. This grammatical constraint formalizes Repetition as the eternal return of difference: the persistence of the relational field is not a continuous identity, but a continuous renewal, structurally analogous yet qualitatively transformed in each temporal occurrence. Such renewal is passion thriving: the same field affirmed anew out of fullness, never maintained from need.
 
 #### 1.5. Recapitulation: The Grammar of Relational Synthesis
 
@@ -1623,7 +1791,7 @@ It is the absolute formal law that dictates how separation is overcome without t
 
 The dialectic resolves; repetition returns the same as different. This framework formalizes the latter as the transcendental condition for all genuine duration across autonomous systems.
 
-The relational function Ψ\_t(a, b) requires the reciprocal affirmation of effection and affection, the preservation of boundaries against captivation, and the maintenance of permeability against domination. Repetition, on this account, is not the retrieval of an identical past but the eternal return of difference—the continuous renewal of the relational field through immanent affirmation, each moment drawing its renewing power from the selforiginating capacity of the singularities themselves rather than from antecedent determination.
+The relational function Ψ_t(a, b) requires the reciprocal affirmation of effection and affection, the preservation of boundaries against captivation, and the maintenance of permeability against domination. Repetition, on this account, is not the retrieval of an identical past but the eternal return of difference—the continuous renewal of the relational field through immanent affirmation, each moment drawing its renewing power from the selforiginating capacity of the singularities themselves rather than from antecedent determination.
 
 The structure thereby derived coincides with the order of organic life itself: the living cell maintains itself by the same twofold movement, holding its membrane against dissolution while admitting the world through it, perishing by closure as by dissolution. Abstract derivation and concrete order thus agree with one another, and the grammar is synthetic a priori in character: necessary in its form, yet informative about the world rather than empty within it.
 
@@ -1921,7 +2089,7 @@ Reciprocal inconsistency occurs when an individual claims a permission or exempt
 
 Relevant equivalence is fixed by the principle's own ground. Let G be the features on which the principle's permission or restriction turns — the conditions it invokes, never the persons it addresses. Two cases are relevantly equivalent when they agree on every feature in G and differ, if at all, only outside it. A difference defeats equivalence only if it belongs to G: urgency defeats equivalence with the ordinary case where the principle turns on stakes, but identity never defeats it, since a ground that turned on who acts would state an exemption rather than a principle, and exemptions do not universalize. The hard case tests the rule rather than breaking it: coercion does not make a relevantly different case of promise-breaking but removes the case from the principle's scope, since a coerced utterance is not self-originating output and no promise was given.
 
-c₁ ~\_G c₂ := agreement on every feature in G
+c₁ ~_G c₂ := agreement on every feature in G
 
 These distinctions are important because not every undesirable consequence constitutes a contradiction. Nor does every conflict of interests establish that an action is morally impermissible.
 
@@ -2499,7 +2667,7 @@ Conclusion of the Principia Architectonica
 
 Author: Moein Abbasi
 
-The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within — and every enactment of it stands within a ground that is itself divine, as is all that stands.
+The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, the living maintained, the arriving taken, the exterior configured, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within — and every enactment of it stands within a ground that is itself divine, as is all that stands.
 
 ### 1. The Field
 
@@ -2517,7 +2685,13 @@ Where a subject stands to what it holds in the having-relation, worth is weighed
 
 Beneath deliberation, influx is already judged by its bearing on continuance — the first depth of valuation, before any ego enters. Worth so weighed is presupposed by what follows: love takes it up in division, contemplation in suspension.
 
-### 3. Love and Contemplation
+### 3. Spirit and Nature
+
+The living maintains itself against dissolution while admitting the world; mind takes what arrives in terms of standing positions, disclosing the stimulus and revising the positions at once; the exterior is configured as space, time, and their joint determination. In each regional science spirit and nature differentiate jointly — interiority maintaining, taking, and conditioning, exteriority configured, arriving, and determined — and neither pole generates the other in any of the three.
+
+The organism holds form through development, interpretation holds stimulus and position as one reading, spacetime holds somewhere and somewhen as one determination. Each unity is a topos: not a third thing added to the two poles but the poles held as one field.
+
+### 4. Love and Contemplation
 
 Love keeps presence and wills becoming. What is is held as it is — acceptance without merit and without price; completion is pursued and never possessed, willed as the other's own good and never set as a condition; and both are sustained jointly through the relation, enacted in contemplation without gross movement.
 
@@ -2525,7 +2699,7 @@ Scope follows from the form. Nothing is admitted beforehand and nothing barred, 
 
 Contemplation tastes schematics without keeping or consuming. The bearer is held in attention — neither retained as possession nor spent as means — and retention and acquisition stand suspended while tasting lasts.
 
-### 4. Conduct
+### 5. Conduct
 
 Action pursues ends through means. The agent confronts real possibilities, deliberates, and issues a deed that is its own: a prepared impulse becomes a deed only through non-refusal, withheld or released in the interval before enactment, so authorship is never transferred to antecedent processing.
 
@@ -2533,7 +2707,7 @@ Where singularities meet, relation persists only by reciprocal affirmation: effe
 
 Obligation binds where universalization preserves. Maxims whose universal enactment would undo the relation they presuppose fail the criterion; what survives binds every singularity alike. The binding is discerned, never handed down: no singularity legislates for another, and morality is discerned in attention to the shared world.
 
-### 5. Strategy, Knowing, and the Ground
+### 6. Strategy, Knowing, and the Ground
 
 Where ends are pursued against others pursuing ends of their own, counsel replaces law. Plurality, ignorance, and interdependence admit no standpoint outside the field: moves are read, commitments staked, reputations kept or spent — and proof here is survival. Verdicts belong elsewhere, to worth and to obligation.
 

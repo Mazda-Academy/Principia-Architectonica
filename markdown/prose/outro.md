@@ -4,7 +4,7 @@ Conclusion of the Principia Architectonica
 
 Author: Moein Abbasi
 
-The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within — and every enactment of it stands within a ground that is itself divine, as is all that stands.
+The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, the living maintained, the arriving taken, the exterior configured, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within — and every enactment of it stands within a ground that is itself divine, as is all that stands.
 
 ## 1. The Field
 
@@ -22,7 +22,13 @@ Where a subject stands to what it holds in the having-relation, worth is weighed
 
 Beneath deliberation, influx is already judged by its bearing on continuance — the first depth of valuation, before any ego enters. Worth so weighed is presupposed by what follows: love takes it up in division, contemplation in suspension.
 
-## 3. Love and Contemplation
+## 3. Spirit and Nature
+
+The living maintains itself against dissolution while admitting the world; mind takes what arrives in terms of standing positions, disclosing the stimulus and revising the positions at once; the exterior is configured as space, time, and their joint determination. In each regional science spirit and nature differentiate jointly — interiority maintaining, taking, and conditioning, exteriority configured, arriving, and determined — and neither pole generates the other in any of the three.
+
+The organism holds form through development, interpretation holds stimulus and position as one reading, spacetime holds somewhere and somewhen as one determination. Each unity is a topos: not a third thing added to the two poles but the poles held as one field.
+
+## 4. Love and Contemplation
 
 Love keeps presence and wills becoming. What is is held as it is — acceptance without merit and without price; completion is pursued and never possessed, willed as the other's own good and never set as a condition; and both are sustained jointly through the relation, enacted in contemplation without gross movement.
 
@@ -30,7 +36,7 @@ Scope follows from the form. Nothing is admitted beforehand and nothing barred, 
 
 Contemplation tastes schematics without keeping or consuming. The bearer is held in attention — neither retained as possession nor spent as means — and retention and acquisition stand suspended while tasting lasts.
 
-## 4. Conduct
+## 5. Conduct
 
 Action pursues ends through means. The agent confronts real possibilities, deliberates, and issues a deed that is its own: a prepared impulse becomes a deed only through non-refusal, withheld or released in the interval before enactment, so authorship is never transferred to antecedent processing.
 
@@ -38,7 +44,7 @@ Where singularities meet, relation persists only by reciprocal affirmation: effe
 
 Obligation binds where universalization preserves. Maxims whose universal enactment would undo the relation they presuppose fail the criterion; what survives binds every singularity alike. The binding is discerned, never handed down: no singularity legislates for another, and morality is discerned in attention to the shared world.
 
-## 5. Strategy, Knowing, and the Ground
+## 6. Strategy, Knowing, and the Ground
 
 Where ends are pursued against others pursuing ends of their own, counsel replaces law. Plurality, ignorance, and interdependence admit no standpoint outside the field: moves are read, commitments staked, reputations kept or spent — and proof here is survival. Verdicts belong elsewhere, to worth and to obligation.
 

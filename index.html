@@ -16,9 +16,10 @@
     <button role="tab" data-doc="intro" class="tab" aria-selected="false"><span class="tab-label">Intro</span></button>
     <button role="tab" data-doc="architectonics" class="tab active" aria-selected="true"><span class="tab-num">I</span><span class="tab-label">Architectonics</span></button>
     <button role="tab" data-doc="being&amp;value" class="tab" aria-selected="false"><span class="tab-num">II</span><span class="tab-label">Being &amp; Value</span></button>
-    <button role="tab" data-doc="love&amp;beauty" class="tab" aria-selected="false"><span class="tab-num">III</span><span class="tab-label">Love &amp; Beauty</span></button>
-    <button role="tab" data-doc="division&amp;dissolution" class="tab" aria-selected="false"><span class="tab-num">IV</span><span class="tab-label">Division &amp; Dissolution</span></button>
-    <button role="tab" data-doc="immanence&amp;transcendence" class="tab" aria-selected="false"><span class="tab-num">V</span><span class="tab-label">Immanence &amp; Transcendence</span></button>
+    <button role="tab" data-doc="spirit&amp;nature" class="tab" aria-selected="false"><span class="tab-num">III</span><span class="tab-label">Spirit &amp; Nature</span></button>
+    <button role="tab" data-doc="love&amp;beauty" class="tab" aria-selected="false"><span class="tab-num">IV</span><span class="tab-label">Love &amp; Beauty</span></button>
+    <button role="tab" data-doc="division&amp;dissolution" class="tab" aria-selected="false"><span class="tab-num">V</span><span class="tab-label">Division &amp; Dissolution</span></button>
+    <button role="tab" data-doc="immanence&amp;transcendence" class="tab" aria-selected="false"><span class="tab-num">VI</span><span class="tab-label">Immanence &amp; Transcendence</span></button>
     <button role="tab" data-doc="outro" class="tab" aria-selected="false"><span class="tab-label">Outro</span></button>
   </nav>
   <div class="top-actions">
@@ -351,6 +352,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
     { id: "intro", tab: "Intro", file: "documents/prose/intro.html" },
     { id: "architectonics", tab: "Architectonics", file: "documents/prose/architectonics.html" },
     { id: "being&value", tab: "Being & Value", file: "documents/prose/being-value.html" },
+    { id: "spirit&nature", tab: "Spirit & Nature", file: "documents/prose/spirit-nature.html" },
     { id: "love&beauty", tab: "Love & Beauty", file: "documents/prose/love-beauty.html" },
     { id: "division&dissolution", tab: "Division & Dissolution", file: "documents/prose/division-dissolution.html" },
     { id: "immanence&transcendence", tab: "Immanence & Transcendence", file: "documents/prose/immanence-transcendence.html" },
@@ -525,7 +527,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       kernelLoadPromise = (async function () {
         var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
         var appsHtml = "";
-        var parts = ["ontics", "axiology", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+        var parts = ["ontics", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
         for (var i = 0; i < parts.length; i++) {
           appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
         }
@@ -567,7 +569,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
     return html;
   }
 
-  var ROMAN = ["", "", "I", "II", "III", "IV", "V", ""];
+  var ROMAN = ["", "", "I", "II", "III", "IV", "V", "VI", ""];
 
   function closeExportMenus() {
     document.getElementById("exportMenu").hidden = true;

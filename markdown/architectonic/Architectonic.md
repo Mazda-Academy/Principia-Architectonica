@@ -369,6 +369,15 @@ Definition (Abandonment). bearer discarded with the answered need : use without 
 Theorem 1 (Conditionality). Γ ⊢ need met ⇒ lapse; renewed ⇒ rekindle; no lack, no ground.
 Theorem 2 (Evaluation). Γ ⊢ other valued under aspect of need-meeting; measure moves with need.
 Theorem 3 (Compatibility). Γ ⊢ gift unpriced : need described, never commended as measure of the other.
+
+Prediction 1 (Lapse). Γ ⊢ answered need → striving lapses for the interval; renewed need → rekindle.
+Test: By Theorem 1. Striving unchanged through answer, or need renewed without rekindling, counts against.
+Prediction 2 (Re-pricing). Γ ⊢ need shifted, bearer constant → bearer's place in desire-structure moves.
+Test: By Theorem 2. Value constant across shifted need counts against.
+Prediction 3 (Repair). Γ ⊢ mended exchanges → bond endures; failures left standing → bond dissolves.
+Test: By Definition (Keeping). Endurance without repair, or dissolution despite repair, counts against.
+Prediction 4 (Fixation). Γ ⊢ need fastened to non-answering bearer → striving persists, lack never narrows.
+Test: By Definition (Fixation). Narrowing lack under fixation counts against.
 ```
 
 ### AESTHETICS
@@ -473,6 +482,15 @@ Social : upward reasoning over interaction orders.
 Political : institutions and justification examined under the deontological criterion.
 Economic : production and exchange within institutions and outside them.
 Sociology ⊥ → Social praxeology.   Political science ⊥ → Political praxeology.   Economics ⊥ → Economic praxeology.
+
+Prediction 1 (Veto). Γ ⊢ prepared impulse + refusal in the interval → no deed; + non-refusal → deed.
+Test: By Axiom 3. Deeds through refusal, or impulses deed-bound regardless, count against.
+Prediction 2 (Correction). Γ ⊢ failure examined → enriched subsequent capacity under matched means.
+Test: By Definition (Correction). No capacity difference counts against.
+Prediction 3 (Remainder). Γ ⊢ every refined procedure → cases unsettleable by routine.
+Test: By Theorem 4. A procedure settling all cases without remainder counts against.
+Prediction 4 (Avowal). Γ ⊢ reported timing shifted → avowal stands where non-refusal held.
+Test: By Theorem 2. Avowal tracking reported timing rather than non-refusal counts against.
 ```
 
 ### DEONTOLOGY
@@ -502,6 +520,15 @@ Theorem 3 (Antinomy growth). Γ ⊢ duty × duty collision : growth through dist
 Theorem 4 (Affection boundary). Γ ⊢ B alters A's conditions : affection; B fixes A's output : determination.
 Theorem 5 (Specification). Γ ⊢ unstated terms : nothing determinate tested.
 Theorem 6 (Performative consistency). Γ ⊢ refusal to prescribe : itself a prescription.
+
+Prediction 1 (Coercion). Γ ⊢ utterance under determination → no promise taken : not held against the coerced.
+Test: By Theorem 2. Binding upheld where determination replaced the deed counts against.
+Prediction 2 (Specification). Γ ⊢ terms unstated → verdicts diverge; terms stated → verdicts converge.
+Test: By Theorem 5. Convergence with terms unstated counts against.
+Prediction 3 (Collapse). Γ ⊢ exhibited universalization collapse → permission refused.
+Test: By Axiom 1 + Theorem 1. Permission sustained where collapse is exhibited counts against.
+Prediction 4 (Refusal). Γ ⊢ sustained refusal to prescribe → directive content issued.
+Test: By Theorem 6. Refusal postures without directive content count against.
 ```
 
 ### STRATEGICS

@@ -202,7 +202,21 @@ These failures have their neural floor: affective evaluation runs heightened in 
 
 Vigilance raised past all answer watches the door that never opens; dismissal lowered past all need never approaches the door at all. The circuitry traces the height and the depth of the failure; the failure itself is stated in the defeat conditions, not in the trace.
 
-### 2.8. Inquiry and Its Limit
+### 2.8. Predictions
+
+Erotology predicts, for any investigated bond:
+
+· Lapse and rekindle: want answered meets its interval — striving quiets while the answer holds, and rekindles where need renews, toward the same bearer or another. Striving sustained unchanged through answer, or need renewed without rekindling, counts against.
+
+· Re-pricing: need shifted with bearer constant moves the bearer's place in want — what answered hunger does not answer solitude, and constancy of the beloved does not imply constancy of the value found. Value constant across shifted need counts against.
+
+· Repair: mended exchanges hold the bond across cycles of want renewed; failures left standing dissolve it — terms assumed met because once met, while need has moved elsewhere. Endurance without repair, or dissolution despite repair, counts against.
+
+· Fixation: need fastened to a bearer that does not answer sustains striving without narrowing lack — want renewed forever, nothing met, the interval stretched into a life. Lack narrowing under fixation counts against.
+
+Each prediction is falsifiable in its domain: striving unchanged through answer, value constant across shifted need, endurance without repair, or lack narrowing under fixation rejects the prediction as applied there. Lapse is read first, since without the quieted interval there is no rekindling to trace — the message answered before anxiety forms makes it in want resting because there is nowhere else it leans; re-pricing second, since without moved need there is no revaluation to read — the same wit delighting and wearying makes it in each change of need re-pricing what the other carries; repair third, since without cycles renewed there is no keeping to test — the mended exchange enduring and the unmended failing makes it in couples that mend and couples that let stand; fixation last, since only the unanswered bearer shows whether striving can persist past all answer — the shrine kept for decades makes it in want fed on its own fuel. Findings correct erotology, and the corrected erotology opens new findings. This is the self-correction of the science.
+
+### 2.9. Inquiry and Its Limit
 
 How romance operates is open to investigation, and here the empirical sciences do more than instrument the inquiry — they help articulate it. They are stated for the central case; need toward other bearers runs the same operations under other instruments. The foundations are these:
 

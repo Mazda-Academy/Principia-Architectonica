@@ -324,6 +324,20 @@ These disciplines provide specialized empirical knowledge. Praxeology integrates
 
 Praxeology has its own branches: social praxeology and political praxeology stand to praxeology as social, moral, and political psychology stand to psychology. Psychology, neuroscience, economics, and anthropology continue as independent sciences; praxeology integrates their findings into its own account of action.
 
+### 2.7. Predictions
+
+Praxeology predicts, for any investigated deed:
+
+· Veto: the prepared impulse met by refusal in the interval before enactment issues in no deed; met by non-refusal it becomes the deed — authorship decided at the output, nowhere earlier. Deeds through refusal, or impulses deed-bound regardless of refusal, count against.
+
+· Correction: deliberation turned back on its failures enriches subsequent capacity — examined failure outperforms unexamined failure under matched means, the sediment of decisions steadied by revision. No capacity difference between failure examined and failure unexamined counts against.
+
+· Remainder: every refined procedure meets cases it cannot settle by routine — audit surfaces the remainder where character, not the rule, decides. A procedure settling all cases without remainder counts against.
+
+· Avowal: reported timing of awareness shifts without moving avowal — the deed stays the agent's own where non-refusal held, timing transferring nothing. Avowal tracking reported timing rather than non-refusal counts against.
+
+Each prediction is falsifiable in its domain: deeds through refusal, no capacity difference, procedures without remainder, or avowal tracking timing rejects the prediction as applied there. Veto is read first, since without the interval there is no deed to examine — the impulse refused and nothing following makes it in authorship decided at the output; correction second, since without failure there is nothing to turn back upon — the revised steadiness outperforming the unexamined makes it in capacity enriched by failure; remainder third, since without refinement there is no routine to exceed — the audit surfacing what the rule cannot settle makes it in cases requiring judgment; avowal last, since only shifted timing tests whether authorship moves with it — responsibility taken where timing varied makes it in timing transferring nothing. Findings correct praxeology, and the corrected praxeology opens new findings. This is the self-correction of the science.
+
 ---
 
 ## 3. Deontology: The Science of Moral Obligation
@@ -481,6 +495,20 @@ However, empirical findings cannot independently establish moral obligations.
 Evolutionary explanations of cooperation do not establish an obligation to cooperate. Psychological explanations of moral beliefs do not establish the validity of those beliefs. Empirical descriptions of prevailing norms do not establish that individuals are morally required to follow them.
 
 It gathers its own information about how claims, obligations, and justifications operate in lived conduct across individuals, groups, and institutions, while the examination of moral obligation proceeds according to the deontological criterion.
+
+### 3.6. Predictions
+
+Deontology predicts, for any investigated claim:
+
+· Coercion: utterances under determination are not taken as promises — participants do not hold the coerced to the word given under compulsion, since no promise was given where no deed was self-originating. Binding upheld where determination replaced the deed counts against.
+
+· Specification: terms unstated, verdicts diverge across competent judges; terms stated, verdicts converge — what is determinate to test is decided together once stated. Convergence with terms unstated counts against.
+
+· Collapse: exhibited universalization collapse is refused permission — judges who see the test fail withhold what the maxim asks. Permission sustained where collapse is exhibited counts against.
+
+· Refusal: sustained refusal to prescribe issues directives — even the declaration that none should tell others what to do tells others what to do. Refusal postures without directive content count against.
+
+Each prediction is falsifiable in its domain: binding through coercion, convergence without stated terms, permission sustained past exhibited collapse, or refusal without directive content rejects the prediction as applied there. Coercion is read first, since without self-origination there is no promise to examine — the compelled word not held makes it in no promise given; specification second, since without stated terms there is nothing determinate to test — judges converging only once terms are stated makes it in verdicts diverging then converging; collapse third, since without the exhibited test there is no refusal to read — permission withheld where the maxim cancels itself makes it in the test catching what consequence-weighing lets pass; refusal last, since only the sustained posture shows what it carries — the should-content surfacing inside the refusal makes it in prescription smuggled past its own denial. Findings correct deontology, and the corrected deontology opens new findings. This is the self-correction of the science.
 
 ---
 

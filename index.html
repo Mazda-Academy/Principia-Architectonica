@@ -527,7 +527,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       kernelLoadPromise = (async function () {
         var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
         var appsHtml = "";
-        var parts = ["ontics", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+        var parts = ["ontics", "axiology", "phenomenology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
         for (var i = 0; i < parts.length; i++) {
           appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
         }

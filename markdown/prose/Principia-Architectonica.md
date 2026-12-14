@@ -749,7 +749,7 @@ The field of these invariants is the ontic field: positions bound to one another
 
 **Awareness and will.** Consciousness differentiates into two poles of its own: awareness, by which what is configured becomes disclosed, and will, by which what is disclosed is taken up and directed. Awareness without will is transparency without consequence; will without awareness is direction without disclosure. The former is receptivity, the latter projectivity — poles of one consciousness, which is prior to both. Each requires the other: nothing is willed that has not in some measure become manifest, and nothing becomes manifest except to a position capable of taking it up.
 
-**Space and time.** Being differentiates likewise into space and time: space as the form of coexistence, time as the form of succession — space the outer sense, time the inner. They are the projective forms through which exteriority is configured for a subject — the poles under which whatever is exterior stands arranged and ordered. Nothing exterior is determinate except somewhere and somewhen, and that determination is the subject's own projection returned to it as world. Succession undergone and coexistence configured meet in one determination — the somewhere and the somewhen jointly. What physicalism calls time is the reading, not the passage: a time with no undergoing is exteriority without standpoint.
+**Space and time.** Being differentiates likewise into space and time: space as the form of coexistence, time as the form of succession — space the outer sense, time the inner. They are the projective forms through which exteriority is configured for a subject — space first as situation, the field of possible movement, before position; time first as field of presence — the poles under which whatever is exterior stands arranged and ordered. Nothing exterior is determinate except somewhere and somewhen, and that determination is the subject's own projection returned to it as world. Succession undergone and coexistence configured meet in one determination — the somewhere and the somewhen jointly. What physicalism calls time is the reading, not the passage: a time with no undergoing is exteriority without standpoint.
 
 **Positions.** Each node enters the ontic field as a position: a locus defined exhaustively by its relations — by where it stands toward other nodes, what influx crosses its boundary, what transformations it undergoes. A node is a position by standing at the intersection of interior and exterior determinations, not by any substance beneath them.
 
@@ -789,7 +789,7 @@ Life is the site of this production in its original form. Subject and object do 
 
 Enaction proceeds through four mechanisms.
 
-**Co-enactment.** Interior and exterior arise together in each cycle. A shift in transparency re-weights the exterior — new differences become salient, others recede — and the re-weighted exterior returns a changed influx that reshapes transparency in turn. Neither move is first; the cycle has no independent starting point. Perception is exploration rather than reception: solidity, distance, and presence are disclosed through the node's own movement and the expectations that movement sustains.
+**Co-enactment.** Interior and exterior arise together in each cycle. A shift in transparency re-weights the exterior — new differences become salient, others recede — and the re-weighted exterior returns a changed influx that reshapes transparency in turn. Neither move is first; the cycle has no independent starting point. Perception is exploration rather than reception: solidity, distance, and presence are disclosed through the node's own movement and the expectations that movement sustains. What is occluded arrives as available — present in its absence through the movement that would disclose it. Noë states its perceptual form: solidity perceived through skilled expectation of how appearance changes with movement.
 
 **Sense-making.** The living node does not register neutral differences but brings forth significance: influx counts as nourishing or threatening, salient or negligible, according to the norms of its own self-maintenance. Significance operates at two depths: what influx bears for continuance — functional judgement, exercised before any self that could deliberate — and what it bears for the self the node holds itself to be, once sorting is taken up under identity. Enaction is teleological through and through: all significance is significance relative to ends the node holds from within — given by formation at the first depth, taken up with the self at the second.
 
@@ -879,7 +879,7 @@ Neuroscience, cognitive science, anthropology, and the social disciplines furnis
 
 Phenomenology names subjectivity as such: the interior pole — awareness and will in their structures, lived experience as it is lived, its universal features disclosed by setting aside assumptions about the exterior. Cosmobiology names the exterior sciences in their collectivity — physics, chemistry, biology, neuroscience, and every physicalist science: space and time in their configurations, from cosmic order to organic form, as the inhabited world. The former is everything the field is like from inside; the latter is everything it looks like from outside.
 
-The setting-aside is Husserl's bracketing, exercised as method: what is disclosed is the interior pole as it is lived, not as exterior science describes it.
+The setting-aside is Husserl's bracketing, exercised as method: what is disclosed is the interior pole as it is lived, not as exterior science describes it. Merleau-Ponty states its bodily form: the body lived from within rather than surveyed — toucher and touched in one — neither thinking substance nor mere object.
 
 Ontics integrates their findings into its own account of articulation without replacing the individual sciences from which it draws.
 
@@ -1101,7 +1101,7 @@ Axiology articulates the worth of that differentiation — what the field’s co
 
 ## SPIRIT & NATURE
 
-Biology, Psychology, and Physics — The Regional Sciences of Spirit and Nature
+Phenomenology, Biology, Psychology, and Physics — The Undergoing, the Living, Mind, and the Exterior
 
 Author: Moein Abbasi
 
@@ -1109,17 +1109,55 @@ Author: Moein Abbasi
 
 Being and Value carried the field into its standing and its worth: being as such, investigated by ontics, and desirability of the having-relation, articulated by axiology.
 
-What stands and what is worth having meet, in every region, as spirit and nature: the interior and exterior aspects differentiated jointly, investigated here in the three sciences in which their joint differentiation is the subject — biology the living, psychology mind, physics the exterior in abstraction. First the living, in which interiority first maintains itself; then mind, in which interiority is developed to representation; then the exterior, pursued to its limit in abstraction from spirit. Ontics states the field as such; what follows states its three regional differentiations. All three presuppose the field ontics investigates. Biology and psychology take the worth axiology articulates up within their own movements — the living valuing before deliberation, mind taking what is worth taking — while physics pursues the exterior apart from worth, to its limit in abstraction from spirit.
+What stands and what is worth having meet, in every region, as spirit and nature: the interior and exterior aspects differentiated jointly. The undergoing itself is stated first, philosophically, as first-person experience; then come the three sciences in which the joint differentiation is the subject — biology the living, psychology mind, physics the exterior in abstraction. First the I am, in which interiority is given to itself — embodied standing toward a world, not a substance surveying from without; then the living, in which interiority first maintains itself; then mind, in which interiority is developed to representation; then the exterior, pursued to its limit in abstraction from spirit. Ontics states the field as such; phenomenology states its first-person form, and what follows states its three regional differentiations, each grounded in that field. Biology and psychology take the worth axiology articulates up within their own movements — the living valuing before deliberation, mind taking what is worth taking — while physics pursues the exterior apart from worth, to its limit in abstraction from spirit.
 
-### 1. Biology
+### 1. Phenomenology
 
 #### 1.1. Definition and Foundational Axiom
+
+Phenomenology is the philosophical study of undergoing as undergone: experience taken in the first person, prior to its explanation by mechanism, its measurement by instrument, or its narration by the ego. Its subject is the undergoing itself — what it is for the field to be present to itself at a locus.
+
+Its foundational axiom is: I am — the undergoing given to itself as the one undergoing: affecting itself without distance, lived through rather than inferred.
+
+The axiom states first-person givenness itself. It asserts neither a thinking substance behind experience nor a ready-made world beyond it, but the primitive fact with which every inquiry begins and which none establishes: that undergoing is someone's, and given in the undergoing as I am.
+
+#### 1.2. The Invariants of Phenomenology
+
+**Awareness.** The mathesis of phenomenology: disclosure-to — the field's presence to the locus. Nothing is undergone without being present, and presence is not inferred from signs but lived through directly; inference comes later and presupposes it. Nothing arrives alone: each disclosure stands within a horizon of co-given background — unshown sides and unthemed surroundings anticipated as what movement would disclose. Nor neutrally: what arrives arrives as mattering — attuned before it is assessed, mood neither inside nor outside but the world's way of being met.
+
+**Will.** The logos of phenomenology: direction-from — undergoing as tending. Attention turns, holds, and releases — can before think; what arrives does not decide what is made of it.
+
+**Consciousness.** The topos of phenomenology: awareness and will held as one undergoing. Disclosure and direction are not two events but poles of a single presence — the field present to one who can take it up, and taken up in being present.
+
+#### 1.3. Mineness
+
+Every undergoing is someone's: the one to whom it is present is given in the undergoing, not inferred from it — known without being posited, found by reflection but never founded by it. This for-whom is neither the ego nor the organism. The ego is constituted — through the Other, in signification — and arrives after; the organism is the configuration in which undergoing runs its course, lived from within rather than surveyed — toucher meeting itself as touched. Mineness belongs to neither: it is the primitive dative of appearing — being in each case mine, at issue for itself — without which there would be undergoing with no one undergoing it. To lose it is not to lose a feature of experience but experience itself.
+
+#### 1.4. The Living Present
+
+Undergoing holds the just-past and the about-to within the now: what sounded retains itself while the next sound comes, and the next is already awaited. Succession is undergone as succession — change heard as change — not assembled afterward from instants, from which no passage could be recovered. The now is thick: retention, impression, and protention in one presence. Without it nothing could be undergone as becoming, and deliberation would have nothing to work on but a point.
+
+#### 1.5. The Corruptions of Phenomenology
+
+**Eliminativism.** Denies undergoing: all mechanism, nothing undergone. Defeat: exhibit the undergoing in the denying — the denial is itself undergone, present to the one denying, and its performance refutes its content.
+
+**Construction.** Denies arrival: all made, nothing given. Defeat: exhibit what precedes making — the sensing registered before anything is made of it, the only moment that precedes the ego.
+
+**Instantaneism.** Denies the living present: experience as instant-slices. Defeat: exhibit succession undergone as succession — what no assembly of instants yields, since instants contain no passage between them.
+
+#### 1.6. Inquiry and Its Limit
+
+Phenomenology describes; it establishes no subject and generates no field. Its measure is what gives itself, as it gives itself, within the limits in which it gives itself. Its findings enter the sciences as first-person discipline — introspective report, bracketing, the testing of description against the undergoing — without replacing the sciences they serve and without becoming a science among them. It ends where description would become object: fixed as an object, undergoing ceases to be what it is, and what continues is no longer phenomenology but psychology.
+
+### 2. Biology
+
+#### 2.1. Definition and Foundational Axiom
 
 Biology is the science of the living node: the self-maintaining configuration within morphospace, enacted through development. Its subject is organic form as maintained, not mere matter as configured.
 
 Its foundational axiom is: the living maintains itself as one configuration within morphospace through irreversible development; interior and exterior differentiate jointly at its boundary, and neither pole generates the other alone.
 
-#### 1.2. The Invariants of Biology
+#### 2.2. The Invariants of Biology
 
 **Morphospace.** The mathesis of biology: the space of possible organic forms, within which each actual organism holds one configuration. What is actual is never the whole of the possible; the organism stands somewhere in morphospace, and its standing is maintained, not given.
 
@@ -1127,7 +1165,7 @@ Its foundational axiom is: the living maintains itself as one configuration with
 
 **Organism.** The topos of biology: the unity of standing form and successive development — a morphospace position held through developmental traversal. The same membrane movement maintains the boundary against dissolution and admits the world; pure closure starves, pure openness dissolves. Spirit appears here minimally, as irritability and valence gradients, the first degrees of transparency; nature appears as configuration.
 
-#### 1.3. The Categories of Biology
+#### 2.3. The Categories of Biology
 
 · Organism: the living whole; form maintained through development.
 
@@ -1145,15 +1183,15 @@ Its foundational axiom is: the living maintains itself as one configuration with
 
 · Variation: departure from the inherited configuration; what development and lineage have to work on.
 
-#### 1.4. The Dynamics of Biology
+#### 2.4. The Dynamics of Biology
 
 Maintenance holds the boundary: closure against dissolution, openness to influx, neither without the other. Development traverses the stages: ontogenetic succession enacted, not unfolded — neither contained in the origin as a miniature nor imposed from without alone, since environmental modulation enters every stage. Lineage drift extends the traversal across generations: autopoietic organization preserved while forms shift, descent with modification reconfiguring morphospace itself. No stage is surveyed from without while it is lived through; development is undergone by the organism, irreversibly, at its own locus. The organism reshapes the selective conditions its lineage inherits — constructed surroundings persist as ecological inheritance, so development is undergone in a world the living has partly made. Nor is variation raw material awaiting selection alone: ontogeny filters what can vary, and development biases the direction lineage drift can take.
 
-#### 1.5. Method: Real, Actual, Empirical
+#### 2.5. Method: Real, Actual, Empirical
 
 Biology investigates its domain across the three levels: the Real of developmental and genetic networks and autopoietic organization, the generative mechanisms by which form maintains and shifts itself; the Actual of phenotypic events and lineage transitions, what occurs; the Empirical of organismic observation, niche-construction designs, and developmental-bias paradigms (Odling-Smee), what is met with. Biology ends where maintenance ends: the corpse and the crystal belong to chemistry, not to the living — dissolution honored as the boundary of the science, not its refutation.
 
-#### 1.6. The Corruptions of Biology
+#### 2.6. The Corruptions of Biology
 
 **Mechanism.** Denies Organism: the whole as nothing but chemistry, maintenance as an appearance over parts. Defeat: exhibit maintenance doing work no part does alone — the boundary that admits and refuses, without which the parts themselves disperse.
 
@@ -1161,15 +1199,15 @@ Biology investigates its domain across the three levels: the Real of development
 
 **Chance.** Denies Function: form as pure accident, no work anywhere, organs as coincidences. Defeat: exhibit the part whose removal collapses the work of the whole.
 
-### 2. Psychology
+### 3. Psychology
 
-#### 2.1. Definition and Foundational Axiom
+#### 3.1. Definition and Foundational Axiom
 
 Psychology is the science of mind: the interior pole developed to representation, memory, and deliberation, investigated under the condition of phenomenal consciousness. Its positional framework is mind itself — standings held as concepts, memories, and anticipations.
 
 Its foundational axiom is: mind takes what arrives in terms of standing positions, disclosing the stimulus and revising the positions at once; nothing is taken that leaves both sides as it found them.
 
-#### 2.2. The Invariants of Psychology
+#### 3.2. The Invariants of Psychology
 
 **Mind.** The mathesis of psychology: the positional framework itself — standings held as concepts, memories, and anticipations, each a position from which what arrives is taken. The mind stands somewhere toward every stimulus before the stimulus arrives.
 
@@ -1179,7 +1217,7 @@ Its foundational axiom is: mind takes what arrives in terms of standing position
 
 Consciousness is not among these invariants. Awareness and will are the interior as such, as ontics states them; psychology takes neither as its object — its object is mind as the standings by which what arrives is taken. The first-person character as lived belongs to phenomenology, which describes it from within; fixed as an object it ceases to be what it is, and its complete investigation is not psychology's aim. From consciousness psychology takes only the condition — that there is undergoing at all — and works entirely on the takings: mind, stimulus, interpretation.
 
-#### 2.3. The Categories of Psychology
+#### 3.3. The Categories of Psychology
 
 · Perception: the arrival of stimulus into position.
 
@@ -1193,15 +1231,15 @@ Consciousness is not among these invariants. Awareness and will are the interior
 
 · Transparency: the degree to which standings are rendered explicit to the locus, from dim undergoing to lucid grasp.
 
-#### 2.4. The Dynamics of Psychology
+#### 3.4. The Dynamics of Psychology
 
 Perception arrives, memory retains, thought traverses, interpretation unites — and revised positions condition what the next arrival is taken as. The loop runs one way: no interpretation precedes its stimulus, and no perception bypasses standing positions. Taking proceeds by anticipation corrected against arrival: standing positions predict, the stimulus corrects, and the model updates only where prediction fails. Each circuit leaves the mind standing elsewhere than it stood, which is why the same stimulus twice met is never twice the same taking.
 
-#### 2.5. Method: Real, Actual, Empirical
+#### 3.5. Method: Real, Actual, Empirical
 
 Psychology investigates its domain across the three levels: the Real of cognitive architectures and transparency structures, the generative arrangements by which standings hold and shift; the Actual of lived intentional acts and affective states, what is undergone; the Empirical of behavioral and introspective report and prediction-error paradigms (Helmholtz's unconscious inference; Friston), what is shown and said. Psychology ends at the boundary of the taken: firings as firings belong to the organism's signaling, not to mind — they enter psychology only as taken, as stimulus, retention, or traversal.
 
-#### 2.6. The Corruptions of Psychology
+#### 3.6. The Corruptions of Psychology
 
 **Projection.** Denies Perception: nothing arrives; the mind reads only itself, and constraint is self-deception. Defeat: exhibit a reading forced by what arrived against the mind's prior standings — disclosure the standing positions did not contain.
 
@@ -1209,15 +1247,15 @@ Psychology investigates its domain across the three levels: the Real of cognitiv
 
 **Behaviorism.** Denies Thought: input-output without interior traversal, mind as an empty interval between stimulus and response. Defeat: exhibit revision — the taker changed by what was taken, where no change in output accounts for the change in the taking.
 
-### 3. Physics
+### 4. Physics
 
-#### 3.1. Definition and Foundational Axiom
+#### 4.1. Definition and Foundational Axiom
 
 Physics is the science of exteriority in abstraction from spirit: configuration without standpoint, pursued to its limit. Its power is this abstraction: the exterior pole articulated without remainder, lawful to the last detail.
 
 Its foundational axiom is: the exterior is determinable as space, time, and their joint determination; every physical determination fixes a somewhere, a somewhen, or both jointly. Representation is not undergoing — a time with no undergoing is exteriority without standpoint, the reading without the passage.
 
-#### 3.2. The Invariants of Physics
+#### 4.2. The Invariants of Physics
 
 **Space.** The mathesis of physics: the form of coexistence — the pure potential for anything to be somewhere, the standing pole of physical determination.
 
@@ -1225,7 +1263,7 @@ Its foundational axiom is: the exterior is determinable as space, time, and thei
 
 **Spacetime.** The topos of physics: simultaneity and joint determination — somewhere and somewhen fixed as one determination. At the locus of observation physics encounters its own boundary: configuration requires a standpoint, and the reading requires a reader — spirit returns not as an object among objects but as the condition of the determination.
 
-#### 3.3. The Categories of Physics
+#### 4.3. The Categories of Physics
 
 · Substance: permanence through change; that which persists as position.
 
@@ -1243,15 +1281,15 @@ Its foundational axiom is: the exterior is determinable as space, time, and thei
 
 · Pointer state: a sampling artifact — definiteness produced by finite restriction, found at the boundary, never in the unconditioned field.
 
-#### 3.4. The Dynamics of Physics
+#### 4.4. The Dynamics of Physics
 
 Traversal is continuous: wave dynamics are primary, and the wave moves — timestamps and localized particles are sampling artifacts, cutoffs imposed by finite boundaries upon an unconditioned field, not its fundamental substrates. Decoherence is the boundary transformation: when the continuous field is accessed by a finite node, succession undergone irreversibly forces potentiality into pointer states. Nothing is destroyed; the field retains coherence unconditioned — definiteness is the price of the reading. The environment selects which definiteness results: interaction singles out the pointer states that survive it, environmentally-induced superselection discarding the rest. The two regional extractions clash as a genuine antinomy: the metric extraction isolates positional stasis, the wave extraction isolates dynamic traversal, and each is complete in its region yet incompatible as a whole. Their isomorphism is the resolution direction: a single stationary action extremized both ways yields metric curvature sourced by valence gradients on the one side and wave propagation on the other — and bulk-boundary duality reads bulk stasis and boundary dynamics as dual expressions of one transformation across the cut, bulk the domain of position and unity, boundary the domain of traversal.
 
-#### 3.5. Method: Real, Actual, Empirical
+#### 4.5. Method: Real, Actual, Empirical
 
 Physics investigates its domain across the three levels: the Real of metric fields and state vectors, the generative mechanisms of configuration and traversal; the Actual of spacetime events and field interactions, what occurs; the Empirical of instrumental measurement, interference-loss and einselection paradigms (Zurek), and the conjectured bulk-boundary correspondence (Maldacena) as open program — what finite nodes register at their boundaries. Physics ends at the standpoint: the reader is its condition, never its object — a physics of the reader as reader would no longer be physics but psychology, and the crossing must be marked as a bridge, never blurred.
 
-#### 3.6. The Corruptions of Physics
+#### 4.6. The Corruptions of Physics
 
 **Flux.** Denies Substance: nothing persists; pure becoming without permanence, positions without anything that holds them. Defeat: exhibit conservation — what persists through every traversal, the invariants contemplation extracts from variation.
 
@@ -1259,11 +1297,11 @@ Physics investigates its domain across the three levels: the Real of metric fiel
 
 **Instrumentalism.** Denies Reciprocal interaction: laws as mere calculating devices, spacetime unity unreal, the joint determination a convenience. Defeat: exhibit confirmed joint determination beyond either side alone — a bulk-boundary correspondence answering where neither bulk theory nor boundary theory by itself foresaw.
 
-### 4. Conclusion: Spirit and Nature
+### 5. Conclusion: Spirit and Nature
 
-Spirit and nature are nowhere two substances and nowhere appearance and mechanism: in the living they differentiate jointly at the maintaining boundary, in mind at the taking of what arrives, in the exterior as configuration without standpoint. No pole generates the other in any of the three sciences — the organism maintains what chemistry does not supply, the reading is constrained by what the positions did not contain, the determination requires a standpoint physics does not supply.
+Spirit and nature are nowhere two substances and nowhere appearance and mechanism: in the I am given first-personally as the one undergoing, in the living differentiated jointly at the maintaining boundary, in mind at the taking of what arrives, in the exterior as configuration without standpoint. No pole generates the other in any of the four parts — the I am establishes nothing beyond itself, the organism maintains what chemistry does not supply, the reading is constrained by what the positions did not contain, the determination requires a standpoint physics does not supply.
 
-All three presuppose the field ontics investigates. The worth axiology articulates is at work within the first two — the living valuing before deliberation, mind taking what is worth taking — while the exterior stands configured for standpoints that weigh it, which physics reaches as its limit, not its ground. Love takes up the standing kept here in division, contemplation in suspension.
+All four presuppose the field ontics investigates. The worth axiology articulates is at work within the second and third — the living valuing before deliberation, mind taking what is worth taking — while the exterior stands configured for standpoints that weigh it, which physics reaches as its limit, not its ground. Phenomenology states the I am in which all of this is given, and ends there. Love takes up the standing kept here in division, contemplation in suspension.
 
 ---
 
@@ -1655,7 +1693,7 @@ Author: Moein Abbasi
 
 ### Preface
 
-Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Spirit and Nature carried its spirit and nature: the living maintained, the arriving taken, and the exterior configured — investigated by biology, psychology, and physics. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
+Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos. That investigation treated rationality in its universal articulation—the structure presupposed by any act of thought whatsoever. Being and Value carried that differentiation into its standing and its worth: the field as being, investigated by ontics, and desirability of the having-relation, articulated by axiology. Spirit and Nature carried its spirit and nature: the undergoing stated first-personally, the living maintained, the arriving taken, and the exterior configured — investigated by phenomenology, biology, psychology, and physics. Love and Beauty carried its pure forms: love in its pure form, articulated by agapology, and disinterested contemplation, articulated by aesthetics.
 
 The question following from that architecture is this. If the field differentiates into distinct nodes defined solely by their relational positions, what must obtain for two such nodes to sustain a persistent coordination across successive moments? The dyad is the minimal case of this problem, and its resolution requires a formal investigation of how autonomous singularities maintain both separation and connection without falling into the corruptions that terminate relation altogether.
 
@@ -1687,13 +1725,13 @@ Praxeology investigates human action descriptively and empirically. Deontology i
 
 #### 1.1. Prior Analytics of Connection
 
-##### 1.1.1. The Grammar of Determinacy
+#### 1.1.1. The Grammar of Determinacy
 
 Every demonstrative science proceeds from prior and better-known premises to establish a necessary conclusion. In the logic of pure identity, the term is secured by what it excludes. The proposition a = a yields the formal condition of instantaneous selfrelation but lacks the material condition for any qualitative becoming. No existing being coincides with itself across successive moments: what persists is not an identity but a continuity of becoming, and the formula secures the former only by evacuating the latter. An isolated term cannot supply the ground for its own intensive transformation across successive moments, since duration requires an encounter with an exterior differential—an influx from the boundary of the node.
 
 The isolated singularity, however formally consistent, is temporally inert. Its selfrelation yields only analytic stasis, a proposition from which existence and experience have been withdrawn.
 
-##### 1.1.2. The Necessity of the Other
+#### 1.1.2. The Necessity of the Other
 
 Intensive continuity requires the affection of an external series to produce real succession. The Other is not the formal ground of the subject's static unity but the differential condition for the subject's intensive duration—the influx from the boundary that drives the node's kinetic equilibrium.
 
@@ -1703,7 +1741,7 @@ This distinction has been posed before, each time from one side. Plato named the
 
 #### 1.2. Posterior Analytics of Synthesis
 
-##### 1.2.1. The Two Forces
+#### 1.2.1. The Two Forces
 
 The relation between autonomous singularities is sustained by the coexistence of two affirmative powers.
 
@@ -1721,7 +1759,7 @@ The boundary between affection and determination is drawn at A's deed. B's prese
 
 affection: B alters the conditions of A's deed; determination: B fixes A's deed
 
-##### 1.2.2. The Corruptions
+#### 1.2.2. The Corruptions
 
 If the Force of Effection is abolished, the relation undergoes Captivation. The differential tension collapses, the boundary dissolves, and the system reduces to a tautology:
 
@@ -1741,7 +1779,7 @@ Relational synthesis is therefore the structural architecture wherein two distin
 
 #### 1.3. Sophistical Refutations of Compulsion
 
-##### 1.3.1. Against Determination
+#### 1.3.1. Against Determination
 
 Deductive necessity belongs to the syllogisms of pure logic. If the premises are true, the conclusion follows by mechanical determination; the output is wholly derived from the input structure.
 
@@ -1751,7 +1789,7 @@ If an output or motion from A toward B is produced by heteronomous determination
 
 Consequences attached to an act from outside belong to this category. Where a consequence already attaches to an act, to state it is descriptive; where it did not attach, to impose it is to determine the other's output heteronomously — the action set is altered by external power, the effective degrees of freedom collapse, and what presents itself as the relation's own reaction is in fact its reclassification under compulsion. No singularity holds independent authority to dictate the response of the other; each output must originate from the singularity whose output it is, or the arity of the function is not preserved.
 
-##### 1.3.2. The Formal Integrity Condition
+#### 1.3.2. The Formal Integrity Condition
 
 The arity of the relational function Ψ(a, b) is preserved if and only if the outputs of each argument are self-originating with respect to the other. The alignment of two distinct entities must proceed from the immanent affirmation of each singularity—not as a moral imperative, but as a formal prerequisite for the system to retain its binary structure and its capacity for intensive renewal.
 
@@ -1759,7 +1797,7 @@ Synthesis is the coordination of one self-affirming force with another self-affi
 
 #### 1.4. Concept-Script for Relational Synthesis
 
-##### 1.4.1. The Relational Function
+#### 1.4.1. The Relational Function
 
 In the established logical analysis, a function Φ(x) is an expression containing an argument which, when filled by a proper name, yields a truth-value invariant under time. In the grammar of determinacy, a = a asserts that the content of the name a is coextensive with the content of the name a. That invariance is purchased by withdrawal: the truth-value holds across time only because it states nothing of what its bearer undergoes within it.
 
@@ -1771,7 +1809,7 @@ A function of a higher order is therefore introduced:
 
 Unlike a standard mathematical function that reduces its arguments to a singular truthvalue, Ψ operates over a temporal index t. It demands that both arguments x and y remain distinct, autonomous intensive systems while establishing a persistent relational state over successive intervals. The function does not output a truth-value; it outputs the intensive state of the relational field.
 
-##### 1.4.2. Sense and Reference in Intensive Persistence
+#### 1.4.2. Sense and Reference in Intensive Persistence
 
 Let a be an autonomous singularity. The proposition a = a yields a truth-value but provides no structural mechanism for intensive renewal. The system is temporally inert: the truth-value states nothing of what the singularity undergoes.
 
@@ -1797,7 +1835,7 @@ The structure thereby derived coincides with the order of organic life itself: t
 
 This dyadic principle is not an isolated discovery but a regional articulation of the grammar established in Architectonics: the same field of positions, boundaries, and kinetic equilibrium that governs rationality governs, under specific restriction, the persistence of ethical relation. The invariants are identical; only the domain of application differs. Deliberation supplies the source; repetition supplies its patterned expression across time.
 
-What this grammar secures is the form of relation; what it leaves undetermined is the conduct that moves within it. That singularities can affirm one another across successive moments does not yet establish what they owe one another, nor by what criterion any such obligation could claim universally binding force, nor how purposeful action itself is to be investigated as distinct from the principles that would justify it. Persistence has been derived, but permissibility has not. The architecture of relation thus awaits its science of conduct: one inquiry into how beings act, another into the principles by which their acting may be justified — each submitted to explicit criteria rather than asserted from antecedent conviction, the latter examining under the universalizability criterion the same binding whose relational form has been secured.
+What this grammar secures is the form of relation; what it leaves undetermined is the conduct that moves within it. That singularities can affirm one another across successive moments does not yet establish what they owe one another, nor by what criterion any such obligation could claim universally binding force, nor how purposeful action itself is to be investigated as distinct from the principles that would justify it. Persistence has been derived, but permissibility has not. The architecture of relation thus awaits its science of conduct: one inquiry into how beings act, another into the principles by which their acting may be justified — each submitted to explicit criteria rather than asserted from antecedent conviction, the latter examining under the universalizability criterion the same binding whose relational form has been secured. The criterion is the grammar's own demand carried into conduct: to universalize a maxim is to replay it at every node and every successive moment, and what cannot survive that replay — what, acted on by all, would deliver the relation to captivation, domination, or dissolution — could hold no two singularities together across time.
 
 The grammar establishes what relation requires but not which beings satisfy its requirements. Whether a given being — human or animal — counts as an autonomous singularity, capable of self-originating output and reciprocal affirmation, is not settled by the form of Ψ itself; it requires a criterion, and any criterion proposed, such as responsibility toward one's kind, must itself be established rather than assumed. Until such criteria are specified, the extension of the relata remains undetermined at this level. That determination belongs to the science of conduct.
 
@@ -1989,7 +2027,7 @@ An action is morally permissible if and only if the principle governing that act
 
 This axiom articulates the field's own boundary condition. It asserts a substantive truth about binding as such: a bond holds if and only if it survives universalization — what collapses when extended to all relevantly equivalent cases was never a bond but an imposition. Like an axiom in geometry, it states the structure of the space it governs, and claims are examined against that structure.
 
-Its authority derives from the relational structure itself: only what survives extension to all relevantly equivalent cases preserves both sides as self-originating, and only such preservation constitutes binding.
+Its authority derives from the relational structure itself: only what survives extension to all relevantly equivalent cases preserves both sides as self-originating, and only such preservation constitutes binding. The extension is temporal as much as interpersonal: the maxim is tried at every repetition, and one whose general adoption destroys the conditions of repetition — deliberation, refusal, permeability — states the unholding of the kinetic equilibrium across time, and that unholding is the contradiction.
 
 The discipline founded upon it systematically investigates the structure, implications, and conditions of moral obligation through the application of that criterion. The axiom states the boundary condition of the moral field — the structure of binding itself — on which examination proceeds.
 

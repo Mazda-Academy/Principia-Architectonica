@@ -1,11 +1,3 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Principia Architectonica</title>
-</head>
-<body>
 <!-- Principia Architectonica — licensed under the MIT License (see LICENSE). -->
 <header class="topbar">
   <div class="brand">
@@ -53,17 +45,16 @@
     <div class="export-wrap kov-export">
       <button id="kernelExportBtn" class="ghost-btn" title="Export the Architectonic">Export</button>
       <div id="kernelExportMenu" class="export-menu" hidden>
-        <button data-fmt="pdf" title="Download the Architectonic as PDF">pdf</button>
-        <button data-fmt="epub" title="Download the Architectonic as EPUB">epub</button>
-        <button data-fmt="md" title="Download the Architectonic as Markdown">md</button>
+        <button data-fmt="pdf" title="Download the architectonic as PDF">pdf</button>
+        <button data-fmt="epub" title="Download the architectonic as EPUB">epub</button>
+        <button data-fmt="md" title="Download the architectonic as Markdown">md</button>
       </div>
     </div>
 <h2 id="appendix-the-formal-core">Architectonic</h2>
-    <div id="kernelExportStatus" class="status" role="status" aria-live="polite" hidden></div>
 <pre class="kcode">Open : Contribution → Synthesis
 Γ ⊢ stated : examinable; surviving : revises the whole; unstated : does not enter.</pre>
 <details class="kbr"><summary>00 · PRIMITIVES</summary>
-<pre class="kcode">R : Field
+<pre class="kcode" id="archPrimPre">R : Field
 p : Pos    T : Pos → Int    C : Pos → Ext
 Ω : Int × Ext → World
 H : S → X → Rel    D : Rel → Attitude    V : S → X → Worth    Telos : S → Rel
@@ -81,7 +72,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 <div id="kernelApps"></div>
 </details>
 <details class="kbr"><summary>03 · CHAIN</summary>
-<p class="formula">R → Δ_R → Influx(N) → Ω_t(i, e) → H(S, x) → V(S, x) → Λ(S, x) → V_aes(S, x) → Bind(Π) → Ψ_t(a, b) → Deed(A) → c₁ ~_G c₂</p>
+<p class="formula" id="archChainFormula">R → Δ_R → Influx(N) → Ω_t(i, e) → H(S, x) → V(S, x) → Λ(S, x) → V_aes(S, x) → Bind(Π) → Ψ_t(a, b) → Deed(A) → c₁ ~_G c₂</p>
 <svg viewBox="0 0 1000 660" width="100%" role="img" aria-label="Dependence map: Architectonics to the praxeologies" style="max-width:1000px;height:auto;display:block;margin:8px auto;">
 <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
 <g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" stroke-linejoin="round">
@@ -169,7 +160,8 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
   }
   .brand-title { font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; font-size: 13px; }
   .brand-sub { font-size: 12px; opacity: 0.65; }
-  .tabs { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; }
+  .tabs { display: flex; gap: 6px; flex: 1; flex-wrap: wrap; scrollbar-width: none; -ms-overflow-style: none; }
+  .tabs::-webkit-scrollbar { display: none; width: 0; height: 0; }
   .tab {
     display: flex; align-items: center; gap: 8px;
     border: 1px solid color-mix(in srgb, CanvasText 20%, transparent);
@@ -281,7 +273,6 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
     .top-actions { flex-direction: row; flex-wrap: wrap; align-items: center; margin-left: 0; width: 100%; }
     .top-row, .action-row { display: contents; }
     .tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; -ms-overflow-style: none; padding-bottom: 4px; margin: 0 -12px; padding-left: 12px; padding-right: 12px; }
-    .tabs::-webkit-scrollbar { display: none; width: 0; height: 0; }
     .tab { flex: none; }
     .toc-pane {
       position: fixed; z-index: 30; top: 0; left: 0; bottom: 0; width: min(320px, 86vw);
@@ -347,15 +338,15 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 <script>
 (function () {
   var DOCS = [
-    { id: "statement", tab: "Statement", file: "documents/prose/statement.html" },
-    { id: "intro", tab: "Intro", file: "documents/prose/intro.html" },
-    { id: "architectonics", tab: "Architectonics", file: "documents/prose/architectonics.html" },
-    { id: "being&value", tab: "Being & Value", file: "documents/prose/being-value.html" },
-    { id: "spirit&nature", tab: "Spirit & Nature", file: "documents/prose/spirit-nature.html" },
-    { id: "love&beauty", tab: "Love & Beauty", file: "documents/prose/love-beauty.html" },
-    { id: "division&dissolution", tab: "Division & Dissolution", file: "documents/prose/division-dissolution.html" },
-    { id: "immanence&transcendence", tab: "Immanence & Transcendence", file: "documents/prose/immanence-transcendence.html" },
-    { id: "outro", tab: "Outro", file: "documents/prose/outro.html" }
+    { id: "statement", tab: "Statement", file: "src/docs/statement.html" },
+    { id: "intro", tab: "Intro", file: "src/docs/intro.html" },
+    { id: "architectonics", tab: "Architectonics", file: "src/docs/architectonics.html" },
+    { id: "being&value", tab: "Being & Value", file: "src/docs/being-value.html" },
+    { id: "spirit&nature", tab: "Spirit & Nature", file: "src/docs/spirit-nature.html" },
+    { id: "love&beauty", tab: "Love & Beauty", file: "src/docs/love-beauty.html" },
+    { id: "division&dissolution", tab: "Division & Dissolution", file: "src/docs/division-dissolution.html" },
+    { id: "immanence&transcendence", tab: "Immanence & Transcendence", file: "src/docs/immanence-transcendence.html" },
+    { id: "outro", tab: "Outro", file: "src/docs/outro.html" }
   ];
   var cache = {};
   var currentId = null;
@@ -510,43 +501,30 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
   var kernelOverlay = document.getElementById("kernelOverlay");
   var kernelCore = document.getElementById("kernelCore");
   var kernelApps = document.getElementById("kernelApps");
-  var kernelExportStatus = document.getElementById("kernelExportStatus");
-  var kernelLoadPromise = null;
-  function showKernelExportStatus(msg) {
-    kernelExportStatus.hidden = !msg;
-    kernelExportStatus.textContent = msg || "";
-  }
+  var kernelLoaded = false;
   async function loadKernelPart(path) {
     var res = await fetch(path, { cache: "no-cache" });
     if (!res.ok) throw new Error("HTTP " + res.status);
     return await res.text();
   }
-  function loadKernelFormal() {
-    if (!kernelLoadPromise) {
-      kernelLoadPromise = (async function () {
-        var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
-        var appsHtml = "";
-        var parts = ["ontics", "axiology", "phenomenology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
-        for (var i = 0; i < parts.length; i++) {
-          appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
-        }
-        kernelCore.innerHTML = coreHtml;
-        kernelApps.innerHTML = appsHtml;
-      })().catch(function (err) {
-        kernelCore.innerHTML = "";
-        kernelApps.innerHTML = "";
-        kernelLoadPromise = null;
-        throw err;
-      });
+  async function loadKernelFormal() {
+    if (kernelLoaded) return;
+    kernelLoaded = true;
+    try {
+      kernelCore.innerHTML = await loadKernelPart("src/architectonic/architectonics.html");
+      var appsHtml = "";
+      var parts = ["ontics", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+      for (var i = 0; i < parts.length; i++) {
+        appsHtml += await loadKernelPart("src/architectonic/" + parts[i] + ".html");
+      }
+      kernelApps.innerHTML = appsHtml;
+    } catch (err) {
+      kernelApps.innerHTML = "<p>Could not load the formal core (" + err.message + ").</p>";
     }
-    return kernelLoadPromise;
   }
   document.getElementById("kernelBtn").addEventListener("click", function () {
     kernelOverlay.hidden = false;
-    showKernelExportStatus("");
-    loadKernelFormal().catch(function (err) {
-      showKernelExportStatus("Could not load the formal core (" + err.message + ").");
-    });
+    loadKernelFormal();
   });
   document.getElementById("kernelCloseBtn").addEventListener("click", function () {
     kernelOverlay.hidden = true;
@@ -570,13 +548,106 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 
   var ROMAN = ["", "", "I", "II", "III", "IV", "V", "VI", ""];
 
+  // Canonical architectonic source for export: structure + branch modules
+  // fetched fresh as files, primitives/chain as static text — never scraped
+  // from the live overlay DOM. Parsing into headed statement blocks and
+  // assembly live in the exporter modules (epub.js/pdf.js).
+  var ARCH_PARTS = ["ontics", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+
+  async function gatherArchitectonicSrc() {
+    var prim = document.getElementById("archPrimPre");
+    var formula = document.getElementById("archChainFormula");
+    var branches = [];
+    for (var i = 0; i < ARCH_PARTS.length; i++) {
+      branches.push({ name: ARCH_PARTS[i], text: await loadKernelPart("src/architectonic/" + ARCH_PARTS[i] + ".html") });
+    }
+    return {
+      primPre: prim ? prim.textContent : "",
+      chainFormula: formula ? formula.textContent.trim() : "",
+      structure: await loadKernelPart("src/architectonic/architectonics.html"),
+      branches: branches
+    };
+  }
+
+  var kernelExportBtn = document.getElementById("kernelExportBtn");
+  var kernelExportMenu = document.getElementById("kernelExportMenu");
+  kernelExportBtn.addEventListener("click", function (ev) {
+    ev.stopPropagation();
+    var open = kernelExportMenu.hidden;
+    closeExportMenus();
+    if (open) kernelExportMenu.hidden = false;
+  });
+  kernelExportMenu.addEventListener("click", function (ev) {
+    ev.stopPropagation();
+    var t = ev.target.closest ? ev.target.closest("[data-fmt]") : null;
+    if (!t) return;
+    kernelExportMenu.hidden = true;
+    var fmt = t.getAttribute("data-fmt");
+    if (fmt === "pdf") exportKernelPdf();
+    else if (fmt === "epub") exportKernelEpub();
+    else if (fmt === "md") exportKernelMd();
+  });
+
+  async function exportKernelEpub() {
+    showStatus("Preparing architectonic EPUB…");
+    try {
+      var mod = await import("./src/epub.js");
+      var blob = await mod.buildArchitectonicEpub(await gatherArchitectonicSrc());
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "Architectonic.epub";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
+      showStatus("");
+    } catch (err) {
+      showStatus("Could not build the architectonic EPUB (" + err.message + ").");
+    }
+  }
+
+  async function exportKernelPdf() {
+    showStatus("Preparing architectonic PDF…");
+    try {
+      var mod = await import("./src/pdf.js");
+      var blob = await mod.buildArchitectonicPdf(await gatherArchitectonicSrc());
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "Architectonic.pdf";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
+      showStatus("");
+    } catch (err) {
+      showStatus("Could not build the architectonic PDF (" + err.message + ").");
+    }
+  }
+
+  async function exportKernelMd() {
+    showStatus("Preparing architectonic Markdown…");
+    try {
+      var mod = await import("./src/epub.js");
+      var md = "# Architectonic\n\nFirst Principles of Architectonics\n\n"
+        + htmlToMarkdown(mod.architectonicHTML(await gatherArchitectonicSrc())) + "\n";
+      var blob = new Blob([md], { type: "text/markdown;charset=utf-8" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "Architectonic.md";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
+      showStatus("");
+    } catch (err) {
+      showStatus("Could not build the architectonic Markdown (" + err.message + ").");
+    }
+  }
+
   function closeExportMenus() {
     document.getElementById("exportMenu").hidden = true;
     document.getElementById("exportAllMenu").hidden = true;
     document.getElementById("kernelExportMenu").hidden = true;
   }
 
-  function wireExport(btnId, menuId, runExport) {
+  function wireExport(btnId, menuId, getDefs, full) {
     var btn = document.getElementById(btnId);
     var menu = document.getElementById(menuId);
     btn.addEventListener("click", function (ev) {
@@ -591,18 +662,13 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       var fmt = t && t.getAttribute("data-fmt");
       if (fmt) {
         menu.hidden = true;
-        runExport(fmt);
+        exportDocs(getDefs(), full, fmt);
       }
     });
   }
 
-  wireExport("exportBtn", "exportMenu", function (fmt) {
-    exportDocs([docById(currentId)], false, fmt);
-  });
-  wireExport("exportAllBtn", "exportAllMenu", function (fmt) {
-    exportDocs(DOCS.slice(), true, fmt);
-  });
-  wireExport("kernelExportBtn", "kernelExportMenu", exportKernel);
+  wireExport("exportBtn", "exportMenu", function () { return [docById(currentId)]; }, false);
+  wireExport("exportAllBtn", "exportAllMenu", function () { return DOCS.slice(); }, true);
   document.addEventListener("click", closeExportMenus);
 
   function docKey(def) {
@@ -616,7 +682,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 
   function markdownInline(node) {
     if (node.nodeType === Node.TEXT_NODE) {
-      return node.nodeValue.replace(/\s+/g, " ").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      return node.nodeValue.replace(/\s+/g, " ");
     }
     if (node.nodeType !== Node.ELEMENT_NODE) return "";
     var tag = node.tagName.toLowerCase();
@@ -701,97 +767,6 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
     var body = parsed.querySelector(".doc-body");
     return [header, body].filter(Boolean).map(markdownBlocks).filter(Boolean).join("\n\n").trim();
   }
-
-  function unwrapExportElement(el) {
-    while (el.firstChild) el.parentNode.insertBefore(el.firstChild, el);
-    el.remove();
-  }
-
-  // Architectonic export keeps the overlay's boxed shape: each details/summary
-  // section becomes a bordered box with its header, and the monospace pres
-  // stay pres so the PDF/EPUB exporters lay out boxes (not headings).
-  // The overlay contract line, the h2 title and the SVG map are display-only
-  // and are dropped from the export.
-  function kernelHtmlForExport() {
-    var modal = kernelOverlay.querySelector(".kov-modal").cloneNode(true);
-    modal.querySelectorAll("button, .kov-export, #kernelExportStatus, svg, #appendix-the-formal-core").forEach(function (el) { el.remove(); });
-    var pres = modal.querySelectorAll("pre.kcode");
-    if (pres.length && !pres[0].closest("details")) pres[0].remove();
-    modal.querySelectorAll("#kernelCore, #kernelApps").forEach(unwrapExportElement);
-    modal.querySelectorAll("details.kbr").forEach(function (section) {
-      var summary = section.querySelector(":scope > summary");
-      // Outer boxes become h2, inner (sub) boxes h3: real headings so the
-      // PDF contents page + outline and the EPUB nav list them.
-      var tag = section.classList.contains("sub") ? "h3" : "h2";
-      if (summary) {
-        var head = document.createElement(tag);
-        head.className = "ksum";
-        var title = summary.textContent.trim();
-        head.id = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "box";
-        head.textContent = title; // static export: no disclosure marker
-        summary.replaceWith(head);
-      }
-      var box = document.createElement("div");
-      box.className = "kbox";
-      while (section.firstChild) box.appendChild(section.firstChild);
-      section.replaceWith(box);
-    });
-    return '<header class="doc-header"><h1>Architectonic</h1><p class="doc-subtitle">First Principles of Architectonics</p></header>'
-      + '<div class="doc-body">' + modal.innerHTML + "</div>";
-  }
-
-  function downloadBlob(blob, name) {
-    var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = name;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
-  }
-
-  async function exportKernel(fmt) {
-    var btn = document.getElementById("kernelExportBtn");
-    btn.disabled = true;
-    showKernelExportStatus(fmt === "pdf" ? "Preparing PDF…" : fmt === "epub" ? "Preparing EPUB…" : "Preparing Markdown…");
-    try {
-      var blob;
-      if (fmt === "md") {
-        var res = await fetch("markdown/architectonic/Architectonic.md", { cache: "no-cache" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        blob = new Blob([await res.text()], { type: "text/markdown;charset=utf-8" });
-      } else {
-        if (fmt !== "pdf" && fmt !== "epub") throw new Error("Unsupported format");
-        await loadKernelFormal();
-        var book = {
-          title: "Principia Architectonica",
-          subtitle: "First Principles of Architectonics",
-          author: "Moein Abbasi",
-          identifier: "principia-architectonica-formal",
-          docs: [{
-            key: "architectonic",
-            doctitle: "Architectonic",
-            title: "Architectonic",
-            html: kernelHtmlForExport()
-          }]
-        };
-        if (fmt === "pdf") {
-          var pdf = await import("./assets/js/pdf.js");
-          book.head = "Principia Architectonica";
-          blob = await pdf.buildPdf(book);
-        } else {
-          var epub = await import("./assets/js/epub.js");
-          blob = await epub.buildEpub(book);
-        }
-      }
-      downloadBlob(blob, "Architectonic." + fmt);
-      showKernelExportStatus("");
-    } catch (err) {
-      showKernelExportStatus("Could not build the Architectonic " + fmt.toUpperCase() + " (" + err.message + ").");
-    } finally {
-      btn.disabled = false;
-    }
-  }
-
   async function exportDocs(defs, full, fmt) {
     var btn = document.getElementById(full ? "exportAllBtn" : "exportBtn");
     btn.disabled = true;
@@ -811,17 +786,11 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       var firstSub = full ? "" : docSub(items[0].html);
       var blob;
       if (fmt === "md") {
-        var markdown;
-        if (full) {
-          var markdownRes = await fetch("markdown/prose/Principia-Architectonica.md", { cache: "no-cache" });
-          if (!markdownRes.ok) throw new Error("HTTP " + markdownRes.status);
-          markdown = await markdownRes.text();
-        } else {
-          markdown = htmlToMarkdown(items[0].html) + "\n";
-        }
-        blob = new Blob([markdown], { type: "text/markdown;charset=utf-8" });
+        blob = new Blob([(full
+          ? items.map(function (it) { return htmlToMarkdown(it.html); }).join("\n\n")
+          : htmlToMarkdown(items[0].html)) + "\n"], { type: "text/markdown;charset=utf-8" });
       } else if (fmt === "pdf") {
-        var mod = await import("./assets/js/pdf.js");
+        var mod = await import("./src/pdf.js");
         blob = await mod.buildPdf({
           title: full ? "Principia Architectonica" : items[0].title,
           subtitle: full ? "First Principles of Architectonics" : (firstSub || "From Principia Architectonica"),
@@ -831,7 +800,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
           docs: items
         });
       } else {
-        var emod = await import("./assets/js/epub.js");
+        var emod = await import("./src/epub.js");
         blob = await emod.buildEpub({
           title: full ? "Principia Architectonica" : items[0].title,
           subtitle: full ? "First Principles of Architectonics" : (firstSub || "From Principia Architectonica"),
@@ -841,7 +810,12 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
         });
       }
       var name = full ? ("Principia Architectonica." + fmt) : (items[0].title + "." + fmt);
-      downloadBlob(blob, name);
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 5000);
       showStatus("");
     } catch (err) {
       showStatus("Could not build the " + (fmt === "pdf" ? "PDF" : fmt === "epub" ? "EPUB" : "Markdown") + " (" + err.message + ").");
@@ -859,6 +833,3 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
   window.loadDoc = loadDoc;
 })();
 </script>
-<noscript>This reading edition requires JavaScript.</noscript>
-</body>
-</html>

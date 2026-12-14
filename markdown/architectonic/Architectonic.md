@@ -1,15 +1,10 @@
 # Architectonic
 
-## Formal Contract
-
-```text
-Open : Contribution → Synthesis
-Γ ⊢ stated : examinable; surviving : revises the whole; unstated : does not enter.
-```
+First Principles of Architectonics
 
 ## 00 · PRIMITIVES
 
-```text
+```
 R : Field
 p : Pos    T : Pos → Int    C : Pos → Ext
 Ω : Int × Ext → World
@@ -104,8 +99,6 @@ Theorem 26 (Telos). Γ ⊢ Mathesis already the telos : rational topos axiom.
 Theorem 27 (Consistency). Γ ⊢ site with transitive edges (Axiom 5) + model(C_R, J_R) ⊨ Axioms 1–12.
 ```
 
-
-
 ### EPISTEMOLOGY
 
 ```
@@ -132,8 +125,7 @@ Theorem 4 (Completion). Γ ⊢ objective experience : confirmation and completio
 
 ## 02 · BRANCHES
 
-### Ontics
-
+### ONTICS
 
 ```
 i : Pos → Int := T(p)    e : Pos → Ext := C(p)
@@ -167,7 +159,7 @@ Theorem 2 (Productivity). Γ ⊢ interior × exterior collision : higher-order a
 Theorem 3 (Drift). Γ ⊢ organism × medium drift jointly across generations : viable pathways, no optimal terminus.
 
 Prediction 1 (Covariance). transparency × configuration covary under coupling, decouple when broken.
-Test: By Axiom 4. Persistent covariance failure counts against the theory as applied there.
+Test: By Axiom 4. Persistent covariance failure counts against enaction as applied there.
 Prediction 2 (Boundary). restriction shifts both poles together.
 Test: By Axioms 3-4. What cannot arrive from the exterior cannot become transparent within; unilateral shifts count against.
 Prediction 3 (Depth-transparency). greater depth sustains richer interiority across time.
@@ -178,8 +170,7 @@ Prediction 5 (Participation). coupled positions generate coordinations no partic
 Test: Shared salience and joint navigation present under coupling and gone with its dissolution is required; persistence after dissolution counts against.
 ```
 
-### Axiology
-
+### AXIOLOGY
 
 ```
 S : Valuer    X : Bearer-kind    x : Bearer    W : Complex bearer    H : S → X → Rel    D : Rel → Attitude    V : S → X → Worth    Telos : S → Rel    I : Bearerⁿ → Worth
@@ -202,8 +193,74 @@ Theorem 3 (Inducement exclusion). Γ ⊢ payment/advantage/penalty : do not make
 Theorem 4 (Non-additivity). Γ ⊢ parts fixed, whole risen/fallen : movement of I alone.
 ```
 
-### Agapology
+### BIOLOGY
 
+```
+M : Morphospace    D : Development    O : Organism
+Sorts: Boundary membrane threshold; Position form-place; Stage succession-place; Lineage descent line; Variation departure from inheritance; Function work of a part in the whole.
+
+Axiom 1 (Maintenance). the living maintains itself as one configuration within morphospace through irreversible development; neither pole generates the other alone.
+
+Definition (Morphospace). space of possible organic forms; the actual never the whole of the possible.
+Definition (Development). irreversible succession seed → maturity → dissolution; enacted, not unfolded.
+Definition (Organism). morphospace position held through developmental traversal; boundary held against dissolution and open to influx.
+Definition (Mechanism). denies Organism : whole as chemistry, maintenance as appearance. Defeat : exhibit maintenance doing work no part does alone.
+Definition (Fixity). denies Evolution : types immutable, morphospace frozen. Defeat : exhibit lineage drift across generations.
+Definition (Chance). denies Function : form as accident, no work anywhere. Defeat : exhibit the part whose removal collapses the whole.
+
+Theorem 1 (Boundary). Γ ⊢ boundary held both ways : pure closure starves, pure openness dissolves.
+Theorem 2 (Inheritance). Γ ⊢ surroundings constructed persist : development undergone in a world partly made.
+Theorem 3 (Bias). Γ ⊢ ontogeny filters variation : development biases the direction of drift.
+Theorem 4 (Limit). Γ ⊢ inquiry ends where maintenance ends : corpse and crystal belong to chemistry.
+```
+
+### PSYCHOLOGY
+
+```
+M : Mind    St : Stimulus    It : Interpretation
+Sorts: Position standing taken-from; Threshold registration degree; Transparency explicitness degree.
+
+Axiom 1 (Taking). mind takes what arrives in terms of standing positions; nothing taken leaves both sides as found.
+
+Definition (Mind). positional framework : standings held as concepts, memories, anticipations.
+Definition (Stimulus). what arrives : sensible influx from without and formal influx from standings; undergone at the locus, irreversibly.
+Definition (Interpretation). taking of arrivals in terms of standings : stimulus disclosed and mind revised at once.
+Definition (Perception). arrival of stimulus into position.
+Definition (Memory). positions retained across succession.
+Definition (Thought). traversal among retained positions toward interpretation.
+Definition (Projection). denies Perception : mind reads only itself. Defeat : exhibit reading forced by arrival against prior standings.
+Definition (Flux). denies Memory : each moment anew. Defeat : exhibit recognition only retained positions make possible.
+Definition (Behaviorism). denies Thought : input-output without traversal. Defeat : exhibit the taker changed where no output change accounts for it.
+
+Theorem 1 (Correction). Γ ⊢ standings predict, stimulus corrects : the model updates only where prediction fails.
+Theorem 2 (Limit). Γ ⊢ inquiry ends at the taken : firings enter only as taken.
+```
+
+### PHYSICS
+
+```
+Sp : Space    Tm : Time    St : Spacetime
+Sorts: Substance permanence through change; Causality irreversible succession; Reciprocity mutual determination; Event joint determination; Trajectory succession of positions; Field configuration extended across positions.
+
+Axiom 1 (Determination). every determination fixes a somewhere, a somewhen, or both jointly.
+
+Definition (Space). form of coexistence : pure potential for anything to be somewhere.
+Definition (Time). irreversible before-and-after : change bound to temporal order; representation is not undergoing.
+Definition (Spacetime). joint determination : somewhere and somewhen fixed as one; configuration requires a standpoint.
+Definition (Event). joint determination fixed together : the atom of spacetime.
+Definition (Field). configuration extended across positions; the generative mechanism of the Real.
+Definition (Boundary). locus of observation : finite cut at which succession is undergone irreversibly.
+Definition (Pointer). sampling artifact : definiteness produced by finite restriction, found at the boundary.
+Definition (Flux). denies Substance : nothing persists. Defeat : exhibit conservation through traversal.
+Definition (Block). denies Causality : becoming illusory. Defeat : exhibit irreversibility no standpoint unread.
+Definition (Instrumentalism). denies Reciprocity : joint determination a convenience. Defeat : exhibit confirmed joint determination beyond either side alone.
+
+Theorem 1 (Decoherence). Γ ⊢ finite access to the continuous field : succession undergone forces potentiality into pointer states; the field retains coherence unconditioned.
+Theorem 2 (Antinomy). Γ ⊢ metric stasis × wave traversal : each complete in region, incompatible as whole; resolution by single stationary action extremized both ways.
+Theorem 3 (Limit). Γ ⊢ inquiry ends at the standpoint : the reader as condition, never object.
+```
+
+### AGAPOLOGY
 
 ```
 S : Lover — moral agent initiating    X : Beloved-kind — any bearer kept    x : Beloved    Form : Pure form
@@ -227,8 +284,7 @@ Theorem 3 (Defeat). Γ ⊢ price ∨ clutching ∨ severing : each fails the pur
 Theorem 4 (Whole). Γ ⊢ bedrock taken whole : Λ(S,x); desire/passion its divided shape, acquisitive in division.
 ```
 
-### Erotology
-
+### EROTOLOGY
 
 ```
 S : Lover — moral agent initiating    O : Beloved — any bearer taken as answer
@@ -255,8 +311,7 @@ Theorem 2 (Evaluation). Γ ⊢ other valued under aspect of need-meeting; measur
 Theorem 3 (Compatibility). Γ ⊢ gift unpriced : need described, never commended as measure of the other.
 ```
 
-### Aesthetics
-
+### AESTHETICS
 
 ```
 V_aes(S,x) := D(contemplate H(S,x)) ∧ ¬D(keep H(S,x)) ∧ ¬D(obtain H(S,x)).
@@ -296,8 +351,7 @@ Prediction 7 (Shadow engagement). staged disowned material engages where unstage
 Test: Unstaged material engaged as deeply, or possession without collapse, counts against.
 ```
 
-### Ethics
-
+### ETHICS
 
 ```
 a = a : instantaneous coincidence, spanning no duration
@@ -330,8 +384,7 @@ Theorem 4 (Binding). Γ ⊢ binding : survives extension to all relevantly equiv
 Theorem 5 (Division). Γ ⊢ ethics : divides into praxeology and deontology; persists nowhere as a separate foundational discipline.
 ```
 
-### Praxeology
-
+### PRAXEOLOGY
 
 ```
 A : Agent    Cap : A → Means    Delib : Possibilities → Intention    Deed : A → World
@@ -362,8 +415,7 @@ Economic : production and exchange within institutions and outside them.
 Sociology ⊥ → Social praxeology.   Political science ⊥ → Political praxeology.   Economics ⊥ → Economic praxeology.
 ```
 
-### Deontology
-
+### DEONTOLOGY
 
 ```
 Oφ : obligatory    Pφ : permissible    Π : Maxim    G : Maxim → Features
@@ -392,8 +444,7 @@ Theorem 5 (Specification). Γ ⊢ unstated terms : nothing determinate tested.
 Theorem 6 (Performative consistency). Γ ⊢ refusal to prescribe : itself a prescription.
 ```
 
-### Strategics
-
+### STRATEGICS
 
 ```
 A/B : Agents    Σ : Strategies    I : Information sets    Sig : Signals    Com : Commitments
@@ -415,8 +466,7 @@ Theorem 3 (Echo). Γ ⊢ retaliation without return : alternating defection with
 Theorem 4 (Bracket). Γ ⊢ no end justified here : verdict belongs to worth and obligation.
 ```
 
-### Gnosology
-
+### GNOSOLOGY
 
 ```
 K : Knower    G : Given
@@ -450,8 +500,7 @@ Theorem 6 (Classification). Γ ⊢ eight stances : 000 closed dogmatism; 001 het
 Theorem 7 (Dialectical authenticity). Γ ⊢ full authenticity iff 111 : ignorance owned, bracketing reflexive, truth independent, loop open.
 ```
 
-### Theology
-
+### THEOLOGY
 
 ```
 D : Divine    S : Subject    W : Enacted world
@@ -471,36 +520,4 @@ Theorem 3 (Speech fails). Γ ⊢ ground exceeding self-enactment : failure of sp
 
 ## 03 · CHAIN
 
-```text
 R → Δ_R → Influx(N) → Ω_t(i, e) → H(S, x) → V(S, x) → Λ(S, x) → V_aes(S, x) → Bind(Π) → Ψ_t(a, b) → Deed(A) → c₁ ~_G c₂
-```
-
-### Map nodes
-
-- Architectonics
-- Ontology ⇔ Epistemology
-- Gnosology
-- Structuralism
-- Theology
-- Ontics
-- Axiology
-- Agapology
-- Erotology
-- Aesthetics
-- Ethics
-- Biology
-- Praxeology
-- Deontology
-- Strategics
-- Economic
-- Praxeology
-- Political
-- Praxeology
-- Social
-- Praxeology
-- Prescriptive
-- Sociology
-- Economics
-- Political Science
-- Descriptive
-- Sociology

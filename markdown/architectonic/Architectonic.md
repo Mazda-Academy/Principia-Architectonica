@@ -206,13 +206,23 @@ Definition (Will). direction-from : undergoing as tending; attention turned, hel
 Definition (Consciousness). awareness and will as one undergoing : poles of a single presence.
 Definition (Mineness). for-whom : given in undergoing, pre-reflective, found not founded; neither ego (constituted after) nor organism (configuration lived from within, toucher-touched in one); at issue for itself.
 Definition (Living present). retention-impression-protention in one presence : succession undergone as succession.
+Definition (Intentionality). of-structure : every undergoing of something; empty intending vs fulfilling arrival; disappointment refuses.
+Definition (Other). appresentation : other's undergoing co-given, never lived through; confirmed in interaction, never possessed.
+Definition (Horizon). co-given background : unshown sides and unthemed surroundings anticipated as what movement would disclose.
+Definition (Attunement). mattering before measuring : mood neither inside nor outside but the world's way of being met.
+Definition (Attention). turning-holding-releasing : can before think; what arrives does not decide what is made of it.
+Definition (Retention). just-past held within now : what sounded retained while the next comes.
+Definition (Protention). about-to awaited within now : meaning running ahead of arrival.
+Definition (Fulfillment). arrival confirming intending : anticipated disclosed through movement; disappointment refusing it.
+F(I, A) := A confirming I through movement; disappointment := A refusing I.
 Definition (Eliminativism). denies undergoing : all mechanism. Defeat : exhibit undergoing in the denying.
 Definition (Construction). denies arrival : all made. Defeat : exhibit sensing before making.
 Definition (Instantaneism). denies living present : instant-slices. Defeat : exhibit succession undergone as succession.
 
 Theorem 1 (Performative). Γ ⊢ denial of undergoing undergone : content refuted by performance.
 Theorem 2 (Priority). Γ ⊢ presence before report : inference presupposes lived presence.
-Theorem 3 (Limit). Γ ⊢ description ends at object : fixed as object, undergoing ceases.
+Theorem 3 (Revision). Γ ⊢ disappointment revises intending : empty against fulfilling, anticipated against disclosed.
+Theorem 4 (Limit). Γ ⊢ description ends at object : fixed as object, undergoing ceases.
 ```
 
 ### BIOLOGY
@@ -222,6 +232,7 @@ M : Morphospace    D : Development    O : Organism
 Sorts: Boundary membrane threshold; Position form-place; Stage succession-place; Lineage descent line; Variation departure from inheritance; Function work of a part in the whole.
 
 Axiom 1 (Maintenance). the living maintains itself as one configuration within morphospace through irreversible development; neither pole generates the other alone.
+M(O) := regulation sustained → whole persists; regulation abolished → whole ceases with parts persisting.
 
 Definition (Morphospace). space of possible organic forms; the actual never the whole of the possible.
 Definition (Development). irreversible succession seed → maturity → dissolution; enacted, not unfolded.
@@ -234,6 +245,15 @@ Theorem 1 (Boundary). Γ ⊢ boundary held both ways : pure closure starves, pur
 Theorem 2 (Inheritance). Γ ⊢ surroundings constructed persist : development undergone in a world partly made.
 Theorem 3 (Bias). Γ ⊢ ontogeny filters variation : development biases the direction of drift.
 Theorem 4 (Limit). Γ ⊢ inquiry ends where maintenance ends : corpse and crystal belong to chemistry.
+
+Prediction 1 (Maintenance). Γ ⊢ regulation abolished → whole ceases with parts persisting.
+Test: By Axiom 1 and Theorem 1. Persistence of the whole without regulation counts against.
+Prediction 2 (Bias). Γ ⊢ matched regimes → restricted morphospace subset across independent lineages.
+Test: By Theorem 3. Unbiased arrival across morphospace counts against.
+Prediction 3 (Inheritance). Γ ⊢ ancestor-modified surroundings → descendant performance follows the modification.
+Test: By Theorem 2. Absence of the directional difference counts against.
+Prediction 4 (Drift). Γ ⊢ sustained lineages shift without converging on one optimum.
+Test: By Definition (Development). Convergence from distinct origins under distinct regimes counts against.
 ```
 
 ### PSYCHOLOGY
@@ -243,6 +263,7 @@ M : Mind    St : Stimulus    It : Interpretation
 Sorts: Position standing taken-from; Threshold registration degree; Transparency explicitness degree.
 
 Axiom 1 (Taking). mind takes what arrives in terms of standing positions; nothing taken leaves both sides as found.
+T(S, P) := stimulus disclosed ∧ positions revised; nothing taken leaves both sides as found.
 
 Definition (Mind). positional framework : standings held as concepts, memories, anticipations.
 Definition (Stimulus). what arrives : sensible influx from without and formal influx from standings; undergone at the locus, irreversibly.
@@ -256,6 +277,15 @@ Definition (Behaviorism). denies Thought : input-output without traversal. Defea
 
 Theorem 1 (Correction). Γ ⊢ standings predict, stimulus corrects : the model updates only where prediction fails.
 Theorem 2 (Limit). Γ ⊢ inquiry ends at the taken : firings enter only as taken.
+
+Prediction 1 (Standing). Γ ⊢ matched stimulus + shifted standings → shifted takings.
+Test: By Axiom 1. Takings tracking influx alone count against.
+Prediction 2 (Revision). Γ ⊢ violated anticipation → revision signal + updated retaking; confirmed anticipation → standings unmoved.
+Test: By Theorem 1. Revision without violation, or violation without revision, counts against.
+Prediction 3 (Retention). Γ ⊢ retention abolished → taking-as collapses to arrival : detection persists, recognition fails.
+Test: By Definition (Memory). Recognition surviving retention loss counts against.
+Prediction 4 (Threshold). Γ ⊢ sub-threshold influx → report at chance with signaling continuing.
+Test: By Sorts Threshold. Systematic above-chance taking without registration counts against.
 ```
 
 ### PHYSICS
@@ -265,6 +295,7 @@ Sp : Space    Tm : Time    St : Spacetime
 Sorts: Substance permanence through change; Causality irreversible succession; Reciprocity mutual determination; Event joint determination; Trajectory succession of positions; Field configuration extended across positions.
 
 Axiom 1 (Determination). every determination fixes a somewhere, a somewhen, or both jointly.
+D(x, t) := somewhere fixed ∧ somewhen fixed, jointly or singly; representation ≠ undergoing.
 
 Definition (Space). form of coexistence : pure potential for anything to be somewhere.
 Definition (Time). irreversible before-and-after : change bound to temporal order; representation is not undergoing.
@@ -280,6 +311,13 @@ Definition (Instrumentalism). denies Reciprocity : joint determination a conveni
 Theorem 1 (Decoherence). Γ ⊢ finite access to the continuous field : succession undergone forces potentiality into pointer states; the field retains coherence unconditioned.
 Theorem 2 (Antinomy). Γ ⊢ metric stasis × wave traversal : each complete in region, incompatible as whole; resolution by single stationary action extremized both ways.
 Theorem 3 (Limit). Γ ⊢ inquiry ends at the standpoint : the reader as condition, never object.
+
+Prediction 1 (Coherence). Γ ⊢ isolation extended → interference visibility extended; loss scales with coupling.
+Test: By Theorem 1. Coherence unmoved by isolation counts against.
+Prediction 2 (Redundancy). Γ ⊢ surviving determination imprinted redundantly across independent fragments.
+Test: By Theorem 1. Readings confined to a single fragment count against.
+Prediction 3 (Irreversibility). Γ ⊢ no operation on records recovers the unconditioned field.
+Test: By Definition (Pointer) and Theorem 1. Recovery from records alone counts against.
 ```
 
 ### AGAPOLOGY

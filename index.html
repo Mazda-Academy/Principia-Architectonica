@@ -476,7 +476,13 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
     var h = (location.hash || "").replace(/^#/, "");
     if (!h) return { id: DOCS[0].id, anchor: null };
     var parts = h.split("/");
-    return { id: docById(parts[0]).id, anchor: parts[1] || null };
+    var id = docById(parts[0]).id;
+    var anchor = parts[1] || null;
+    if (id === "spirit&nature" && anchor && /^1-(?:[0-9]+-)?phenomenology(?:-|$)/.test(anchor)) {
+      id = "being&value";
+      history.replaceState(null, "", "#" + id + "/" + anchor);
+    }
+    return { id: id, anchor: anchor };
   }
 
   document.querySelectorAll(".tab").forEach(function (b) {
@@ -526,7 +532,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       kernelLoadPromise = (async function () {
         var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
         var appsHtml = "";
-        var parts = ["ontics", "axiology", "phenomenology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+        var parts = ["ontics", "phenomenology", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
         for (var i = 0; i < parts.length; i++) {
           appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
         }

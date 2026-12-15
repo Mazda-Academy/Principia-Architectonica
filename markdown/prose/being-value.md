@@ -1,6 +1,6 @@
 # BEING & VALUE
 
-Ontics and Axiology — The Science of Being and the Philosophy of Value
+Ontics, Phenomenology, and Axiology — Being, Experience, and Value
 
 Author: Moein Abbasi
 
@@ -8,7 +8,7 @@ Author: Moein Abbasi
 
 Architectonics established the formal grammar of the rational field: a self-relational architecture of positions, boundaries, and kinetic equilibrium, governed by the three invariants Mathesis, Logos, and Topos.
 
-The single field differentiates into interior and exterior — being as such, investigated by ontics; and what such standing is worth to those who sustain it, desirability of the having-relation, articulated by axiology.
+Interior and exterior differentiate jointly within the single field. I meet the world from within it, not as a spectator withdrawn from it. What I encounter can matter to me before I deliberate; what is worth having is not settled by how it first appears.
 
 ## 1. Ontics: The Science of Being as Such
 
@@ -210,9 +210,7 @@ Ontics draws upon the empirical sciences and returns to them a grammar. Physics 
 
 Neuroscience, cognitive science, anthropology, and the social disciplines furnish further restrictions of the same field: decision, communication, custom, and institution as progressively composite couplings.
 
-Phenomenology names subjectivity as such: the interior pole — awareness and will in their structures, lived experience as it is lived, its universal features disclosed by setting aside assumptions about the exterior. Cosmobiology names the exterior sciences in their collectivity — physics, chemistry, biology, neuroscience, and every physicalist science: space and time in their configurations, from cosmic order to organic form, as the inhabited world. The former is everything the field is like from inside; the latter is everything it looks like from outside.
-
-The setting-aside is Husserl's bracketing, exercised as method: what is disclosed is the interior pole as it is lived, not as exterior science describes it. Merleau-Ponty states its bodily form: the body lived from within rather than surveyed — toucher and touched in one — neither thinking substance nor mere object.
+Cosmobiology names the exterior sciences in their collectivity — physics, chemistry, biology, neuroscience, and every physicalist science: space and time in their configurations, from cosmic order to organic form, as the inhabited world. Their exterior descriptions do not take the place of lived experience.
 
 Ontics integrates their findings into its own account of articulation without replacing the individual sciences from which it draws.
 
@@ -222,11 +220,91 @@ Material correlations do not establish the articulation they instance. Neural co
 
 Ontics gathers its own evidence about how interior and exterior operate in coupled conduct across individuals, groups, and institutions, while the examination of structural claims proceeds according to enaction.
 
-## 2. Axiology: The Philosophical Study of Value
+## 2. Phenomenology
+
+### 2.1. Definition and Foundational Axiom
+
+Phenomenology is the philosophical study of undergoing as undergone: experience taken in the first person, prior to its explanation by mechanism, its measurement by instrument, or its narration by the ego. Its subject is the undergoing itself — what it is for the field to be present to itself at a locus. As philosophy it establishes nothing and predicts nothing: where the sciences state regularities and answer to violation, phenomenology states what violation itself presupposes — undergoing in which alone anything can be confirmed or refused.
+
+Its foundational axiom is: I am — the undergoing given to itself as the one undergoing: affecting itself without distance, lived through rather than inferred.
+
+The axiom states first-person givenness itself. It asserts neither a thinking substance behind experience nor a ready-made world beyond it, but the primitive fact with which every inquiry begins and which none establishes: that undergoing is someone's, and given in the undergoing as I am.
+
+Brentano marks the joint by restoring intending to the center — every mental act directed upon its object-pole; Husserl by suspending mechanism, measurement, and narration to describe what gives itself, and by holding retention and protention within the now; Merleau-Ponty by seating undergoing in the lived body — toucher meeting itself as touched, never surveyed from without. The study takes the first term in each: intending as direction, suspension as discipline, the body as lived from within rather than observed.
+
+### 2.2. The Invariants of Phenomenology
+
+**Awareness.** The mathesis of phenomenology: disclosure-to — the field's presence to the locus. Nothing is undergone without being present, and presence is not inferred from signs but lived through directly; inference comes later and presupposes it. Nothing arrives alone: each disclosure stands within a horizon of co-given background — unshown sides and unthemed surroundings anticipated as what movement would disclose. The horizon is not an addition to disclosure but its form: to see the face is already to intend the sides movement would bring, and to hear the note is already to hold the room in which it sounds. Nor neutrally: what arrives arrives as mattering — attuned before it is assessed, mood neither inside nor outside but the world's way of being met. Attunement decides what can show itself and how: the same street met in grief and in joy discloses different streets, not the same street differently colored after the fact.
+
+**Will.** The logos of phenomenology: direction-from — undergoing as tending. Attention turns, holds, and releases — can before think; what arrives does not decide what is made of it. Tending runs through every disclosure: the eyes move before the judgment forms, the hand steadies before the reason arrives, and refusal itself is a tending — holding back rather than absence of direction. What arrives constrains but never authors: the loud sound cannot be unheard, yet whether it is followed, endured, or shut out is decided nowhere in the arriving.
+
+**Consciousness.** The topos of phenomenology: awareness and will as one undergoing — poles of a single presence, the field present to one who can take it up, and taken up in being present. Neither pole occurs alone: disclosure without tending would be presence with no one present, and tending without disclosure would be direction toward nothing. Their unity is the undergoing itself — not a compound assembled from parts but the single fact that presence is always someone's taking-up, and taking-up always of something present.
+
+### 2.3. Mineness
+
+Every undergoing is someone's: the one to whom it is present is given in the undergoing, not inferred from it — known without being posited, found by reflection but never founded by it. This for-whom is neither the ego nor the organism. The ego is constituted — through the Other, in signification — and arrives after; the organism is the configuration in which undergoing runs its course, lived from within rather than surveyed — toucher meeting itself as touched.
+
+Mineness belongs to neither: it is the primitive dative of appearing — being in each case mine, at issue for itself — without which there would be undergoing with no one undergoing it. Pain is not first observed and then assigned to a sufferer; it arrives already as mine, and the sufferer is given nowhere but in the suffering. What holds for pain holds for every disclosure: the to-whom is internal to the appearing, not added to it. The ego arrives later through the detour of the Other: named, addressed, and answered, the one who was already undergoing learns to say I — signification constituting the speaker, never producing the undergoing the speaker undergoes.
+
+To lose it is not to lose a feature of experience but experience itself. Thought experiments that subtract the self and keep the show intact keep nothing: a seeing with no one seeing is not seeing anonymized but the word kept after its content is gone. Reflection can thematize the for-whom, and pathology can disturb its shape, but neither produces it — finding presupposes what founding would have to make.
+
+### 2.4. The Living Present
+
+Undergoing holds the just-past and the about-to within the now: what sounded retains itself while the next sound comes, and the next is already awaited. The melody is the case: no single note is the tune, and no memory of notes plus a present note makes one — the tune is undergone only where the just-past is retained and the next awaited within the hearing itself. Succession is undergone as succession — change heard as change — not assembled afterward from instants, from which no passage could be recovered.
+
+The now is thick: retention, impression, and protention in one presence. Retention is not recollection — nothing is fetched back, since nothing has left; protention is not prediction — nothing is inferred, since the awaiting belongs to the hearing. Impression without the other two would be a point without becoming, and becoming is what the now is. Without it nothing could be undergone as becoming, and deliberation would have nothing to work on but a point — no impulse recognized as gathering, no deed recognized as following through.
+
+### 2.5. Intentionality
+
+Every undergoing is of something: disclosure always arrives as disclosure-of — a sound heard, a color seen, a thought followed. Nothing is undergone as bare undergoing without an object-pole toward which it stands; even moods disclose the world as a whole under a certain light. To undergo is to stand toward. Standing-toward admits degrees: the focused attending, the peripheral holding, the unthemed accompanying — each a mode of the of-structure, none a bare undergoing plus an added object.
+
+What is meant outruns what is bodily present: the sides unshown are intended with the side shown, and meaning can run ahead of arrival. The cube shows one face with its hidden sides co-intended; movement around it fulfills each intending in turn, and where the disclosed side refuses what was intended the intending is revised. The awaited letter shows the same structure in time: the arrival awaited for days, the handwriting recognized or refused at a glance, and the day reorganized around what the envelope discloses. Fulfillment is arrival confirming the meaning — the anticipated side disclosed through movement, the awaited sounding. Disappointment is arrival refusing it. Disclosure thereby carries its own measure: empty intending against fulfilling arrival, the anticipated against what movement discloses.
+
+F(I, A) := A confirming I through movement; disappointment := A refusing I
+
+### 2.6. The Other
+
+Another undergoing is co-given without being lived through: the Other's undergoing is given as undergoing — in gesture, trace, and address — yet never fulfilled as my own, since fulfillment would require living it from within. The Other is thereby appresented: co-present as a locus like mine, at a locus never mine. The hand reaching is not first seen as motion and then assigned an owner; the reaching is given as someone's reaching, though the someone is never given the way my own reaching is.
+
+Confirmation comes through interaction: address answered, gesture returned, salience shared — the coupling generating coordinations no solitary undergoing contains. The dance, the quarrel, the shared tracking of what neither attends alone — each produces timings and holdings neither partner brings in, and each dissolves the moment the coupling breaks. Address is the elementary case: the call reaching the Other as call, the turning answering it as answer — neither the sound alone nor the motion alone, but the meeting of the two in the coupling that makes address what it is. What is thereby known of the Other is known from the coupling, not from survey: recognized in the meeting, never possessed as an object. Solitary survey finds bodies in motion; meeting finds the Other, and finds it only there.
+
+### 2.7. The Dynamics of Phenomenology
+
+Attention traverses the horizon under attunement: protention anticipates what retention retains, and arrival either fulfills the intending or disappoints it. Fulfillment confirms the meaning through movement; disappointment refuses it, and the intending is revised — empty against fulfilling, anticipated against disclosed. The revision is not a second act added to the first: the intending carries its correction within itself, since intending was always toward what arrival would show.
+
+Mineness persists through every revision as the one for whom it is revised, never assembled from the revision. The Other is met only through appresentation, confirmed never by survey but by coupling — address answered, gesture returned — generating coordinations no solitary undergoing contains. The infant and caregiver show the coupling before any ego is constituted: gaze followed, rhythm matched, distress answered before signification — mineness already at issue, Other already co-given, though neither yet named. What the dynamics show together is that undergoing is neither reception nor construction but the guided movement between them: arrival constrains, tending answers, and the answer is tested by the next arrival.
+
+### 2.8. Method: First-Person Discipline
+
+Phenomenology proceeds by description tested against the undergoing: introspective report held to what is present, bracketing of mechanism, measurement, and narration while describing, and revision of every description the undergoing refuses. Report states what is lived through rather than what explains it; bracketing suspends the ready-made world without denying it, so the intending shows itself as intending; testing returns each description to the undergoing, keeping what arrival confirms and striking what it refuses.
+
+The discipline is first-person without being private: two describers of the same cube, the same melody, the same hesitation before acting can correct one another, since the undergoing they describe is shareable in its structure though never lived through twice. Bracketing shows the discipline at work: the retina's mechanism, the protractor's measurement, the memory's narration each suspended in turn — not denied, since the eye indeed receives, the angle indeed measures, the past indeed weighs — but set aside while the intending shows itself: the cube as intended from here, with these sides co-given and this movement promised. What cannot be shared is not thereby refuted — pain undergone alone is undergone nonetheless — but what claims hold of undergoing as such answers to any undergoing brought against it. Nothing here is surveyed from without while it is lived through; description follows the undergoing, and the undergoing outruns every description of it.
+
+### 2.9. The Corruptions of Phenomenology
+
+**Eliminativism.** Denies undergoing: all mechanism, nothing undergone. Defeat: exhibit the undergoing in the denying — the denial is itself undergone, present to the one denying, and its performance refutes its content. The argument does not appeal to what mechanism leaves unexplained but to what the explaining presupposes: explaining-away is itself an undergoing, and the explainer is present in it.
+
+**Construction.** Denies arrival: all made, nothing given. Defeat: exhibit what precedes making — the sensing registered before anything is made of it, the only moment that precedes the ego. Making presupposes material to work on: attention can shape, select, and refuse, but shaping is always of what arrived unshaped, and the arrival is given before any work begins.
+
+**Instantaneism.** Denies the living present: experience as instant-slices. Defeat: exhibit succession undergone as succession — what no assembly of instants yields, since instants contain no passage between them. The defender is asked to build the melody from note-points or the motion from positions: the building never starts, since between any two points there is nothing in the points from which passage could come.
+
+### 2.10. Relationship with Empirical Sciences
+
+Biology traces maintenance, psychology the takings, physics the determinations — each presupposing undergoing without investigating it. Biology's boundary-holding is undergone by the organism though measured as regulation; psychology's standings are undergone as positions though traced as correlates; physics' determinations are undergone at the locus though stated without standpoint. The physiologist measuring the vacuole's rhythm, the psychologist timing the revision signal, the physicist shielding the interferometer — each undergoes what they determine while determining it, and the undergoing is the condition of the determining though it appears in none of the readings. Phenomenology lends them its discipline: report, bracketing, the testing of description against what is present.
+
+Each lends reach without replacing the study: mechanisms do not substitute for the undergoing they maintain, correlates do not establish what the taking enacts, and no determination succeeds except as undergone at its locus. The lending runs one way as discipline and returns as correction: where the sciences find the undergoing structured otherwise than described, the description is revised, and the revised description disciplines the next inquiry.
+
+### 2.11. Inquiry and Its Limit
+
+Phenomenology describes; it establishes no subject and generates no field. Its measure is what gives itself, as it gives itself, within the limits in which it gives itself. What it states is answerable to every undergoing and legislates over none: the describer proposes, the undergoing disposes, and no measure taken from outside the undergoing decides between them.
+
+What matters is already felt before it is weighed. Unease may disclose a room as threatening without showing that it is dangerous; desire may disclose something as wanted without showing that it is worth having. Description holds to what is given, without settling what merits desire.
+
+## 3. Axiology: The Philosophical Study of Value
 
 Value is the worth-dimension of the interior-exterior differentiation: what the field's configurations are for the valuers that inhabit it. Axiology states what valuing is — the desirability of the having-relation in its modes — not what is worthy, which is a further question.
 
-### 2.1. The Value Relation
+### 3.1. The Value Relation
 
 Value is the desirability of a having-relation. A bearer has value for a subject when that subject desires to stand in, continue, or extend a having-relation to it. Value is therefore relational and conative: it is not a free-standing essence in the object, but a property of the bearer relative to the valuer's desire-structure. The relation may be stated in actual-desire form — S actually desires the having-relation — or in fitting-desire form — it is fitting for S to desire it. The former is purely descriptive; the latter adds a correctness condition.
 
@@ -266,7 +344,7 @@ Fittingness is ascertained by three independent marks, each checkable without co
 
 D_fit(H(S, x)) := coherence ∧ knowledge ∧ integrity of formation
 
-### 2.2. The Two Faces of Positive Value
+### 3.2. The Two Faces of Positive Value
 
 Positive value has two faces, both modifications of the same having-relation.
 
@@ -280,7 +358,7 @@ V_acq(S, x) := ¬H(S, x) ∧ D(obtain H(S, x))
 
 These are not two separate kinds of value. They are two modal profiles of one relation: the desired having-relation is present in retention mode and absent in acquisition mode.
 
-### 2.3. Negative Value
+### 3.3. Negative Value
 
 The negative counterpart of positive value belongs to the same structure. If lacking something desired is disvaluable, then the value-structure includes the disvalue of lack: S lacks H(S, x) and desires H(S, x), so the lack is disvaluable for S. It includes the disvalue of loss: S has H(S, x), desires to retain it, and its loss or anticipated loss is disvaluable for S. It includes avoidance value: S desires to avoid or prevent some H(S, x). It includes elimination value: S desires to remove or end some H(S, x). It includes non-loss and non-decrease value: S desires that a valued having-relation not be diminished. The primitive positive structure is retention and acquisition; the negative structure is their counterparts: loss, lack, avoidance, elimination, non-loss.
 
@@ -288,7 +366,7 @@ The disvalue of loss is the collapse of the relation:
 
 H(S, x) → ¬H(S, x)
 
-### 2.4. Direct and Mediated Value
+### 3.4. Direct and Mediated Value
 
 Value is either direct or mediated.
 
@@ -302,7 +380,7 @@ The passions divide the same way. Desire and aversion, joy and grief arise immed
 
 Hume's division of direct and indirect passions states the structure.
 
-### 2.5. Augmentation as Synthesis
+### 3.5. Augmentation as Synthesis
 
 Augmentation is not a third primitive. It is the synthesis of retention and acquisition under one bearer.
 
@@ -314,13 +392,13 @@ H(S, x) → H⁺(S, x)
 
 The two moments do not contradict because they are distinguished aspectually: S has the existing relation; S lacks its further determination; S values the enrichment of what is already possessed. Augmentation is retention and acquisition unified as one act of valuing an enriched having-relation.
 
-### 2.6. Polyvalent Complexes
+### 3.6. Polyvalent Complexes
 
 A single bearer can occupy several value-modes at once. A garden is an example. It spans multiple bearers — the plot, the living plants, the tending relation, the experience of the garden, the know-how of keeping it, and the tools, seeds, and water that mediate it all.
 
 The garden can simultaneously be retention value: I stand in its keeping and desire its continuance — tending rather than holding. It can be negative retention value: anticipated blight or loss is disvaluable. It can be acquisition value: not yet keeping such a plot, I desire to make one. It can be augmentation value: keeping it, I desire its enrichment — deeper soil, hardier varieties, fuller bloom. It can be direct value: the garden or its tending valued for itself. It can be mediated value: tools, seeds, compost, and fences valued through what they sustain in the whole. Such a case exhibits value-profiles that are multidimensional and co-instantiated in one complex bearer.
 
-### 2.7. Biological Expressions
+### 3.7. Biological Expressions
 
 At the biological level, the having-relation is realized as an organism's access to conditions that sustain and extend its functioning. Value is expressed functionally as the desirability of maintaining, obtaining, or enriching those conditions.
 
@@ -336,7 +414,7 @@ Attachment and affiliation express social having-relations — proximity, care, 
 
 Biological expression does not reduce value to biology. It shows how the having-relation structure is functionally realized in organisms that must maintain, obtain, and extend viable conditions. What recurs across organisms is typical, not attitude-independent: viability is characteristically desired under the relations organisms stand in, which grounds 'typically desirable' without any intrinsic goodness standing outside all desire.
 
-### 2.8. Psychological Expressions
+### 3.8. Psychological Expressions
 
 At the psychological level, the having-relation is realized in desire, affect, attachment, identity, and meaning.
 
@@ -362,7 +440,7 @@ Meaning and narrative express mediated value in symbols, projects, rituals, and 
 
 Psychological expression does not replace the axiology. It shows how the having-relation structure is lived, felt, and organized in a valuer's motivational and experiential life.
 
-### 2.9. Comparative Value
+### 3.9. Comparative Value
 
 One thing is more valuable than another for S when it occupies a stronger place in S's desire-structure:
 
@@ -370,7 +448,7 @@ x ≻_S y := x occupies a stronger place than y in S's desire-structure
 
 Relevant dimensions include strength of the pro-attitude; stability and durability of the desire; centrality to S's other values; non-substitutability; coherence with S's broader valuational system; and depth or richness of the having-relation. Such standing is the valence landscape restricted to having-relations. This yields valuableness-for-a-valuer, not an objective ranking: nothing here is attitude-independent, and nothing requires agreement — the comparison is checkable without being impersonal. Some values may be only partially comparable or incommensurable.
 
-### 2.10. Summary Schema
+### 3.10. Summary Schema
 
 Value for S is the desirability of a having-relation H(S, x), in retention or acquisition mode, with negative counterparts — loss, lack, avoidance, elimination, non-loss — and with direct or mediated valuation. Augmentation is the compound synthesis of retention and acquisition. A single bearer may instantiate multiple modes at once, as love illustrates.
 
@@ -392,7 +470,7 @@ These are what Moore called organic unities: wholes whose value differs from the
 
 Moore is kept for the observation and refused at the meta-level: no simple, indefinable, attitude-independent good stands behind the formula — the having-relation defines value, and indefinability is out.
 
-### 2.11. Taxonomy of Value Judgements
+### 3.11. Taxonomy of Value Judgements
 
 By origin, value judgements are three: functional — influx judged by bearing on continuance, before any self that could deliberate; the first verdict — formation's sorting applied without review; the second verdict — conscious review and final deliberation under identity.
 
@@ -400,7 +478,7 @@ By kind, they are three: of use — what serves the telos; of obligation — wha
 
 The modes of value — retention, acquisition, augmentation, direct and mediated — classify what is valued, not the judging; a single verdict may span several modes at once, as love illustrates.
 
-### 2.12. Inquiry and Its Limit
+### 3.12. Inquiry and Its Limit
 
 How valuing is studied follows from what valuing is. Teloi declare themselves in what is forgone under scarcity and constraint; relations show in approach, guarding, and avoidance; actions show in what is held, pursued, and deepened. These are observable, and what the theory claims about them answers to observation: the biological and psychological correspondences stated above, the composition of wholes, and the seven aesthetic predictions each stand or fall by what is found.
 
@@ -426,6 +504,8 @@ But inquiry stops where the verdict begins. Frequencies of approach do not estab
 
 Ontics investigates the interior-exterior differentiation itself — the single field in its two complementary dimensions — and articulates enaction, by which that differentiation is tested.
 
-Their position is structuralism rather than physicalism: ontological in its account of structure as such, ontic in its account of beings through the regional sciences; dualistic in the differentiation it sustains, monistic in the single relational whole that no pole generates from itself alone and both differentiate jointly. Spirit and nature are thereby intelligible not as rival substances nor as appearance and underlying mechanism, but as the interior and exterior aspects of one self-relational field, co-produced through enaction.
+The position is structuralism rather than physicalism: ontological in its account of structure as such, ontic in its account of beings through the regional sciences; dualistic in the differentiation it sustains, monistic in the single relational whole that no pole generates from itself alone and both differentiate jointly. Spirit and nature are thereby intelligible not as rival substances nor as appearance and underlying mechanism, but as the interior and exterior aspects of one self-relational field, co-produced through enaction.
 
-Axiology articulates the worth of that differentiation — what the field’s configurations are for the valuers that inhabit it — through the having-relation in its present, absent, extended, threatened, and mediated forms, realized biologically as regulated access and psychologically as lived desire and significance.
+*I am*: I undergo the world from within it, not as a substance apart from it. What is disclosed to me and how I take it up belong to one experience.
+
+To value is to desire a having-relation: to keep what is present, acquire what is absent, or deepen what is held. Whether desire is fitting is not decided by its force. Yet the difference between what sustains and what threatens a living being already matters before deliberation.

@@ -1837,7 +1837,7 @@ Interior and exterior enter here as ontics establishes them: differentiated join
 
 The conduct that moves within this secured form requires sciences of its own. What persists has been derived; what remains is to investigate how beings act within it and by what criterion their acting is justified. Human conduct is therefore investigated through two foundational sciences: praxeology, the science of purposeful human action, and deontology, the science of moral obligation, which takes the derived relational structure as its direct ground.
 
-Ethics does not remain as a separate foundational discipline. It divides into these two sciences. Praxeology draws on allied empirical disciplines, which stand as independent sciences whose findings it integrates into its own account.
+Ethics does not remain as a separate foundational discipline. It divides into these two sciences. Praxeology draws on allied empirical disciplines. It investigates social arrangements, production and exchange, and public power without treating their regional inquiries as independent foundations of action.
 
 The foundational structure is therefore:
 
@@ -2391,105 +2391,95 @@ Deontology so constituted is a science rather than a philosophical endeavour alo
 
 ---
 
-### 5. The Dissolution of Sociology
+### 5. Praxeological Critiques
 
-Sociology does not constitute a separate foundational domain.
+Social arrangements, exchange, and public power are distinct regions of purposeful action. Their regularities are real, but a regularity does not act, a ranking does not deliberate, and an office does not judge.
 
-Its descriptive subject matter—social patterns, institutions, collective outcomes, norms, and systems—is explicable through praxeology and its allied empirical sciences, which investigate how purposeful individual actions interact to produce emergent social arrangements.
+#### 5.1. Sociology
 
-Its normative prescriptions lack an independent foundation and are properly subjected to deontological examination.
+##### 5.1.1. From Collective Patterns to Individual Action
 
-#### 5.1. Social Praxeology and Agency
+Durkheim's comparison of suicide rates across confessions disclosed a pattern no single case could show. He attributed the difference to religious integration, but the rates alone do not establish how differences in integration bear on particular lives and acts. Weber begins from meaningful action; Giddens treats structure as both medium and outcome. Agents act under conditions they did not choose, and their actions reproduce or alter those conditions. The explanation must trace both movements.
 
-The measurement of distributions, the analysis of patterns, and the explanation of collective results — the descriptive and quantitative side of sociology — has the same subject matter as social praxeology: how purposeful individual actions interact to produce institutions, collective outcomes, and social arrangements. There is nothing in such work that requires a separate foundation.
+##### 5.1.2. The Object and Its Measure
 
-The difference lies in the starting point of analysis. Sociology was founded on the opposite one. Durkheim constituted it as the science of social facts — manners of acting, thinking, and feeling external to the individual and invested with coercive power over him. Suicide rates, differing across confessions, were explained by social rather than individual causes: the aggregate disclosing what the individual case concealed. As method this was powerful; as premise it set the discipline's direction — begin from the collective as what is real, and reason downward toward the individuals presumably composed by it.
+Social facts need not be independent of shared meaning to be real. Money and legal institutions have consequences precisely because people act on conventions others also recognize. But a measure of prevailing opinion about poverty does not by itself establish who lacks the means to act. Nor is a classification always external to what it measures: as Hacking observed, people can respond to the kinds under which they are classified. The inquiry must distinguish the phenomenon, the instrument by which it is tracked, and the changes the instrument itself helps bring about.
 
-Reasoning downward drains agency out of the account. The individual becomes an effect of the collective rather than its source, and action is explained by the whole instead of the whole being explained by action. Weber founded the counter-position at the discipline's other origin: explanation must begin from the meaningful action of individuals and reason upward — a starting point the Austrian tradition, from which praxeology descends, holds as necessary. Where inquiry starts from the plural already taken as a unit, it forfeits what its own explanations presuppose: someone who acts. Nor has sociology lacked practitioners of the upward direction: the interactionist tradition describes meaning from the agent's side, and analytical sociology explains collective outcomes through mechanisms of individual action and interaction — work already reasoning upward, which social praxeology continues with its starting point secured.
+##### 5.1.3. Emergence and Agency
 
-Even within sociology, the downward direction proved insufficient on its own terms: Giddens concluded that neither the microscopic nor the macroscopic suffices alone, and structure must be grasped as both the medium and the outcome of action — the order agents draw upon and reproduce in the same movement. Social praxeology completes this correction. Institutions, systemic forces, and structures are investigated as they arise from individual agency and as they subsequently bear upon it — the agent never separated from the order it sustains and is sustained by, neither dissolved into the structure nor set apart from it. The analytical side of sociology is therefore social praxeology with its starting point corrected: agency first, and the collective as what agency produces.
+To call an outcome emergent is to mark what remains to be shown: how actions and interactions produce a pattern that no one need have intended. Once established, the pattern may constrain or enable further action. Neither direction can be omitted. What people do under a rule is not explained by invoking the rule alone; nor is the rule's force explained by listing acts without showing how they sustain it.
 
-#### 5.2. No Independent Object
+##### 5.1.4. Description and Obligation
 
-Sociology commonly takes social facts, social structures, norms, institutions, collective representations, and social relationships as its objects of investigation.
+That an arrangement produces inequality, or that a policy reduces it, does not establish an obligation to adopt the policy. The obligation turns on the principle governing the proposed conduct, including which equality is at issue — of standing, treatment, or outcome — and whether that principle can be universalized without contradiction.
 
-Many of these phenomena are constituted through shared meanings, conventions, classifications, and interpretations. Their existence and significance may depend upon how individuals and groups understand and represent them.
+##### 5.1.5. What Continues as Social Praxeology
 
-The procedure has a founding precedent. Durkheim demonstrated that suicide rates differ across confessions and ascribed the difference to social rather than individual causes — the aggregate disclosing what the individual case concealed. As method this was powerful: rates reveal patterns invisible at the level of the act. As ontology it licensed the slide: what the aggregate discloses is treated as what is ultimately real, and the individual becomes the transparent medium of collective forces rather than their source.
+Surveys, network analysis, ethnography, and historical comparison retain their force. Interactionist and analytical sociology already trace meaning and collective outcomes through action. Social praxeology continues that inquiry wherever people sustain or transform a common arrangement, from the household to the city. Sociology does not stand apart as an independent foundational science of those arrangements.
 
-These facts are commonly fixed by aggregation. What respondents take a concept to be — poverty, for instance — is compiled into prevailing opinion, and the definition is revised to follow it. The concept then tracks opinion rather than the phenomenon: when the prevailing view shifts, the definition shifts with it, and nothing stable remains under investigation. Definitions chase responses, and responses are read through definitions, until the object under study is whatever the latest poll of opinion declares it to be.
+#### 5.2. Neoclassical Economics
 
-Nor does the target stand still while it is tracked. Hacking observed that human kinds react to being classified: conduct adjusts to the diagnosis, populations shift under the measure, and each definitional revision reshapes what it describes. The poll moves the opinion it polls.
+##### 5.2.1. Choice and the Limits of Optimization
 
-The ontologies behind this procedure — postmodernism, critical theory — treat every shared account of reality, what Lyotard called a grand narrative, as something to be dismantled. Universalized, the demand collapses into contradiction. Destroy every grand narrative and the shared meaning by which human beings connect at all is destroyed with them; connection made impossible, no society would exist for sociology to examine. A discipline that universalizes the impossibility of shared meaning abolishes its own object.
+Constrained optimization shows which choice fits an ordering of ends and a set of feasible alternatives. It can distinguish what follows from a change in opportunity from what would require a change in the ordering. But neither the ordering nor the feasible set tells us how the agent came to recognize an alternative, judge the terms, or assent to them. Herbert Simon distinguished the rationality of the result from the rationality of the procedure that reaches it: a worker searching under limits of time and information need not survey and rank all possible jobs before accepting one.
 
-The problem is not that socially constructed phenomena are necessarily unreal. Money, legal institutions, and political authority depend upon shared conventions, yet they have concrete consequences. The problem arises when theoretical representations are treated as self-evident descriptions of reality, without sufficiently establishing their definitions, empirical referents, and explanatory mechanisms.
+Two workers accept the same wage. One has compared offers and judges that the terms suit her; the other sees no viable alternative before rent comes due. The second still acts, but her opportunity to refuse is narrower. A model can represent the difference in their constraints. What it cannot infer from acceptance alone is what either worker knew, what she judged she was undertaking, or whether she would have refused under terms she considered materially different. Inquiry compares offers, deadlines, search histories, and the reasons agents give; it does not read those reasons directly off the choice.
 
-A scientific discipline must distinguish between its conceptual instruments and the phenomena those instruments are intended to explain. Its concepts must be sufficiently precise to permit investigation, criticism, and revision.
+Revealed preference does not have to deny interiority. It can test whether choices across different feasible sets admit a consistent representation. The error is to treat that representation as the whole account of valuation and assent. Refining the ordering may improve the fit without explaining the act: a commitment that changed what the agent was willing to trade may be entered as another preference, but giving it a place in the ordering does not show how it came to bind.
 
-#### 5.3. Emergent Patterns and Individual Agency
+##### 5.2.2. Prices and the Formation of Exchange
 
-Another difficulty arises when social abstractions are treated as independent agents or self-explanatory causal entities.
+Hayek's example of tin shows what an economic abstraction can explain. A higher price prompts users to economize without each having to discover whether a source of supply failed or a new use appeared. The signal coordinates precisely because it does not carry the whole history. Yet a rise in price does not itself decide who can substitute, who must pay, and who can wait. Those possibilities depend on inventories, contracts, credit, and knowledge held at particular positions. The price is both a result of dealings and a condition of the dealings to come.
 
-Expressions such as "society wants," "the system produces," or "social structures demand" can obscure the actions of the individuals and institutions involved. The grammar assigns agency to what cannot act, and withdraws it from what can.
+An equilibrium can show how plans would be mutually compatible under stated conditions. It need not be an attractor, and comparing two equilibria does not assert that the economy will pass from one to the other. But it does not by itself explain the passage either. To explain an adjustment in the tin market is to trace revisions of orders, substitution, renegotiation, and refusals through time. If long-term contracts delay the response of some buyers, or if credit limits keep others from switching materials, the resulting sequence may differ even where the same equilibrium calculation applies. The issue is not whether the model may abstract from that sequence, but whether the sequence is what the inquiry claims to explain.
 
-Society does not act as a single individual. Social outcomes emerge through the actions, decisions, interactions, expectations, and institutional arrangements of human beings.
+##### 5.2.3. When a Market Fails to Form
 
-Emergence, invoked this way, explains nothing: it names the interval between the actions and the pattern, not the bridge across it. To call a pattern emergent is to mark what remains to be shown — the mechanism by which particular actions, decisions, and arrangements produce it.
+Akerlof's market for used cars reverses the order of the pricing question. Sellers know more about the condition of their own cars than buyers do. If buyers cannot distinguish a sound car from a defective one, their offers reflect the quality they expect from the cars still for sale. Owners of sound cars may then refuse to sell at that price. Their withdrawal lowers the quality buyers can expect and can induce further withdrawal. What is offered is not given before the price is formed: the price changes who is willing to offer, and their refusal changes what the price can buy. The result may be trade in a narrower range of goods, or the failure of trades that would have been worthwhile under better information.
 
-Praxeology offers a more fundamental explanatory starting point by investigating how purposeful individual actions interact to produce collective patterns and institutions. It can also examine how those institutions subsequently influence the circumstances and possibilities of individual action.
+The model itself explains the feedback. It is not answered by saying that only praxeology can represent refusal. What remains is to establish which relations buyers and sellers can actually enter. An inspection makes a claim about condition testable; a warranty changes who bears the cost if that claim fails. The two may recover trade by different means, and neither does so simply by existing on paper. The inspector's judgment must be credible to the buyer; the seller or warrantor must be able to honor the undertaking. A rise in sales after inspection becomes available and a rise after warranty enforcement improves are not evidence of the same mechanism merely because both restore exchange.
 
-This does not require rejecting every concept developed by empirical social research. It requires subjecting social explanations to a more fundamental standard: a social phenomenon is not adequately explained merely because it has been assigned a sociological category. Its relationship to human agency and the mechanisms through which it emerges must also be investigated.
+##### 5.2.4. Why Parties Change the Form of Coordination
 
-#### 5.4. Normative Prescriptions Require Deontological Examination
+Coase asks why, if prices can coordinate production, so much production takes place within firms. Bargaining, writing agreements, and securing performance cost something; organizing the work internally does too. A shop can commission each repair from outside or hire someone to handle a class of repairs as they arise. The difference is not simply a change in price. In the first case, the work must be agreed to separately; in the second, the employment agreement gives someone authority to direct work within limits that neither party needs to settle afresh for each repair. What is exchanged includes a change in who has standing to specify the next task.
 
-A further difficulty concerns the movement from empirical descriptions to normative prescriptions.
+Transaction costs help explain why a boundary moves. They do not make it immaterial whether the work is bought, directed, or undertaken in common. To test an account of a shop bringing repairs in-house, compare the delays and costs of contracting with the shop's ability to schedule, supervise, and retain the necessary skill. If outside quotes did not change but unreliable scheduling repeatedly stopped production, a price-only account misses the distinction. The market and the firm are alternative ways of arranging acts; neither is the starting point from which all economic conduct must be derived.
 
-Sociological discourse frequently advances claims concerning how society ought to be organized, which social conditions ought to be changed, and which behaviours or distributions ought to be preferred.
+##### 5.2.5. What Continues as Economic Praxeology
 
-Examples include propositions such as:
+Economic inquiry retains prices, elasticities, and models of exchange; it also investigates how the terms those instruments take as given are produced. A wage is not only a price but a term to which parties assent under different opportunities to refuse. A contract is not only a constraint but a relation agents take up, enforce, and sometimes revise. The same inquiry follows their dealings into market patterns and follows those patterns back into the opportunities of later agents. Specialized economic findings remain indispensable. What dissolves is their claim to an independent foundation of economic action: neither an ordering of outcomes nor a system of prices accounts for the actions and relations through which it acquires force.
 
-· Inequality should be reduced.
+#### 5.3. Political Science
 
-· Certain groups should receive preferential treatment.
+##### 5.3.1. Public Power and Institutional Judgment
 
-· Resources should be redistributed according to particular criteria.
+Michael Lipsky's study of street-level bureaucracy shows how frontline workers make policy in practice. A benefits officer must decide whether a case meets a rule whose application is not settled by its wording. Where the evidence is incomplete, the officer may ask for further documentation, pursue a different means of verification, or decide on the record available. Heavy caseloads, scarce resources, and ambiguous goals shape which course is practicable. When the exercise of discretion changes, what applicants receive can change while the written rule stays fixed.
 
-· Individuals should adopt specified forms of behaviour.
+The office turns the judgment into a decision the agency can carry out; it also limits what may be decided and exposes the decision to review. The same person outside the office cannot produce that effect. Yet the office does not examine the case or decide whether the evidence suffices. The officer does. The public act cannot be explained by private intention alone, and its institutional force does not transfer authorship to the office. An inquiry can compare similarly situated applicants across offices, then follow files, instructions, and appeals to distinguish a change in rules from a change in how they are applied.
 
-· Society should pursue a particular conception of equality or social justice.
+##### 5.3.2. Collective Decision and Authorization
 
-These are not merely empirical propositions. They are normative claims.
+A council can adopt a measure that none of its members could enact alone. It is true to say that the council decided, and the decision can bind the body even after some members are replaced. But the attribution does not posit another deliberating subject above the members. Who could introduce the measure, which amendments were heard, how votes were counted, and who was charged with implementation explain how their acts became a decision of the council. A majority count identifies a result under a rule; it does not show that those who voted alike meant the same thing, or that those who lost assented to the measure.
 
-Establishing that inequality exists, measuring its extent, or identifying its consequences does not independently establish that reducing it is a moral obligation. Likewise, demonstrating that a policy produces a particular outcome does not establish that the outcome is morally preferable.
+Institutional explanations are therefore not dispensable. A rule can constrain people who neither made it nor can change it individually; an office can carry powers no private person possesses. Nor is public power exhausted by a single center: as Elinor Ostrom's work on polycentric governance shows, overlapping centers of decision can act with some independence while adjusting to one another. The object is not an aggregate will, nor a list of isolated motives, but the organized relations through which actions acquire public force, endure, and meet resistance.
 
-Every such prescription requires a moral criterion. It must first state its terms — which equality it means, of standing, of treatment, or of outcome, and which justice, retribution for the wrong done or satisfaction of the grievance borne — since moving the responsive establishes nothing about what follows. It must then explain why the proposed state of affairs is preferable, according to which principle it is preferable, and why individuals or institutions ought to recognize that principle as binding.
+##### 5.3.3. Agenda and Nondecision
 
-Without an explicit moral foundation, sociological theories risk presenting particular moral preferences as though they followed directly from scientific observations. Even the refusal to prescribe is itself a prescription: to declare that no one should tell anyone what to do is to tell others what to do, and the prohibition collapses upon its own utterance.
+Dahl's study of power through observable decisions directs attention to who prevails when preferences conflict. Bachrach and Baratz ask what that procedure misses: power can operate by keeping a conflict from becoming a decision in the first place. A council may reject a petition in a recorded vote, refuse it a hearing under a rule of admissibility, or leave the matter off the agenda. The first produces an observable winner and loser. The others can preserve the same arrangement without a vote on its merits. A study confined to settled votes would record the difference as an absence of conflict, when it may be an effect of how the institution organizes conflict.
 
-Deontology addresses this domain directly. Rather than leaving moral assumptions implicit within sociological categories or deriving prescriptions from prevailing social norms, it establishes an explicit foundational criterion:
+But a missing vote does not establish suppression. A petition may never have been attempted; it may have failed to satisfy an ordinary evidentiary rule; a similar demand may have been admitted through a different procedure. The inquiry has to follow requests from those who raise them through classification, scheduling, and referral. Compare petitions of like standing, trace where their routes diverged, and examine what happens when the admissibility rule changes. Power is not inferred from silence alone. It is shown in the arrangements and acts by which some demands become answerable and others never require an answer.
 
-An action is morally permissible if and only if the principle governing that action can be universalized without contradiction.
+##### 5.3.4. Administrative Burdens and the Unrecorded Public
 
-This criterion provides the basis for investigating duties, rights, consent, coercion, responsibility, reciprocity, and permissible interpersonal conduct.
+The same distinction reaches beyond the council chamber. Pamela Herd and Donald Moynihan's work on administrative burden distinguishes the costs of learning about a program, complying with its requirements, and undergoing the process itself. A person eligible for a benefit may never learn that it exists; another may know of it but be unable to obtain the required documents or attend an appointment; another may abandon a claim after repeated requests to recount circumstances she regards as private. A register of completed applications cannot distinguish these cases. Even a high approval rate among completed applications can coexist with low access among eligible people.
 
-Deontology does not merely identify existing social expectations or recommend preferred social outcomes. It provides a criterion through which claims about moral obligation can be systematically examined.
+This narrows the question left by Lipsky's case. If the same eligibility rule yields different take-up, is the difference in frontline judgment, in the burden of entering the process, or in the underlying need? Compare independent estimates of eligibility with applications begun, completed, and granted. If a change to automatic renewal reduces losses among previously eligible recipients without an accompanying change in eligibility, that is evidence against treating nonrenewal as a straightforward expression of preference. It does not by itself establish an official's intention to exclude, or decide whether any requirement is justified. Political praxeology investigates how public arrangements distribute the opportunity to act, including among people who never appear in the record as unsuccessful claimants.
 
-Consequently, when a theory claims that individuals ought to behave in a particular way or that society ought to adopt a particular arrangement, its normative claims can be subjected to deontological examination. The question is no longer simply whether a proposed arrangement is socially accepted, historically prevalent, or empirically associated with desirable consequences. It is whether the principles governing the proposed actions and relationships can be consistently universalized.
+##### 5.3.5. What Continues as Political Praxeology
 
-#### 5.5. Empirical Residue
+Political inquiry retains comparative research, administrative records, fieldwork, and formal models. Each shows something that another can miss: a vote records an authorized decision, a file traces its application, testimony can disclose demands that never entered either record. Public power is real not only when an official makes a decision but also when an arrangement determines who can request one and what counts as a request. Neither the machinery of office nor an aggregate will can serve as its independent foundation. The acts that authorize, carry out, evade, and contest an arrangement account for how its force persists and where it fails. Whether that force is justified remains a separate question: compliance does not establish it, and procedural validity does not settle it.
 
-The dissolution of sociology does not require the rejection of empirical research into social phenomena.
-
-Questions concerning how individuals act, interact, cooperate, compete, and produce social arrangements belong primarily to praxeology and its empirical investigations, continued in this region as social praxeology. Empirical social research remains useful as a specialized source of findings, but it does not constitute a separate foundational discipline with its own independent object and normative authority.
-
-What transfers intact needs no refoundation: the formal mapping of ties among agents, survey and statistical procedure with experimental design, ethnographic description of meaning-worlds, and historical-comparative tracing of how chains of action produce arrangements are procedures social praxeology employs, not doctrines it must dissolve. Its findings transfer likewise: stratification research measures the uneven distribution of capacity itself, demography accounts for populations as an allied empirical source, and each substantive domain — family, law, work, faith, city, health — becomes a regional application of the same upward explanation.
-
-What individuals owe one another, which actions are permissible, and which principles can be consistently universalized are examined under the deontological criterion.
-
-How institutions, laws, and political arrangements should be structured is examined under the deontological criterion and informed by praxeology.
-
-Sociology therefore dissolves as an independent foundational domain. Its descriptive subject matter is re-grounded in praxeology and its allied empirical sciences, while its normative ambitions require the explicit moral criterion supplied by deontology.
+The same inquiry follows the act into the arrangement it sustains, the terms it binds, or the decision to which it gives public force. The arrangement, the terms, and the decision can in turn alter what agents are able to do. These are different objects of investigation, but not independent foundations: each requires an account of purposeful action and of the relations through which its effects persist.
 
 ---
 
@@ -2515,7 +2505,7 @@ Political praxeology investigates how political institutions, behaviour, and col
 
 Praxeology → Deontology → Institutional application
 
-Praxeology, with social, economic, and political praxeology as its branches, provides knowledge of human action. Deontology establishes the criterion for moral obligation. Political philosophy judges the justification of institutions in light of both; social praxeology establishes how social life actually operates, economic praxeology how economic life actually operates, within institutions and outside them, and political praxeology how political institutions actually operate. Economics as an independent foundational discipline likewise dissolves: its subject matter continues within praxeology as economic praxeology. Political science as an independent foundational discipline likewise dissolves: its subject matter continues within praxeology as political praxeology.
+Praxeology establishes how institutions operate through the actions of those who produce, inhabit, and contest them. Deontology supplies the criterion for examining the principles that govern those actions. Political philosophy judges institutions in light of both: what an arrangement does and whom it enables or constrains are facts bearing on the judgment, not substitutes for it.
 
 ---
 
@@ -2527,9 +2517,9 @@ Praxeology establishes the first domain through the axiom that human beings act 
 
 Deontology establishes the second domain through the axiom that an action is morally permissible if and only if its governing principle can be universalized without contradiction. It provides a clearly defined ontology of moral obligation and systematically investigates the principles governing permissible interpersonal conduct. It proceeds by systematic investigation under its criterion, while its foundational axiom states the field's boundary.
 
-Ethics and sociology do not remain as separate foundational disciplines. Ethics divides into praxeology and deontology. Sociology dissolves because it has no independent object and no independent starting point: its descriptive explanations of social patterns are re-grounded in social praxeology, where institutions, systemic forces, and structures are investigated together with the individual agency that produces and inhabits them, while its normative prescriptions are subjected to deontological examination.
+Ethics divides into praxeology and deontology. The social, economic, and political regions of action do not require separate foundations. Collective patterns arise from interacting agents and bear back upon them; exchange depends on agents taking up or refusing terms; public decisions derive their force from arrangements that do not relieve those who act of judgment.
 
-Deontology is not restricted to individual action. Its criterion applies to any principle governing conduct, including institutional and collective arrangements. The empirical study of politics continues as political praxeology — a branch of praxeology — while psychology, neuroscience, economics, and the other contributing sciences stand as independent disciplines whose findings praxeology integrates into its own account.
+Deontology is not restricted to individual action. Its criterion applies to any principle governing conduct, including institutional and collective arrangements. Empirical findings from the contributing disciplines remain available to praxeological inquiry; they do not decide which principles are binding.
 
 Human conduct is therefore intelligible through two foundational sciences and their downstream institutional applications:
 

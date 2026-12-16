@@ -2403,23 +2403,35 @@ Social arrangements, exchange, and public power are distinct regions of purposef
 
 #### 5.1. Sociology
 
+Sociology does not constitute a separate foundational domain. Its descriptive subject matter—social patterns, institutions, collective outcomes, norms, and systems—is investigated through purposeful action and the allied empirical sciences that explain how actions interact to produce arrangements. Its normative prescriptions do not follow from its descriptive findings; they require deontological examination.
+
 ##### 5.1.1. From Collective Patterns to Individual Action
+
+The measurement of distributions, the analysis of patterns, and the explanation of collective results remain legitimate work. They ask how purposeful acts interact to produce institutions, collective outcomes, and social arrangements—the same descriptive field social praxeology investigates. Their importance does not require an independent foundation for sociology. The disagreement concerns the direction of explanation: whether the aggregate is treated as an ultimate cause, or as an outcome whose production and later force must be traced through action.
 
 Durkheim's comparison of suicide rates across confessions disclosed a pattern no single case could show. His appeal to religious integration shifted the explanation from the convictions of isolated persons to the ties in which their lives were conducted. But a difference between confessional rates does not establish what those ties did. Congregational life might make distress visible and bring help; it might also make certain circumstances harder to disclose. And different practices of recording deaths could change the reported rate without changing either pathway. The pattern gives the inquiry something to explain; it does not select its own explanation.
 
 Weber's requirement that explanation pass through the meaning of action does not return the inquiry to private motive. Asking for help is an act toward someone, undertaken in light of what that person is expected to do. The expectation can be well founded or mistaken, and its consequences need not be intended. The inquiry would compare ties and routes to support within as well as across confessions, and ask separately how deaths entered the record. It needs evidence about what people could do in those relations and how others responded, not an inference from the average to the reason for any one act. The rate and the account of action answer different questions; neither can stand in for the other.
 
+This difference in starting point concerns what counts as an explanation, not whether collective patterns are real. Durkheim's social facts—ways of acting, thinking, and feeling external to a person and coercive in their force—name conditions an agent can encounter rather than simply choose. But to say that a pattern constrains action is not yet to explain how the constraint is enacted: which people impose it, which comply, how a sanction is expected, and what it costs to refuse. Weber's turn to meaningful action supplies that question. The Austrian tradition from which praxeology descends makes the same methodological demand: begin with the acting person, then explain the institutions and aggregate results through action and interaction. Interactionist sociology interprets meaning from the agent's side; analytical sociology identifies mechanisms connecting individual acts to collective outcomes. Social praxeology continues those inquiries while refusing both to dissolve the agent into the whole and to mistake the whole for a fiction.
+
 ##### 5.1.2. The Object and Its Measure
 
-Hacking's account of looping effects shows why the distinction between a practice and its measurement is not always stable. A school can use a record of missed lessons to identify pupils at risk. If the designation brings help with transport, it may reduce the absences whose continuation the record seemed to predict. If it leads teachers to stop offering a pupil work that presupposes regular attendance, it can make returning harder. The pupil need not accept or even know the designation for it to change the relations in which attendance is possible. The category acquires force in what others do with it.
+Sociology investigates social facts, structures, norms, institutions, collective representations, and relationships. Many depend on shared conventions and interpretations: money and legal authority, for example, exist through practices people recognize, yet have consequences no individual can dismiss at will. Their being socially constituted does not make them unreal. The question is what the concepts used to study them refer to and how their effects are established. If poverty is defined by polling what respondents mean by the word, and the measure is revised whenever opinion shifts, the measure may track the public definition rather than deprivation. An inquiry must distinguish the phenomenon, the instrument, and the changing account of the phenomenon.
 
-These possibilities do not make the record fictitious or every classification self-fulfilling. They require separating the absences, the rule by which they become a designation, and the response the designation prompts. Comparing pupils just above and below the cutoff can help distinguish the effect of designation from the difficulties that preceded it, provided the pupils are otherwise comparable and the rule has been applied consistently. If no response changes, a change in the number classified is not yet a change in the practice. The measure can describe the arrangement and, through its use, become one of the acts that alter it.
+Hacking's looping effects show why that distinction cannot always be fixed once and for all. A school may use missed lessons to designate pupils at risk. If designation brings help with transport, it may reduce the absences predicted; if teachers respond by withholding work that presupposes regular attendance, it may make returning harder. The pupil need not accept or even know the designation for it to change the relations in which attendance is possible. This does not make the record fictitious or every classification self-fulfilling. Researchers must separate the absences, the rule of classification, and the response it occasions; compare pupils near a consistently applied cutoff where appropriate; and establish whether the category changed conduct. Definitions and instruments must be precise enough to investigate, criticize, and revise against evidence, rather than treated as self-evident descriptions of their referents.
+
+This is not the claim that postmodernism and critical theory form one doctrine that denies all shared meaning. Lyotard challenges grand narratives that claim authority to legitimate knowledge and history as a whole; that does not entail that people cannot share local meanings or coordinate action. Critical theory, from Horkheimer through Habermas, makes social arrangements objects of explanation and critique, often invoking standards such as freedom from domination that its analysis must itself defend. Neither position simply abolishes sociology's object. The question is whether critique distinguishes a contested account from the relations it describes, explains how power shapes both, and remains answerable to evidence and agency. A praxeological inquiry can retain those questions while asking whose acts reproduce a classification, whose interests it serves, and what grounds the standard by which it is condemned. Critical inquiry needs shared, corrigible procedures of argument; it need not presume one final narrative of society.
+
+The methodological demand is not to substitute an allegedly neutral vocabulary for contested concepts. It is to make the passage from concept to evidence inspectable: state what counts as a case, what would count against the account, and whether the instrument changes the conduct it records. A classification may be useful for administering aid and still misdescribe the persons classified; a population's own description may correct an outsider's measure and still require examination against material conditions. Conceptual precision permits criticism from those measured as well as comparison across cases. Without it, disagreement can be settled by silently changing the definition, and a theory can be protected from every counterexample by redescribing the object after the fact.
 
 ##### 5.1.3. Emergence and Agency
 
-Schelling's model of residential segregation makes a second distinction. In the model, households can tolerate mixed surroundings and still move when the local mix comes to fall outside what they will accept. Each move changes the surroundings in which others decide whether to remain. A sharp division can arise without anyone choosing that division for the city as a whole. The pattern then changes the alternatives facing the next household: a mixed neighborhood may no longer be among the places it can enter. Here structure is both medium and outcome, in Giddens's terms, without being either a collective intention or a name for unrelated acts.
+Schelling's model of residential segregation makes a second distinction. In the model, households can tolerate mixed surroundings and still move when the local mix comes to fall outside what they will accept. Each move changes the surroundings in which others decide whether to remain. A sharp division can arise without anyone choosing that division for the city as a whole. The pattern then changes the alternatives facing the next household: a mixed neighborhood may no longer be among the places it can enter. This is what the phrase “society wants” can obscure: no collective mind is required, but neither is the pattern a mere list of acts. Structure is both medium and outcome, in Giddens's terms.
 
 The model establishes that this sequence is possible, not that it produced any given city's distribution. The same map can result from discriminatory brokerage, restrictions on credit, or obstacles to moving that leave households in places they would not have chosen. To distinguish these accounts, follow moves, attempted moves, refusals, and the dwellings actually available at each point. If households repeatedly sought entry and were denied it, their absence is not evidence that they preferred to live apart. To say that the pattern depends on action is not to say it depends on everyone's voluntary assent: whose acts mattered, and whose attempts failed, are precisely what the explanation must establish.
+
+Calling the pattern “emergent” does not complete this explanation. It identifies an outcome no participant intended, but leaves open the bridge from particular choices to the citywide pattern. Nor do phrases such as “the system produces” or “social structures demand” identify a further actor. Such shorthand can name a durable constraint, but the account must show how people, organizations, expectations, and enforcement reproduce it, and how it changes the feasible actions of those who encounter it. The explanation runs in both directions: arrangements are sustained through action, and once established they shape the circumstances of subsequent action. Neither a list of private motives nor a reified social whole supplies that mechanism on its own.
 
 ##### 5.1.4. Description and Obligation
 
@@ -2427,9 +2439,19 @@ A residential pattern can persist without a present intention to exclude. That f
 
 The relevant equality may be equality of standing to seek a dwelling, equality of treatment in judging an application, or equality in the resulting distribution. The critique cannot pass from one to another without argument. Sociology can establish who was refused, by what rule, and what a proposed remedy would change. Deontology asks whether the principle governing the refusal or remedy can be universalized without contradiction. That question requires an accurate description of the act, but it cannot be answered by counting its effects alone.
 
+The terms of justice also need specification: does the claim answer a wrong done, or seek satisfaction for a grievance borne? Those may point toward different acts and different recipients. Moving from a complaint to a proposed remedy does not establish that the remedy follows; the principle connecting them must be stated and defended. Empirical evidence can show the injury, the history of its production, and the likely effects of intervention. It cannot, without that further premise, determine which person or institution owes what to whom.
+
+The same gap appears in familiar sociological prescriptions: that inequality should be reduced, that certain groups should receive preferential treatment, that resources should be redistributed by a specified rule, or that people should adopt a preferred form of conduct. Research can establish a distribution, trace its causes, and estimate the consequences of changing it; none of these findings by itself establishes an obligation to change it in one particular way. A policy's producing the intended outcome does not establish that the outcome is morally preferable, and social acceptance does not supply the missing moral premise. Even a prohibition on prescribing is itself a prescription if it tells others what they ought not do.
+
+Deontology makes that premise explicit: an action is morally permissible if and only if the principle governing it can be universalized without contradiction. The criterion directs inquiry to duties, rights, consent, coercion, responsibility, reciprocity, and permissible interpersonal conduct. It does not merely record prevailing expectations or choose the outcome an investigator prefers. For any proposed arrangement, the question is whether the principles governing the actions and relationships required to sustain it can consistently be recognized as binding. Sociological description remains indispensable to identify those acts and relationships; it does not derive their justification from their prevalence.
+
 ##### 5.1.5. What Continues as Social Praxeology
 
 Surveys, network analysis, ethnography, and historical comparison remain necessary. They disclose different parts of an arrangement: a network can show where help could travel, observation can show whether asking for it is possible without loss of standing, and earlier records can show how that condition came to hold. Interactionist and analytical sociology already pursue parts of this inquiry. What continues is the explanation of arrangements that no single person makes, but that persist through acts directed toward others and through the inherited conditions under which those acts take effect.
+
+These methods transfer as working procedures, not as a separate doctrine that makes collective entities foundational. Formal mapping of ties, survey and statistical methods, experimental design, ethnographic description of meaning-worlds, and historical comparison can all be used to trace chains of action and their effects. Findings on stratification can measure unequal capacities; demographic analysis can describe population change; inquiry into family, law, work, faith, cities, and health can examine the arrangements particular agents meet. Each domain contributes evidence and specialized concepts. Their findings neither become invalid because sociology lacks an independent foundation nor explain themselves without an account of how persons act within, reproduce, and contest the relations they describe.
+
+Thus sociology's empirical findings transfer without requiring every method to be replaced or every category discarded. They become evidence and specialized knowledge within an inquiry whose account of a social result does not stop at naming the category. Stratification research, for example, can measure unequal capacities with rigor; explanation then asks how law, hiring, inheritance, education, and action at particular positions sustain those differences. Demographic regularities can constrain what policies are feasible without themselves telling anyone which policy is obligatory. The empirical residue is substantial; what dissolves is the inference from a distinct subject matter to an independent foundational science and, from there, to independent normative authority.
 
 The praxeological claim is not that an institution is less real than an act, or that its force can be read off anyone's intentions. A person entering a school or looking for a dwelling encounters a history already effective in other people's responses. But neither a classification nor a distribution explains that force by itself. The inquiry must show how the arrangement was made, where it bears on what a person can do, and which acts would have to change for it to cease to hold. That inquiry is social praxeology; it requires no separate foundation in a collective subject.
 
@@ -2443,11 +2465,23 @@ Two workers accept the same wage. One has compared offers and judges that the te
 
 Revealed preference does not have to deny interiority. It can test whether choices across different feasible sets admit a consistent representation. The error is to treat that representation as the whole account of valuation and assent. Refining the ordering may improve the fit without explaining the act: a commitment that changed what the agent was willing to trade may be entered as another preference, but giving it a place in the ordering does not show how it came to bind.
 
+Defaults make the distinction testable. When employers move retirement saving from opt-in enrollment to automatic enrollment with an opt-out, participation often rises sharply, though the available fund and workers' stated goals may be unchanged. The recorded choice is real, but it is partly organized by the sequence of acts required to depart from the default: enrolling takes no action, while refusing requires attention and a completed form. A preference model can encode this asymmetry as a difference in costs. To explain why the arrangement changes saving, however, inquiry must trace who set the default, what information workers received, whether they understood the opt-out, and how contributions affected their future options. Higher participation alone cannot tell us whether workers newly valued saving, accepted a convenient arrangement, or simply never acted to change it.
+
+This is not a reason to discard optimization. Given a specified set of alternatives and an ordering, it can derive what follows if a price changes, a resource is withdrawn, or a constraint is relaxed. Its discipline is conditional: the result answers what an agent would choose under the model's representation, not automatically what the agent understood or valued in the encounter. A consumer who buys the cheapest heating fuel may be responding to a constrained budget, not expressing indifference to pollution; an employer who selects the lowest bid may be responding to a procurement rule that excludes quality the specification failed to measure. A more capacious objective function can represent some omissions, but it is not yet an explanation of how the omitted concern entered deliberation or whose description of the choice governs the model.
+
+Economic explanation benefits from comparing the model's counterfactual with the agent's practical alternatives. If a worker declines a job after its schedule changes, the refusal is evidence about the changed terms; it does not reveal what she would have chosen if childcare were available or another employer were hiring. Interviews alone cannot settle the matter either: stated plans and completed acts can diverge. Offer records, timing, search histories, later choices, and changes in available support give distinct checks on the account. The point is not to treat an agent's report as infallible, but to keep choice, the interpretation of terms, and the investigator's representation of ends analytically distinct.
+
 ##### 5.2.2. Prices and the Formation of Exchange
 
 Hayek's example of tin shows what an economic abstraction can explain. A higher price prompts users to economize without each having to discover whether a source of supply failed or a new use appeared. The signal coordinates precisely because it does not carry the whole history. Yet a rise in price does not itself decide who can substitute, who must pay, and who can wait. Those possibilities depend on inventories, contracts, credit, and knowledge held at particular positions. The price is both a result of dealings and a condition of the dealings to come.
 
 An equilibrium can show how plans would be mutually compatible under stated conditions. It need not be an attractor, and comparing two equilibria does not assert that the economy will pass from one to the other. But it does not by itself explain the passage either. To explain an adjustment in the tin market is to trace revisions of orders, substitution, renegotiation, and refusals through time. If long-term contracts delay the response of some buyers, or if credit limits keep others from switching materials, the resulting sequence may differ even where the same equilibrium calculation applies. The issue is not whether the model may abstract from that sequence, but whether the sequence is what the inquiry claims to explain.
+
+Nor does a price disclose the whole arrangement that makes exchange possible. A posted price can summarize scarcity for a buyer already entitled to purchase, but access may depend on property rules, credit, licenses, and the ability to enforce a promise. A rise in rent may coordinate bids for housing while displacing a tenant who cannot pay; it conveys information about demand without describing how dwellings were produced, who holds them, or what alternatives the tenant can reach. To move from the price signal to an explanation, one follows the offers, refusals, contracts, and rules that constitute the market. The abstraction is valuable when its scope is stated; it misleads when the price is treated as a complete account of the relations it presupposes.
+
+This matters when institutions change the information or bargaining positions from which prices emerge. A public index used in contracts may help both parties avoid costly renegotiation, yet the choice of index can allocate risk differently when actual costs diverge from the benchmark. A credit constraint can prevent a buyer who values a good highly from making an effective offer; willingness to pay then measures command over resources as well as valuation. Demand curves remain coherent descriptions of stated purchasing conditions, but they do not establish equal capacity to participate or a moral rule for allocating scarce goods. Those are questions about the relations underwriting exchange and, when obligation is at issue, about justification beyond observed transactions.
+
+This matters when institutions change the information or bargaining positions from which prices emerge. A public index used in contracts may help both parties avoid costly renegotiation, yet the choice of index can allocate risk differently when actual costs diverge from the benchmark. A credit constraint can prevent a buyer who values a good highly from making an effective offer; willingness to pay then measures command over resources as well as valuation. Demand curves remain coherent descriptions of stated purchasing conditions, but they do not establish equal capacity to participate or a moral rule for allocating scarce goods. Those are questions about the relations underwriting exchange and, when obligation is at issue, about justification beyond observed transactions.
 
 ##### 5.2.3. When a Market Fails to Form
 
@@ -2455,15 +2489,23 @@ Akerlof's market for used cars reverses the order of the pricing question. Selle
 
 The model itself explains the feedback. It is not answered by saying that only praxeology can represent refusal. What remains is to establish which relations buyers and sellers can actually enter. An inspection makes a claim about condition testable; a warranty changes who bears the cost if that claim fails. The two may recover trade by different means, and neither does so simply by existing on paper. The inspector's judgment must be credible to the buyer; the seller or warrantor must be able to honor the undertaking. A rise in sales after inspection becomes available and a rise after warranty enforcement improves are not evidence of the same mechanism merely because both restore exchange.
 
+The case illustrates how arrangements can be compared rather than inferred from the generic label “market failure.” Independent inspection reduces uncertainty before purchase; a warranty reallocates the consequences of undisclosed defects after purchase; a dealer with a reputation at stake may have reason to screen stock and repair faults. Each incurs costs and creates different incentives. An inspection standard may exclude sound cars whose owners cannot afford certification; a warranty may be worthless if the seller disappears. The empirical question is which promise buyers rely on, which sellers can credibly make it, and whether trade expands because quality is better known, risk is shifted, or both. A rise in volume alone does not identify the route.
+
 ##### 5.2.4. Why Parties Change the Form of Coordination
 
 Coase asks why, if prices can coordinate production, so much production takes place within firms. Bargaining, writing agreements, and securing performance cost something; organizing the work internally does too. A shop can commission each repair from outside or hire someone to handle a class of repairs as they arise. The difference is not simply a change in price. In the first case, the work must be agreed to separately; in the second, the employment agreement gives someone authority to direct work within limits that neither party needs to settle afresh for each repair. What is exchanged includes a change in who has standing to specify the next task.
 
 Transaction costs help explain why a boundary moves. They do not make it immaterial whether the work is bought, directed, or undertaken in common. To test an account of a shop bringing repairs in-house, compare the delays and costs of contracting with the shop's ability to schedule, supervise, and retain the necessary skill. If outside quotes did not change but unreliable scheduling repeatedly stopped production, a price-only account misses the distinction. The market and the firm are alternative ways of arranging acts; neither is the starting point from which all economic conduct must be derived.
 
+The employment relation raises a question a list of exchanges can obscure: what has the worker agreed to do when the next task is not yet specified? No contract can enumerate every contingency. It establishes a bounded authority to direct work, alongside rights of refusal, exit, and recourse under law. That authority is not unlimited command, nor is wage payment evidence that every subsequent instruction was individually chosen. Studying the firm therefore requires attention to decision rights, monitoring, bargaining, and the practical ability to leave, not merely the wage and quantity of labor exchanged.
+
+The firm's boundary is not a universal optimum visible from transaction costs alone. Bringing work inside may reduce search and coordination costs but increase supervisory expense, weaken a specialist's incentives, or tie the firm to a skill it uses only intermittently. Outsourcing may make expertise available while exposing production to delay or opportunistic renegotiation. The same task can cross the boundary as technology, trust, contract enforcement, or the availability of skilled workers changes. A comparative explanation identifies which cost or capability changed and whose action responded; it does not turn “the firm” into an agent that chooses its own efficient size.
+
 ##### 5.2.5. What Continues as Economic Praxeology
 
 Economic inquiry retains prices, elasticities, and models of exchange; it also investigates how the terms those instruments take as given are produced. A wage is not only a price but a term to which parties assent under different opportunities to refuse. A contract is not only a constraint but a relation agents take up, enforce, and sometimes revise. The same inquiry follows their dealings into market patterns and follows those patterns back into the opportunities of later agents. Specialized economic findings remain indispensable. What dissolves is their claim to an independent foundation of economic action: neither an ordering of outcomes nor a system of prices accounts for the actions and relations through which it acquires force.
+
+This continuation includes formal modeling, accounting, experiments, observational work, and the measurement of aggregates. An aggregate can disclose a shift no single transaction reveals; it cannot by itself specify the mechanism that generated the shift. Competing explanations should imply different traces: a price change attributed to scarcity should elicit substitution among users able to substitute, while one attributed to a credit restriction should be concentrated among those whose offers are blocked. Such contrasts make models answerable to events without demanding that every inquiry become an interview with every agent. The methods persist; their findings are interpreted as evidence about purposeful acts in changing relations, not as an autonomous economic order that explains itself.
 
 #### 5.3. Political Science
 
@@ -2473,17 +2515,33 @@ Michael Lipsky's study of street-level bureaucracy shows how frontline workers m
 
 The office turns the judgment into a decision the agency can carry out; it also limits what may be decided and exposes the decision to review. The same person outside the office cannot produce that effect. Yet the office does not examine the case or decide whether the evidence suffices. The officer does. The public act cannot be explained by private intention alone, and its institutional force does not transfer authorship to the office. An inquiry can compare similarly situated applicants across offices, then follow files, instructions, and appeals to distinguish a change in rules from a change in how they are applied.
 
+Discretion is not simply an accidental gap that more detailed rules would eliminate. Rules themselves require someone to classify the case, recognize the relevant evidence, and decide what counts as compliance; expanding the rulebook can move judgment into thresholds, forms, and exceptions rather than abolish it. A requirement for a particular document, for instance, can treat two applicants differently even when they can establish the same fact by other means. The administrative record makes the judgment legible to supervisors and review, but it can also omit people who never complete the application. Studying bureaucratic power therefore follows both the decision made and the pathway that makes a person visible as a case.
+
+Responsibility is distributed through a chain of delegation but not thereby dissolved. Legislators specify eligibility, agencies translate statutes into guidance, supervisors set targets, and caseworkers classify particular claims; each position inherits limits and exercises some judgment. A denial attributed only to “the state” hides these differences, while blaming only the last officer ignores targets and rules that shape the available choice. Following a case through instructions, performance measures, records, and appeal identifies where a decision could be corrected and who had authority to correct it. This is an empirical account of how public power travels, not yet a verdict on which participant bears moral responsibility.
+
 ##### 5.3.2. Collective Decision and Authorization
 
 A council can adopt a measure that none of its members could enact alone. It is true to say that the council decided, and the decision can bind the body even after some members are replaced. But the attribution does not posit another deliberating subject above the members. Who could introduce the measure, which amendments were heard, how votes were counted, and who was charged with implementation explain how their acts became a decision of the council. A majority count identifies a result under a rule; it does not show that those who voted alike meant the same thing, or that those who lost assented to the measure.
 
+Aggregation rules can affect which outcome appears to express a collective preference. With three alternatives, pairwise majorities may prefer A to B, B to C, and C to A; which proposal wins can then depend on the order in which comparisons are scheduled or on which option is admitted. Arrow's theorem formalizes a related limit: under its specified conditions, no procedure converts every possible profile of individual rankings into a complete, consistent social ordering while satisfying all the stated requirements. This does not make collective decisions impossible or every procedure equally arbitrary. It does mean that a voting rule is not a transparent conduit for a single will. Inquiry specifies the agenda, decision rule, information available, and acts by which a proposal reaches a binding result.
+
 Institutional explanations are therefore not dispensable. A rule can constrain people who neither made it nor can change it individually; an office can carry powers no private person possesses. Nor is public power exhausted by a single center: as Elinor Ostrom's work on polycentric governance shows, overlapping centers of decision can act with some independence while adjusting to one another. The object is not an aggregate will, nor a list of isolated motives, but the organized relations through which actions acquire public force, endure, and meet resistance.
+
+Ostrom's studies of common-pool resources also resist the choice between centralized command and unregulated individual use. Users can devise rules fitted to a resource, monitor one another, impose graduated sanctions, and create forums for resolving disputes; these arrangements differ across communities and can be nested with larger authorities. Their performance depends on boundaries people can identify, information they can obtain, and the practical capacity to enforce agreements. The finding is not that communities always govern well, but that institutional form and local action jointly determine what happens. When a fishery declines, “overuse” is only a starting label: who can enter, who observes extraction, whose rules are accepted, and which appeals are available distinguish competing explanations.
+
+Three questions must remain distinct: whether a directive is in fact obeyed, whether the office issued it under valid procedures, and whether the directive is justified. Residents may comply with an emergency closure because they fear a penalty, trust the official, or judge the danger serious; the same observable compliance fits different relations and does not prove consent. Conversely, an order adopted by the required vote may be procedurally valid while its evidence is poor or its burdens fall arbitrarily. Political inquiry traces the acts and rules that produce compliance and authorization. Judging the obligation to obey, or whether an authority may impose that burden, requires a further normative argument rather than a vote count or a measure of compliance.
+
+Representation adds another relation a vote total cannot settle. An elected member can be authorized to decide for a district without reproducing each constituent's preference, and constituents may disagree about whether a decision faithfully represents them. Elections, hearings, party organizations, and recall rules create different routes for instruction, contest, and replacement. Turnout shows participation in choosing representatives; it does not prove agreement with every subsequent decision. To explain representation, examine how a mandate is formed, what information representatives receive, which interests organize access, and how constituents can challenge a choice. The institution makes collective action possible while structuring whose acts count as authorization.
 
 ##### 5.3.3. Agenda and Nondecision
 
 Dahl's study of power through observable decisions directs attention to who prevails when preferences conflict. Bachrach and Baratz ask what that procedure misses: power can operate by keeping a conflict from becoming a decision in the first place. A council may reject a petition in a recorded vote, refuse it a hearing under a rule of admissibility, or leave the matter off the agenda. The first produces an observable winner and loser. The others can preserve the same arrangement without a vote on its merits. A study confined to settled votes would record the difference as an absence of conflict, when it may be an effect of how the institution organizes conflict.
 
 But a missing vote does not establish suppression. A petition may never have been attempted; it may have failed to satisfy an ordinary evidentiary rule; a similar demand may have been admitted through a different procedure. The inquiry has to follow requests from those who raise them through classification, scheduling, and referral. Compare petitions of like standing, trace where their routes diverged, and examine what happens when the admissibility rule changes. Power is not inferred from silence alone. It is shown in the arrangements and acts by which some demands become answerable and others never require an answer.
+
+The same caution applies to the language of “the public interest.” An official can sincerely invoke it, and a policy may benefit many people, without there being one public preference waiting to be read from the population. Different residents bear different costs and have unequal access to the forum in which a proposal is framed. Consultation can disclose reasons that a tally misses, but invited testimony is not the whole public if the invitation, timing, language, or location excludes some affected people. Empirical inquiry can map whose claims entered the record and whose were filtered out; it cannot turn a poll into a complete collective judgment. Public authorization is an institutional achievement whose scope and limits must be demonstrated.
+
+Agenda control can be ordinary and still have unequal effects. A council has limited meeting time; a committee has jurisdiction; staff may require proposals in a prescribed form. These constraints do not prove an intention to suppress. But if the same groups repeatedly fail requirements that others navigate with assistance, or referrals postpone claims until no remedy remains timely, the pattern calls for explanation. Researchers can compare similar submissions, inspect scheduling records, interview those who attempted entry, and observe whether a changed rule changes which matters reach deliberation. Nondecision is established by tracing patterned exclusion through an actual procedure, not by reading a motive into every omitted item.
 
 ##### 5.3.4. Administrative Burdens and the Unrecorded Public
 
@@ -2493,11 +2551,17 @@ This narrows the question left by Lipsky's case. If the same eligibility rule yi
 
 Removing a filing requirement also changes what the authority can know. If households previously had to attest to a change in circumstances, a simpler renewal process may reduce avoidable losses while making some changes less visible to administrators. An evaluation must therefore distinguish continuity of benefits for eligible people from the accuracy of eligibility decisions, rather than treat either take-up or error rates as sufficient on its own. The question is who must establish what, and what happens when neither the claimant nor the authority can establish it.
 
+The cases also warn against inferring either benevolence or exclusion from outcome alone. A higher approval rate might reflect a more accessible process, looser eligibility checks, a different applicant pool, or some combination. A lower rate might reflect changed need rather than harsher administration. Researchers need a denominator independent of those who successfully reach the office, and must track who learns of the program, begins an application, completes it, is denied, appeals, and receives assistance. Interviews reveal how a step was experienced; administrative data show where applications stopped; audits can test how equivalent cases were treated. None is sufficient alone, and discrepancies among them may identify the very people the official record omits.
+
+Each method has a characteristic blind spot. Roll-call votes reveal positions on measures that reach a vote, not proposals kept off the agenda. Administrative files record processed cases, not necessarily people deterred from applying. Surveys estimate expressed preferences, but answers depend on the alternatives named, wording, and respondents' experience of the institution. Ethnography can show how a rule is lived but cannot by itself establish how common that experience is across a population. Combining methods lets an absence in one record become a question tested by another; discrepancies may reveal the institution's boundary.
+
 ##### 5.3.5. What Continues as Political Praxeology
 
 Political inquiry retains comparative research, administrative records, fieldwork, and formal models. Each shows something that another can miss: a vote records an authorized decision, a file traces its application, testimony can disclose demands that never entered either record. Public power is real not only when an official makes a decision but also when an arrangement determines who can request one and what counts as a request. Neither the machinery of office nor an aggregate will can serve as its independent foundation. The acts that authorize, carry out, evade, and contest an arrangement account for how its force persists and where it fails. Whether that force is justified remains a separate question: compliance does not establish it, and procedural validity does not settle it.
 
 The same inquiry follows the act into the arrangement it sustains, the terms it binds, or the decision to which it gives public force. The arrangement, the terms, and the decision can in turn alter what agents are able to do. These are different objects of investigation, but not independent foundations: each requires an account of purposeful action and of the relations through which its effects persist.
+
+Political inquiry therefore keeps several questions apart even when they concern the same act: what officials and citizens did; what authority a rule or office had under an institutional scheme; what consequences followed; and whether the governing principle was justified. Historical comparison can show how a power was acquired and contested, while a survey can record compliance and a case file can show its administrative route. None of these empirical findings alone settles the normative question. Equally, a moral judgment cannot substitute for discovering how a decision actually took effect or who bore its costs. Political praxeology supplies that account of action and public relations; deontological examination addresses the obligation and permission claims made about them.
 
 ---
 
@@ -2548,320 +2612,6 @@ Human conduct is therefore intelligible through two foundational sciences and th
 3. Institutional application: How does philosophy judge institutions in light of human action and moral obligation, and how does political praxeology establish their actual operation?
 
 Human conduct, moral relations, and institutional organization are thereby intelligible within a single architecture — the form of relation secured at the outset, the worth of its configurations articulated in between, and the conduct of its singularities established here.
-
----
-
-## Immanence & Transcendence
-
-Strategics, Gnosology and Theology — Strategy, Knowing, and the Divine
-
-Author: Moein Abbasi
-
-### Preface
-
-Division and Dissolution establishes what obligation requires of beings that deliberate and choose. But obligation is borne by subjects that may or may not understand enough to take it up, that know only through their own undergoing, and that act within a ground they did not posit. Three conditions precede obligation: how subjects pursue ends against one another under ignorance, how anything is known at all, and what it is within which subject, knowledge, and strategy alike stand.
-
-### 1. Strategics
-
-A subject enacts a world, evaluates worth, loves in pure form, tastes schematics, relates as boundary, acts, and bears obligation. The moral dimension, however, must not become so idealistic that it forgets a real-world condition: taking up moral obligations — whether sincerely or merely as pretension — depends on whether the subject has sufficient ontological understanding. Even when such understanding is present, it does not guarantee that agents will acknowledge their moral obligations.
-
-Nor are these capacities to be suppressed or denied under the label “evil.” Evil is ignorance of the unity behind plurality. It leads an agent to employ others as means to his own ends rather than enjoy them as ends in themselves; it may also lead agents to refuse the moral state and prefer the natural state. Jung’s shadow names the psychological mechanism by which this ignorance is often sustained: the subject suppresses what it cannot integrate, projects it outward as an adversary, and denies that potential and its existence in itself. Evil is therefore not a metaphysical substance. It is the active negation of truth — more specifically, the active negation of ontological equality. In this sense, evil is done daily. Pests and insects are killed because they are adversaries relative to “us,” not because they are inherently bad; they are bad relative to us.
-
-Strategics is the discipline of counter-action — the pursuit of ends against others pursuing ends of their own. Its main tool is game theory, and it is no science but a personal tool, knowledge for the hand that moves rather than the eye that watches. The student of strategy is always a party to the field studied: no standpoint outside counter-action exists from which to observe it. Subjects in plurality pursue ends under limited understanding, conflicting valuation, and asymmetric information — when agents treat others as means, when cooperation holds, when obligations are acknowledged or feigned, and how strategic interaction moves its subjects between the natural and the moral state.
-
-Its foundational axiom is:
-
-Any means necessary for achieving a justified end is itself justified.
-
-Which ends are justified is decided elsewhere; agents pursue ends once granted or treated as justified. The axiom transfers justification from a justified end to the means necessary for it. It is a strategic axiom, not a complete moral theory: it brackets the prior question of the end’s justification and governs the internal logic of strategic action.
-
-Machiavelli articulates the fox and the lion — appearance kept, force and deception united — as the effectual conduct of rule; Axelrod shows how the repeated game sustains cooperation among those who would defect once; Hamilton shows how cost borne for kindred carries cooperative dispositions through selection; Spence shows how cost separates the true signal from the feigned. Machiavelli wrote counsel for the ruler, not a science of politics: his maxims address the hand that must move under ignorance, and the counsels of strategics are of that kind.
-
-#### 1.1. Neighbor Distinctions
-
-**Game theory.** Game theory is its instrument, not its rival: the formal study of strategies, information, and equilibria, taken up wherever its models hold and set aside where they fail. Where moves are enumerable and payoffs statable, its equilibria discipline speculation; where they are not, speculation proceeds without it. A model assuming common knowledge where none exists predicts equilibria no one plays; the failure condemns the application, never the instrument — and never those who played otherwise, who deliberated from grounds it did not contain.
-
-**Praxeology.** Praxeology studies action as such — the employment of means toward ends, against nature or against another alike. What it knows, the agent uses: strategics is that use under plurality — ends pursued where the other pursues ends of his own, each deed conditioned by anticipation of the other's. A Crusoe allocating labor faces no strategics; two Crusoes dividing the same island face nothing but: every move is a message, and every message a move.
-
-**Deontology.** Deontology bounds it from the other side: whether an end is justified is never a strategic question. The axiom transfers justification from a granted end to its necessary means; it never grants the end. The bracket is structural: without it, the logic of means would counterfeit the justification of ends. An end taken up without justification is pursued, at best, as if justified: recorded, never granted.
-
-#### 1.2. Invariants and Categories
-
-Three invariants hold wherever strategy operates.
-
-**Plurality.** More than one subject, each a locus of deliberation. A lone subject faces only circumstance; strategy begins where circumstance deliberates back. Every plan must therefore survive contact with a will it does not author. Strategy needs no crowd: the whole logic appears already in the pair.
-
-**Ignorance.** No subject surveys the whole — understanding limited, information asymmetric, the other's intent disclosed only through his moves. Bluff, feint, and surprise are not accidents of strategy but its native element: the forms ignorance takes under plurality. The commander reads intent from marches, the negotiator from concessions: both read moves, never minds. Even the sincere cannot disclose what they have not yet decided; intent forms itself in the move as much as before it.
-
-**Interdependence.** Each deed conditions the other's possibilities, so no plan executes in a field of its own making. No deed lands where it was aimed alone: each move rewrites the possibilities the other chooses among. Victory and defeat are therefore joint products, never the work of one side alone. Strategy is never solitary optimization: the best move against an anticipated countermove differs from the best move against a passive field.
-
-Counter-action moves among six categories.
-
-· Strategies — complete plans answering every move the other might make.
-
-· Information sets — what each subject knows, and knows the other knows.
-
-· Signals cheap and costly — words and postures costing nothing, pooled by the sincere and the feigning alike, against expenditures only the acknowledged end can bear.
-
-· Commitments — bindings of one's own future conduct that alter the other's present calculation.
-
-· Equilibria — positions in which pooled signals teach nothing and separated signals reveal type.
-
-· Passage states — the natural and the moral conditions between which strategic interaction moves its subjects.
-
-#### 1.3. Mechanisms and Predictions
-
-Cooperation stabilizes through four mechanisms.
-
-**Repetition.** Where play continues, the future disciplines the present: a gain seized today is weighed against the retaliation it purchases tomorrow. Patience — the weight of what comes after — is the condition cooperation rests on; shorten the horizon and it collapses. The merchant who will meet again does not cheat today; the traveler who passes once does. One-shot encounters strip this mechanism away entirely: nothing future can discipline what has no future.
-
-**Observability.** Where deeds are seen and remembered, reputation becomes a possession worth keeping — built at cost and damaged at cost. Reputation is a hostage given to the future: valuable exactly because its destruction would cost. Anonymity dissolves this bond; transparency forges it. The village sustains what the metropolis cannot: names remembered.
-
-**Costly commitment.** Where acknowledgment is staked on expenditure, feigning is priced out. Words cost nothing and prove nothing; only the stake the feigner cannot afford separates the sincere from the simulator. The logic is ancient: burning one's boats convinces precisely because retreat has been made impossible. The warranty is believed because false promising would bankrupt the promiser; the costly signal persuades for the same reason.
-
-**Retaliation with forgiveness.** Answering defection at once teaches that exploitation does not pay; returning to cooperation at once teaches that punishment is discipline, not war. The first without the second breeds echo, defection answering defection without end, each side punishing the other's punishment. Niceness opens, provocability corrects, forgiveness restores: remove any of the three and cooperation fails in its characteristic way — exploited, echoing, or never begun.
-
-Counsel takes four forms:
-
-1. Where interaction is single and unseen, nothing is staked that cannot be lost: the other treats the strategist as means.
-
-2. Where the future weighs enough and deeds are observed, patience and a clean name hold cooperation among those who would otherwise defect.
-
-3. Where acknowledgment can be feigned, the stake is demanded: only cost separates the feigned from the sincere.
-
-4. Where punishment is dealt, return follows it: retaliation that never forgives breeds echo, and all within it live inside the echo.
-
-These are counsels, not laws. No failure of a single case refutes them: the configuration of plurality, ignorance, and interdependence never repeats exactly, the other learns — and learns the counsel brought against him — and the hand that moves is never the eye that watched. What corrects counsel is not experiment but further counter-action, survived and weighed.
-
-#### 1.4. Discipline and Exercise
-
-The tool is kept by exercise, not by experiment. Histories show what was done where stakes were real; rehearsal shows what the hand reaches for under pressure; models clarify the logic; simulations breed the collective from interacting rules. What each returns is judgment, not law: the strategist corrected, never a theory of strategy.
-
-There are five disciplines:
-
-· Study of histories — what was done where stakes were real and the record kept.
-
-· Rehearsal through games — laboratory play as training under controlled stakes.
-
-· Clarification through models — the logic of moves, information, and equilibria stated bare.
-
-· Artificial populations deriving the collective from interacting rules.
-
-· Revision through survival — counsels corrected by counter-action undergone, with adverse findings returning as pressure on the maxims.
-
-Every exercise returns upon judgment: the strategist corrected, never a theory of strategy. No protocol substitutes for having moved and lost.
-
-#### 1.5. Relationship with Empirical Sciences
-
-Strategics draws upon the empirical sciences and returns to them a logic. Game theory formalizes the structure of moves, information, and equilibria wherever they are statable. Evolutionary biology shows selection writing strategy into lineage — cooperation sustained, signals priced, commitments bound across generations. Behavioral psychology with economics measures how subjects actually play: what is offered, rejected, punished, and at what cost.
-
-Their findings enter counter-action without replacing the individual sciences from which they come.
-
-However, no result from outside decides for the strategist. Equilibria computed do not establish what living subjects will play; observed rates of cooperation do not establish the mechanism that sustains them — and were the mechanism known exactly, the knowing would itself become a move, and the field would shift under it. What sustains cooperation is decided where the conditions hold — patience, observability, cost, forgiveness — under no model taken from outside those conditions, and by no observer standing outside them.
-
-No evidence is gathered in the scientific sense: its proof is the survival of the hand that used it. It takes from each science what the hand can use and leaves the rest to their inquiries. It establishes which means serve granted ends — for the one who must move. It justifies no end: where the question is whether an end may be taken up at all, the verdict belongs to the inquiries into worth and obligation.
-
-#### 1.6. Institutional Application
-
-Orders are founded and held under plurality. Factions, rivals, and fortune deliberate back against the founder, so what may bind must also be instituted, and what is instituted must be held — justification alone sustains nothing.
-
-The builder therefore wields criterion and counsel together. Obligation's criterion judges what institutions may demand; counsel moves a people from the natural state to the moral one and keeps it there. Judgment without counsel is verdict without institution; counsel without judgment is institution without verdict.
-
-### 2. Gnosology
-
-The subject enacts a world, evaluates worth, loves, tastes, relates as boundary, acts, and bears obligation. But none of these capacities can operate without the subject’s access to its own experience as a source of disclosure. Gnosology is the reflective account of gnosis: knowing as event, acquaintance, participation, initiation, and transformation. Knowledge is no static body of propositions nor mere correspondence between representation and world. How knowing happens, under what conditions anything can appear as given, and what such knowing does to the knower — this is the question.
-
-Phenomenology is disciplined description of first-person experience as it presents itself — intentionality, temporality, embodiment, mood, and horizon. Epistemology is the architecture of possible disclosure: the conditions of what can be perceived, the boundaries of possible disclosure, and the formal constraints under which anything can appear as given. Psychology is discernment of what is disclosed within that architecture: the lived, affective, cognitive, and transformative content arising within the conditions of possible perception. Scaffold and content are not reduced to one another: architecture of possible disclosure and discernment of what is disclosed within it — formal and material aspects of transformative knowing.
-
-Its foundational axiom is:
-
-The only source of knowledge whose validity I can trust is my first-person experience.
-
-This axiom does not deny testimony, tradition, science, or intersubjective verification. It claims that the ultimate court of appeal is the subject’s own experience. No claim to truth can be trusted if it has never been verified in the crucible of first-person acquaintance. The axiom is methodological and ethical: it refuses the alienation of knowledge from the knower. To know is not merely to receive information but to undergo transformation; the criterion of that transformation is first-person experience. Because experience is perspectival and fallible, no pure immediacy is pretended: the mediations of experience remain accessible to reflective investigation. It is no science but a personal tool: what is known only from within admits no detached observer, and no third-person protocol reaches the undergoing itself. A science of gnosis is impossible in principle — science observes from outside what gnosis is only from inside — so gnosology is the discipline of the knower: exercises to be performed, not a system to be applied.
-
-Russell distinguishes acquaintance — direct cognitive relation to the thing itself — from knowledge by description; Polanyi shows all knowing rooted in what cannot be told, learned only beside a master through shared practice — the bicycle ridden, the instrument played, the craft practiced: all known in the doing, none in the telling; Hadot recovers philosophy as a way of life, its exercises — attention, examination, the ordered day — transforming the knower rather than informing him. Dignaga defends reflexive awareness as perception itself — knowing that one knows by acquaintance and not by report; Vasubandhu articulates transformation of the basis as liberation's very form; Nishida begins from pure experience prior to the division of subject and object; the koan discipline carries breakthrough through checking questions and sealing verse to integration in ordinary life. Each wrote for the knower, not for the observer: exercises to be performed, not systems to be applied.
-
-#### 2.1. Propositional Knowledge and Gnosis
-
-Propositional knowledge states what is the case; gnosis is acquaintance with what stands present. The first travels by description and can be handed over intact; the second admits no handover — another's report never substitutes for the undergoing itself. Description maps the disclosed; only acquaintance discloses. The report of honey instructs; only tasting knows sweet.
-
-#### 2.2. Authenticity
-
-Gnosology has a single core: the stance in which inquiry stays authentic. What appears, the phases of its undergoing, the marks of the genuine, and the methods of its training all attach to this stance as modules. Three invariants hold the stance itself.
-
-**Ignorance.** The knower holds his non-possession open. A settled possession asks no question; inquiry begins only where something is not yet possessed. Ignorance owned is the condition of questioning, not its failure.
-
-**Negation.** Every claim-set stands under criticism — his own first of all. Negation is aimed at claims, never at the field itself: interpretations suspended, perspectives multiplied, the opposite heard. Negation that spares the knower's own holdings is polemic, not inquiry.
-
-**Truth.** What is disclosed is treated as independent of every claim about it — uncovered, never made. No report is mistaken for the undergoing it reports; no measure taken from outside decides what the encounter decided.
-
-The three are irreducible to one another. Negation without ignorance is polemic; truth without negation is authority; ignorance without truth is drift.
-
-**Transformational dynamics.** Four movements carry inquiry round the loop:
-
-**Acknowledgment.** Interrogative non-possession maintained as the condition of questioning.
-
-**Bracketing.** A claim-set challenged under criticism and expanded by alternate perspectives — the knower's own first of all.
-
-**Disclosure.** Through bracketing, the field provisionally uncovered as independent — never made.
-
-**Recurrence.** Every disclosure reopening non-possession and new questioning.
-
-I –A→ ¬I –B→ N(C) –D→ T –R→ I′ → ⋯
-
-Ignorance owned, claims bracketed, the field disclosed — and every disclosure reopens the non-possession it relieved, the transformed knower facing a new question. There is no terminal possession: a finding that closed questioning would mistake a claim-set for the field itself.
-
-**Categories of authenticity.** Each stance is fixed by three marks — ignorance owned (i), negation reflexive (n), truth held independent (t):
-
-s := (i, n, t) ∈ {0, 1}³
-
-Full authenticity holds all three; a partial stance holds ignorance but drops a member; an inauthentic stance lacks owned ignorance.
-
-000 Closed dogmatism — denies non-possession, brackets nothing, mistakes opinion for truth. Inauthentic.
-
-001 Heteronomous dogmatism — truth by authority, without owned ignorance or bracketing. Inauthentic.
-
-010 Nihilistic critique — negates without owned ignorance or orientation. Inauthentic.
-
-011 Polemical rationalism — critique in truth's name without owned ignorance. Inauthentic.
-
-100 Passive agnosticism — owns ignorance yet neither brackets nor seeks. Partial.
-
-101 Receptive contemplation — owns ignorance and oriented to truth but never brackets. Partial.
-
-110 Deconstructive skepticism — owns ignorance and brackets yet refuses orientation. Partial.
-
-111 Dialectical authenticity — ignorance owned, bracketing reflexive, truth independent, the loop kept open. Full.
-
-Authenticity is fidelity to the loop — not arrest at ignorance, at negation, or at the possession of truth.
-
-#### 2.3. Givenness, Participation, Transformation
-
-The stance operates on what appears. Three conditions hold wherever knowing happens.
-
-**Givenness.** Something appears, unbidden, before any verdict upon it. No method summons the given; every method begins after it has arrived. Gnosis starts where exposure has already happened. Attention can select within the given; it cannot select whether anything is given.
-
-**Participation.** Appearing is never from nowhere — the knower stands within what appears, configured by it even as he discerns it. There is no seeing the disclosed from outside the disclosure; every measure taken is taken from within the measured. The diagnosis alters the patient, the fieldwork alters the rite: every entrance rearranges what is entered.
-
-**Transformation.** Sustained acquaintance remakes the knower; what is met at the end is met by one the beginning did not contain. This is why gnosis cannot be handed over: the report carries the content and leaves the remaking behind. The adept cannot lend his seeing as he lends his report; the path must be walked to be known.
-
-#### 2.4. Five Modes
-
-Gnosis takes five modes.
-
-**Event.** First contact — the rupture in which something previously unmet stands forth. Before the event there is nothing to describe; the event is the arrival of the describable itself. Events are dated: they happen once, and everything after is aftermath. Method begins here or nowhere.
-
-**Acquaintance.** Direct relation sustained — staying with what appeared until it shows itself. Acquaintance deepens by duration: what a glance cannot carry, abiding discloses. The face studied daily shows on the hundredth day what it withheld for ninety-nine. Description can be checked against description, but only acquaintance checks description against the thing.
-
-**Participation.** Standing-within — knowing from inside the disclosed, configured by it. The knower here is not a witness of the given but a term of it, changed in the measuring. To know the rite is to have danced it; the spectator's account, however accurate, is another knowledge.
-
-**Initiation.** Disciplined entry under guidance — the master's practice taken up until it becomes one's own. What cannot be learned by report is learned by shared practice: the novice undergoes beside one who has undergone, until the discipline is no longer followed but inhabited. The master cannot transfer the discipline, only enforce its conditions: presence, repetition, correction. The rest the novice does alone.
-
-**Transformation.** Remaking — the knower altered such that return to the prior seeing is no longer possible. Initiation completes here: breakthrough is authenticated afterward, by the practice kept after it, until ordinary life itself is the integration.
-
-#### 2.5. Marks and Methods
-
-Genuine gnosis carries four marks.
-
-**Fidelity of description.** Rendered as undergone, neither adorned nor thinned. Embellishment and reduction both substitute a report about the experience for the experience rendered. A vision report padded with borrowed symbolism fails here, however sincere the vision.
-
-**Survival of bracketing.** Standing after inherited interpretations are suspended. What survives the removal of borrowed readings belongs to the undergoing; what dissolves with them never did. Interpretations absorbed with upbringing are the hardest to suspend and therefore the decisive test.
-
-**Stability under comparison.** Holding across cases, not dissolving in the next instance. A gnosis true once and false twice was impression, not acquaintance. The mark guards against mistaking the intensity of one occasion for the structure of the kind.
-
-**Endurance under adverse testing.** Sought out in counter-experience, as checking questions admit no borrowed answer. The knower invites the trial that would undo him, and keeps only what the trial cannot take. Comfortable confirmations do not count: only the trial staked to destroy the claim can certify it.
-
-There are four methods:
-
-· Description of first-person experience as it presents itself.
-
-· Bracketing of inherited interpretations.
-
-· Comparison across cases.
-
-· Deliberate counter-trial.
-
-#### 2.6. Relations, Scaffold, and Limit
-
-Phenomenology is first-person description as method. Husserl's noetic instruments are taken up here — act distinguished from correlate, horizon held open, essence tested by variation, inherited readings bracketed — as discipline of description; they establish no constituting subject and generate no field. Psychology and neuroscience furnish instruments, not the form: they assess the lived and organic conditions of disclosure — attention, memory, affect, neural correlate — but establish nothing of the knowing itself, which is accessible only from within.
-
-Correlates of disclosure do not establish what was disclosed. Measures of attention do not establish what attention found; regularities of report do not establish whether the report renders an undergoing. What was known is decided in the encounter, under no measure taken from outside it.
-
-Restriction and co-constitution state the conditions under which anything can appear to a finite node; that scaffold is traversed reflectively from within. And the axiom's own reserve holds: no immediacy is ever pure. Every mediation remains open to investigation; none is ever fully behind the knower.
-
-### 3. Theology
-
-The subject enacts a world through evaluative, affective, and normative grammar, knows through first-person participation and transformation, and strategizes under conditions of plurality and ignorance. But these presuppose what they never establish: the subject enacting a world is the ground itself in subject-position, and each entity, world, and enactment is the divine appearing under the conditions of plurality.
-
-Theology names the philosophical study of the divine — but the divine is not a separate entity or a supreme being among beings; it is Being itself. Ontology, by contrast, is the study of Being as such. It asks what it means for something to be. Theology, in this architectonic sense, delimits no fields and produces no inventory of what exists. Its question is not “What entities are there?” but “How does the divine enact itself as subject?” The divine discloses and inhabits a world as subject through practice, commitment, and affective orientation: how it loves, how it lacks and desires, how it contemplates, how it acts, how it ought to act, and how it pursues justified ends against others pursuing their own. In this respect, theology stands closer to philosophical anthropology, ethics, and practical reason than to a metaphysics of entities. Ontology clarifies the structures of Being and existence, while the lived, evaluative, and normative grammar by which the divine enacts itself as subject is theological.
-
-Its foundational axiom is:
-
-All that is, and all that could possibly be, is Divine.
-
-This axiom does not flatten all distinctions or deny ignorance, evil, and suffering. It claims that the ground of all that is — the condition of possibility for any entity, world, or subject — is itself divine, and all that stands within that ground is itself divine: each subject the ground in subject-position, each entity, world, and enactment the divine appearing under the conditions of plurality. Evil is not a metaphysical substance but a privation, a negation, a refusal of the unity that the divine ground establishes. No domain called “religion” contains it: wherever anything stands within the conditions of plurality — subject, entity, or world — the divine appears.
-
-Dionysius speaks only of what may not be said of the cause beyond being; Nagarjuna refutes every fixation of essence without positing any counter-thesis; the teachers of the identity texts negate each finite description while refusing to negate existence itself; the composers of being, awareness, and bliss name the three as one; the singer of the Tao names the mother of all things provisionally, knowing the name is not the thing; Fazang reads each jewel of Indra's net as containing all the others; Bohm reads each region of the hologram as containing the whole image, enfolded; the physicists of the holographic principle read the volume of space as encoded on its boundary. Krause's panentheism — all things in the divine ground — is its nearest Western kin.
-
-#### 3.1. Invariants
-
-Three invariants hold:
-
-**Transcendence.** Inexhaustibility — exceeding every self-enactment, never a second entity beside the world but the depth no enactment completes. Every disclosure is genuine and none is final; the inexhaustible outruns each of its appearances without ever standing apart from them. The inexhaustible is not the unfinished: completeness of disclosure is not promised later but refused in principle — the depth is the nature, not the postponement.
-
-**Immanence.** The whole present in each locus and each subject — no place and no subject stands outside, none is abandoned by the ground. Each jewel holds all the others: the entire is implicated wherever anything stands. Nothing is abandoned: the farthest exile stands within it as fully as the temple. Distance from the ground is itself a shape of its presence.
-
-**Ground.** The condition of possibility of every entity, world, and subject — that within which all stand. Nothing appears except within it; it is the within-ness of all appearing, never one more thing appearing — and nothing stands upon it as upon foreign soil: each subject the ground itself in subject-position, each entity the same ground in its standing. Every proof of anything presupposes it; no proof concludes to it. It is what all arguing stands on and no arguing reaches.
-
-#### 3.2. Six Modes
-
-The divine enacts itself as subject in six modes.
-
-**Love.** How the other is kept and willed toward completion. Where worth is weighed, love keeps — holding presence and willing becoming at once.
-
-**Incompleteness.** How lack moves the subject. Every enactment leaves un-enacted remainder: no self-enactment closes over the ground, and desire reaches beyond whatever is held. Worth enters here as desire's own slope: where the needing subject takes the other as answer, incompleteness moves and value follows.
-
-**Contemplation.** How presence is held without use. What is contemplated is tasted, not consumed: presence held without keeping, consuming, possessing, or using — the disinterested shape of valuing. Use turns its object into means; contemplation lets the object stand and affirms the standing.
-
-**Action.** How ends are pursued through means. Deeds trace the enacted grammar visibly: the means chosen confess the world the agent inhabits.
-
-**Obligation.** How the subject ought to move among others. The bind is felt in the becoming itself: the pressure of the ground upon itself in deliberation, recognized from within.
-
-**Strategy.** How justified ends are pursued against others who pursue their own — strategics itself standing within the six as one mode among them. Even counter-action enacts a world: the strategist's field, with its feints and commitments, is one more shape of the divine appearing under plurality.
-
-#### 3.3. Negation
-
-Each mode carries its refusal.
-
-**No image.** No image exhausts the ground. Every likeness captures something genuine and mistakes the part for the whole; the refusal keeps the part from closing over the whole. Iconoclasm that smashes images to reach the imageless repeats the error in reverse: the smash, too, would grasp.
-
-**No inventory.** No inventory binds it. Catalogues of entities mistake the enacted for the ground; what conditions appearing cannot itself be one more item appearing. Even the refusal to catalogue is not a higher catalogue.
-
-**No proof.** No proof compels it from outside. Demonstrations move within the ground they would establish; the ground is presupposed by every argument, concluded by none.
-
-**No command.** No command issues from it as from a ruler. The divine legislates nothing; binding moves through deliberation recognizing order, never through edict.
-
-The lack lies in the knower's reach, not in the ground — negations purport identity, serving disclosure rather than denial. The guard is double: affirming the divine in all things never fixes it as any thing, and denying every fixation never denies that anything is divine.
-
-#### 3.4. Method and Relations
-
-The implicit grammar by which the divine already enacts itself as subject becomes explicit — held under apophatic reserve: no formulation exhausts what it articulates.
-
-Ontics clarifies the structures enacted; the same lived grammar appears in anthropology and ethics from neighboring sides. But inventories of entities do not establish the ground they instance, and regularities of devotion do not establish whether devotion was pure: what is enacted is decided in the enactment, under no measure taken from outside it.
-
-Value, love, rite, and conduct show how subjects enact their worlds, and each claim is tested by the six modes and their refusals.
-
-#### 3.5. Limit
-
-No catalogue is produced, no object among objects proved, nothing commanded — theology legislates as little as love does. Where speech reaches the ground exceeding every self-enactment, speech fails; the failure is the finding.
-
-### Conclusion: Immanence and Transcendence
-
-Strategics is the discipline of counter-action kept as a personal tool: counsel for the hand that must move under plurality, ignorance, and interdependence, corrected by survival rather than experiment. It establishes which means serve granted ends and justifies none: where the question is whether an end may be taken up at all, the verdict belongs to the inquiries into worth and obligation.
-
-Gnosology is the discipline of the knower kept as a personal tool: the authentic stance held — ignorance owned, negation reflexive, truth independent — through event, acquaintance, participation, initiation, and transformation, with first-person experience as the only court of appeal. No third-person protocol reaches the undergoing itself: what is known is decided in the encounter, under no measure taken from outside it.
-
-Theology states the ground within which both move: the ground of all that is is itself divine, and all that stands within it — subject, entity, world — is itself divine, the ground in subject-position and in every standing. The divine enacts itself as subject in six modes — love, incompleteness, contemplation, action, obligation, strategy — each carrying its refusal, none exhausting the ground it enacts. Immanent in each locus and each subject, transcendent over every self-enactment: where speech reaches the ground, speech fails, and the failure is the finding.
 
 ---
 

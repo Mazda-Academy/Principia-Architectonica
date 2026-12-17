@@ -6,12 +6,14 @@ Principia Architectonica examines the relation between changeless being and beco
 
 The work develops being and worth, love and beauty, conduct, knowing, and the divine. It considers philosophical traditions under component independence: what contributes to the shared structure is retained, while lineage and authority are not taken as ground. Its claims are open to examination and revision.
 
-This work is a pointing, not a possession: the named way is not the eternal way, and no formulation here contains the truth it indicates.
-
 The work stands as a whole and can be read in eight interrelated texts: Statement, Intro, Architectonics, Being & Value, Love & Beauty, Division & Dissolution, Immanence & Transcendence, and Outro. Its separate formal Architectonic carries the same joints in typed signatures, axioms, definitions, theorems, and dependencies.
 
 - [Complete work](markdown/prose/Principia-Architectonica.md)
 - [Formal Architectonic](markdown/architectonic/Architectonic.md)
+
+## Disclaimer
+
+This text points toward truth but does not and cannot contain it; its statements are signifiers, not the signified.
 
 ## Laws of Admission
 

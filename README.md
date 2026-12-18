@@ -13,7 +13,7 @@ The work stands as a whole and can be read in eight interrelated texts: Statemen
 
 ## Disclaimer
 
-This text points toward truth, but does not and cannot contain it; its statements are signifiers, not the signified.
+This work points toward truth, but does not and cannot contain it; its statements are signifiers, not the signified.
 
 ## Laws of Admission
 

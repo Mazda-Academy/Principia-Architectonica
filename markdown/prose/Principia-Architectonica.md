@@ -415,7 +415,7 @@ Mathesis is the horizon of all possible mathematical objects. It is not a collec
 
 What present themselves as mathematical objects are, on this view, nodes within the formal network. A node is a convergence of formal relations — a locus where many structural trajectories intersect for the reasoner or community in question. Each node is defined entirely by its position in the network: its frequency spectrum, its amplitude of oscillation, its phase relationships to other nodes. Nodes have no intrinsic nature apart from these relations; they are pure structural positions in the mathematical order.
 
-Arithmetic counts what position has already fixed: 1+1=2 because two distinct positions are two, not one — identity given with the position, prior to any counting.
+Arithmetic counts what position has already fixed: 1+1=2 because two distinct positions are two, not one — identity given with the position, prior to any counting. The counting is the Logos-traversal of that fixed difference: position without traversal is never counted, and traversal without fixed position counts nothing.
 
 The node is the fundamental unit of mathematical existence, and it is defined not by what it is but by where it is — by the relations that converge upon it and diverge from it. Two nodes with identical relational profiles are identical nodes; there is no deeper identity beneath the profile.
 

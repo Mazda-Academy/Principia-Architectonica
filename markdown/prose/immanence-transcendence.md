@@ -1,12 +1,12 @@
 # Immanence & Transcendence
 
-Strategics, Gnosology and Theology — Strategy, Knowing, and the Divine
+Strategics and Gnosology — Strategy and Knowing
 
 Author: Moein Abbasi
 
 ## Preface
 
-Division and Dissolution establishes what obligation requires of beings that deliberate and choose. But obligation is borne by subjects that may or may not understand enough to take it up, that know only through their own undergoing, and that act within a ground they did not posit. Three conditions precede obligation: how subjects pursue ends against one another under ignorance, how anything is known at all, and what it is within which subject, knowledge, and strategy alike stand.
+Division and Dissolution establishes what obligation requires of beings that deliberate and choose. But obligation is borne by subjects that may or may not understand enough to take it up, that know only through their own undergoing, and that act within a ground they did not posit. Two conditions precede obligation: how subjects pursue ends against one another under ignorance, and how anything is known at all.
 
 ## 1. Strategics
 
@@ -236,76 +236,9 @@ Correlates of disclosure do not establish what was disclosed. Measures of attent
 
 Restriction and co-constitution state the conditions under which anything can appear to a finite node; that scaffold is traversed reflectively from within. And the axiom's own reserve holds: no immediacy is ever pure. Every mediation remains open to investigation; none is ever fully behind the knower.
 
-## 3. Theology
-
-The subject enacts a world through evaluative, affective, and normative grammar, knows through first-person participation and transformation, and strategizes under conditions of plurality and ignorance. But these presuppose what they never establish: the subject enacting a world is the ground itself in subject-position, and each entity, world, and enactment is the divine appearing under the conditions of plurality.
-
-Theology names the philosophical study of the divine — but the divine is not a separate entity or a supreme being among beings; it is Being itself. Ontology, by contrast, is the study of Being as such. It asks what it means for something to be. Theology, in this architectonic sense, delimits no fields and produces no inventory of what exists. Its question is not “What entities are there?” but “How does the divine enact itself as subject?” The divine discloses and inhabits a world as subject through practice, commitment, and affective orientation: how it loves, how it lacks and desires, how it contemplates, how it acts, how it ought to act, and how it pursues justified ends against others pursuing their own. In this respect, theology stands closer to philosophical anthropology, ethics, and practical reason than to a metaphysics of entities. Ontology clarifies the structures of Being and existence, while the lived, evaluative, and normative grammar by which the divine enacts itself as subject is theological.
-
-Its foundational axiom is:
-
-All that is, and all that could possibly be, is Divine.
-
-This axiom does not flatten all distinctions or deny ignorance, evil, and suffering. It claims that the ground of all that is — the condition of possibility for any entity, world, or subject — is itself divine, and all that stands within that ground is itself divine: each subject the ground in subject-position, each entity, world, and enactment the divine appearing under the conditions of plurality. Evil is not a metaphysical substance but a privation, a negation, a refusal of the unity that the divine ground establishes. No domain called “religion” contains it: wherever anything stands within the conditions of plurality — subject, entity, or world — the divine appears.
-
-Dionysius speaks only of what may not be said of the cause beyond being; Nagarjuna refutes every fixation of essence without positing any counter-thesis; the teachers of the identity texts negate each finite description while refusing to negate existence itself; the composers of being, awareness, and bliss name the three as one; the singer of the Tao names the mother of all things provisionally, knowing the name is not the thing; Fazang reads each jewel of Indra's net as containing all the others; Bohm reads each region of the hologram as containing the whole image, enfolded; the physicists of the holographic principle read the volume of space as encoded on its boundary. Krause's panentheism — all things in the divine ground — is its nearest Western kin.
-
-### 3.1. Invariants
-
-Three invariants hold:
-
-**Transcendence.** Inexhaustibility — exceeding every self-enactment, never a second entity beside the world but the depth no enactment completes. Every disclosure is genuine and none is final; the inexhaustible outruns each of its appearances without ever standing apart from them. The inexhaustible is not the unfinished: completeness of disclosure is not promised later but refused in principle — the depth is the nature, not the postponement.
-
-**Immanence.** The whole present in each locus and each subject — no place and no subject stands outside, none is abandoned by the ground. Each jewel holds all the others: the entire is implicated wherever anything stands. Nothing is abandoned: the farthest exile stands within it as fully as the temple. Distance from the ground is itself a shape of its presence.
-
-**Ground.** The condition of possibility of every entity, world, and subject — that within which all stand. Nothing appears except within it; it is the within-ness of all appearing, never one more thing appearing — and nothing stands upon it as upon foreign soil: each subject the ground itself in subject-position, each entity the same ground in its standing. Every proof of anything presupposes it; no proof concludes to it. It is what all arguing stands on and no arguing reaches.
-
-### 3.2. Six Modes
-
-The divine enacts itself as subject in six modes.
-
-**Love.** How the other is kept and willed toward completion. Where worth is weighed, love keeps — holding presence and willing becoming at once.
-
-**Incompleteness.** How lack moves the subject. Every enactment leaves un-enacted remainder: no self-enactment closes over the ground, and desire reaches beyond whatever is held. Worth enters here as desire's own slope: where the needing subject takes the other as answer, incompleteness moves and value follows.
-
-**Contemplation.** How presence is held without use. What is contemplated is tasted, not consumed: presence held without keeping, consuming, possessing, or using — the disinterested shape of valuing. Use turns its object into means; contemplation lets the object stand and affirms the standing.
-
-**Action.** How ends are pursued through means. Deeds trace the enacted grammar visibly: the means chosen confess the world the agent inhabits.
-
-**Obligation.** How the subject ought to move among others. The bind is felt in the becoming itself: the pressure of the ground upon itself in deliberation, recognized from within.
-
-**Strategy.** How justified ends are pursued against others who pursue their own — strategics itself standing within the six as one mode among them. Even counter-action enacts a world: the strategist's field, with its feints and commitments, is one more shape of the divine appearing under plurality.
-
-### 3.3. Negation
-
-Each mode carries its refusal.
-
-**No image.** No image exhausts the ground. Every likeness captures something genuine and mistakes the part for the whole; the refusal keeps the part from closing over the whole. Iconoclasm that smashes images to reach the imageless repeats the error in reverse: the smash, too, would grasp.
-
-**No inventory.** No inventory binds it. Catalogues of entities mistake the enacted for the ground; what conditions appearing cannot itself be one more item appearing. Even the refusal to catalogue is not a higher catalogue.
-
-**No proof.** No proof compels it from outside. Demonstrations move within the ground they would establish; the ground is presupposed by every argument, concluded by none.
-
-**No command.** No command issues from it as from a ruler. The divine legislates nothing; binding moves through deliberation recognizing order, never through edict.
-
-The lack lies in the knower's reach, not in the ground — negations purport identity, serving disclosure rather than denial. The guard is double: affirming the divine in all things never fixes it as any thing, and denying every fixation never denies that anything is divine.
-
-### 3.4. Method and Relations
-
-The implicit grammar by which the divine already enacts itself as subject becomes explicit — held under apophatic reserve: no formulation exhausts what it articulates.
-
-Ontics clarifies the structures enacted; the same lived grammar appears in anthropology and ethics from neighboring sides. But inventories of entities do not establish the ground they instance, and regularities of devotion do not establish whether devotion was pure: what is enacted is decided in the enactment, under no measure taken from outside it.
-
-Value, love, rite, and conduct show how subjects enact their worlds, and each claim is tested by the six modes and their refusals.
-
-### 3.5. Limit
-
-No catalogue is produced, no object among objects proved, nothing commanded — theology legislates as little as love does. Where speech reaches the ground exceeding every self-enactment, speech fails; the failure is the finding.
-
 ## Conclusion: Immanence and Transcendence
 
 Strategics is the discipline of counter-action kept as a personal tool: counsel for the hand that must move under plurality, ignorance, and interdependence, corrected by survival rather than experiment. It establishes which means serve granted ends and justifies none: where the question is whether an end may be taken up at all, the verdict belongs to the inquiries into worth and obligation.
 
 Gnosology is the discipline of the knower kept as a personal tool: the authentic stance held — ignorance owned, negation reflexive, truth independent — through event, acquaintance, participation, initiation, and transformation, with first-person experience as the only court of appeal. No third-person protocol reaches the undergoing itself: what is known is decided in the encounter, under no measure taken from outside it.
 
-Theology states the ground within which both move: the ground of all that is is itself divine, and all that stands within it — subject, entity, world — is itself divine, the ground in subject-position and in every standing. The divine enacts itself as subject in six modes — love, incompleteness, contemplation, action, obligation, strategy — each carrying its refusal, none exhausting the ground it enacts. Immanent in each locus and each subject, transcendent over every self-enactment: where speech reaches the ground, speech fails, and the failure is the finding.

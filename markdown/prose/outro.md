@@ -4,7 +4,7 @@ Conclusion of the Principia Architectonica
 
 Author: Moein Abbasi
 
-The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, the living maintained, the arriving taken, the exterior configured, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within — and every enactment of it stands within a ground that is itself divine, as is all that stands.
+The condition of thinking is the condition of being. The same field that holds positions and draws traversals enacts worlds: interior and exterior differentiated jointly, worth weighed in the having-relation, the living maintained, the arriving taken, the exterior configured, presence kept and becoming willed, schematics tasted without keeping or consuming, ends pursued through means, movement bound where universalization preserves it, counsel kept under ignorance, disclosure undergone from within.
 
 ## 1. The Field
 
@@ -50,9 +50,9 @@ Where ends are pursued against others pursuing ends of their own, counsel replac
 
 Knowing is undergone from within. First-person experience is the court of appeal: gnosis arrives as event and transformation, undergone and never assembled from without.
 
-The changeless and the changing are two poles of one self-relation: immanent as the whole present in each locus and each subject, transcendent as the inexhaustibility no self-enactment completes. Neither pole generates the other, and both differentiate jointly — in the rational field no less than in the divine ground.
+The changeless and the changing are two poles of one self-relation: immanent as the whole present in each locus and each subject, transcendent as the inexhaustibility no self-enactment completes. Neither pole generates the other, and both differentiate jointly — in the rational field no less than in the ground that holds them.
 
-Nothing stands on foreign soil. Each subject is the same ground in subject-position; each entity the same ground in its standing; each world the divine appearing under plurality — wherever anything stands, the divine appears.
+Nothing stands on foreign soil. Each subject is the same ground in subject-position; each entity the same ground in its standing; each world the ground appearing under plurality — wherever anything stands, the ground appears.
 
 No formulation exhausts what it articulates, and the formulation stating the ground is itself an enactment the ground exceeds. What is stated outright stands open to examination, and what survives examination revises the whole — revision where the stated fails, extension where the field's further articulation requires it; nothing enters except by surviving. A close that could not be revised would be an exemption from the architecture, not a consequence of it.
 

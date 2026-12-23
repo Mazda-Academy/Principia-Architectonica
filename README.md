@@ -4,7 +4,7 @@
 
 Principia Architectonica examines the relation between changeless being and becoming. It articulates a relational field in which positions differentiate jointly with interior and exterior, stasis with traversal, and worth with having. Neither pole stands alone, and neither generates the other.
 
-The work develops being and worth, love and beauty, conduct, knowing, and the divine. It considers philosophical traditions under component independence: what contributes to the shared structure is retained, while lineage and authority are not taken as ground. Its claims are open to examination and revision.
+The work develops being and worth, love and beauty, conduct, and knowing. It considers philosophical traditions under component independence: what contributes to the shared structure is retained, while lineage and authority are not taken as ground. Its claims are open to examination and revision.
 
 The work stands as a whole and can be read in eight interrelated texts: Statement, Intro, Architectonics, Being & Value, Love & Beauty, Division & Dissolution, Immanence & Transcendence, and Outro. Its separate formal Architectonic carries the same joints in typed signatures, axioms, definitions, theorems, and dependencies.
 

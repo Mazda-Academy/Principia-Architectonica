@@ -89,7 +89,6 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 <a href="#architectonics"><rect x="290" y="92" width="420" height="56" rx="14" fill="none" stroke="currentColor" stroke-width="2"/><text x="500" y="129" text-anchor="middle" font-size="25" fill="currentColor">Ontology &#8660; Epistemology</text></a>
 <a href="#immanence&amp;transcendence/2-gnosology"><rect x="760" y="60" width="220" height="64" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="870" y="99" text-anchor="middle" font-size="20" fill="currentColor">Gnosology</text></a>
 <a href="#architectonics"><rect x="8" y="200" width="220" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="118" y="243" text-anchor="middle" font-size="20" fill="currentColor">Structuralism</text></a>
-<a href="#immanence&amp;transcendence/3-theology"><rect x="8" y="300" width="220" height="56" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="118" y="336" text-anchor="middle" font-size="22" fill="currentColor">Theology</text></a>
 <a href="#being&amp;value"><rect x="242" y="200" width="218" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="351" y="243" text-anchor="middle" font-size="20" fill="currentColor">Ontics</text></a>
 <a href="#being&amp;value"><rect x="474" y="200" width="220" height="70" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="584" y="243" text-anchor="middle" font-size="20" fill="currentColor">Axiology</text></a>
 <a href="#love&amp;beauty/2-agapology"><rect x="736" y="168" width="244" height="62" rx="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="858" y="205" text-anchor="middle" font-size="20" fill="currentColor">Agapology</text></a>
@@ -127,7 +126,6 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
 <line x1="135" y1="462" x2="135" y2="478" marker-end="url(#arr)"/>
 <line x1="390" y1="462" x2="390" y2="478" marker-end="url(#arr)"/>
 <line x1="642" y1="462" x2="642" y2="478" marker-end="url(#arr)"/>
-<line x1="118" y1="270" x2="118" y2="300" marker-end="url(#arr)"/>
 <line x1="710" y1="100" x2="760" y2="100" marker-end="url(#arr)"/>
 <line x1="760" y1="76" x2="660" y2="54" marker-end="url(#arr)"/>
 <line x1="800" y1="414" x2="812" y2="414" marker-end="url(#arr)"/>
@@ -532,7 +530,7 @@ Sorts: Pos position; Int interior; Ext exterior; World enacted world; S standpoi
       kernelLoadPromise = (async function () {
         var coreHtml = await loadKernelPart("documents/architectonic/architectonics.html");
         var appsHtml = "";
-        var parts = ["ontics", "phenomenology", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology", "theology"];
+        var parts = ["ontics", "phenomenology", "axiology", "biology", "psychology", "physics", "agapology", "erotology", "aesthetics", "ethics", "praxeology", "deontology", "strategics", "gnosology"];
         for (var i = 0; i < parts.length; i++) {
           appsHtml += await loadKernelPart("documents/architectonic/" + parts[i] + ".html");
         }

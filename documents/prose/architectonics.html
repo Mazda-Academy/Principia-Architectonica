@@ -19,13 +19,19 @@
 <p>Topos is not a third form alongside them but the pure form of their synthesis---the structural field itself, the coherent rationality that makes their collision intelligible, the meta-consistency that ensures their mutual articulation does not degenerate into incoherence. Topos is the unity of the rational field, the structural condition that Mathesis and Logos are always already harmonized. Mathesis and logos never operate separately in thought; they operate together, and their joint operation is topos itself — position and succession held as one field.</p>
 <h3 id="mathematical-formalization-of-noematics">1.2. Mathematical Formalization of Architectonics</h3>
 <p>The mathematical formalization of architectonics is conducted within topos theory, equipped with smooth structure. The rational field is formalized as a rational topos, R--a category whose objects are rational positions (propositions, concepts, formal structures) and whose morphisms are rational relations (inferences, implications, derivations). Every equation that follows is derived from the internal structure of this topos; every theorem is proven within its internal logic. The consistency of the resulting system is established in the usual way for such constructions: by exhibiting a model and verifying, axiom by axiom, that it satisfies each one.</p>
-<h3 id="1-the-rational-topos">1.3. The Rational Topos</h3>
+<p>The elementary calculus beneath these acts is Spencer-Brown's calculus of indications in its primary form. A mark ⌐ encloses a region of indicational space; the enclosed side is the marked state, the unenclosed remainder the unmarked state. Juxtaposition reads containment in one space, and ⌐p encloses p: a cross indicating crossing into the marked side. Two initials govern every calculation:</p>
+<div class="formal"><p>Axiom (Position). ⌐⌐p = p : crossing twice returns the value crossed.</p></div>
+<div class="formal"><p>Axiom (Calling). ⌐p ⌐p = ⌐p : the same indication twice in one space is one indication.</p></div>
+<p>An expression is an arrangement of marks and crosses considered in one form. Evaluation applies the initials until neither applies; every expression that does not contain itself evaluates finitely to the marked state ⌐ or the unmarked state, and expressions evaluating to one value are equivalent. The boundary functor of §1.6 carries the same laws at field scale: crossing a cut twice returns the indicated side (Axiom 5), and a cut reads the same from either side (Theorem 9). A reentrant expression f = ⌐f stands outside this finitude — each evaluation crosses the value it assumes — and its temporal unfolding is the waveform §3.2 grounds in the continuous oscillation of Logos.</p>
+<p>Two further notions from the biology of autonomy ground the formalism's elementary acts. A distinction is a cut that separates a marked side from an unmarked side; indication is the pointing at the marked side so that it can be operated upon. Every formal object in this architecture is such a marked distinction — a configuration classified, a boundary crossed, a position indicated. Reentry occurs when the distinction, carried back into itself, indicates the distinction of its own indication: the form re-entering the form it drew. Iterated without rest, reentry does not converge upon a final content; it generates eigenbehavior — stable values produced by the repeated application of an operation to itself, as oscillation stabilizes into containment (§3.5). Logos as oscillation (§3.2), deconstructive and enhanced recursion (§§3.10–3.11), and incompleteness (§3.3) are therefore not analogies to this calculus of indications but regional recurrences of its form: a form indicating itself, recursively.</p>
+<p>Distinctions are drawn at finite loci within this field, and drawn distinctions stand by the operations they enable. Mathesis names the invariant form of the field itself: every object is its relational position, and every drawing, by whichever locus, obeys that invariance. Absoluteness belongs to the invariance across drawings; finitude belongs to the locus drawing. The formalism operates at the level of drawn distinctions, whose validity is checked in operation, within the whole whose form no drawing steps outside.</p>
+<h3 id="1-3-the-rational-topos">1.3. The Rational Topos</h3>
 <p>Let C_R be a small category with finite limits. Let J_R be a Grothendieck topology on C_R. The rational topos is defined as:</p>
 <p>R = Sh(C_R, J_R)</p>
 <div class="formal"><p>Axiom 1 (Rational Topos Axiom). R is a Grothendieck topos.</p></div>
 <div class="formal"><p>Theorem 1. R satisfies the Giraud axioms: finite limits, Cartesian closure, subobject classifier Omega_R.</p></div>
 <div class="formal"><p>Proof: By the Giraud axioms for Grothendieck topoi. Finite limits are pointwise; Cartesian closure follows from sheafification of internal Hom; Omega_R(A) is the sheaf of J_R-covering sieves.</p></div>
-<h3 id="2-smooth-structure-on-r">1.4. Smooth Structure on R</h3>
+<h3 id="1-4-smooth-structure-on-r">1.4. Smooth Structure on R</h3>
 <p>Let Man_R be the category of smooth rational manifolds. Let SD_R be the category of synthetic differential rational spaces. Define a functor F_R: Man_R -&gt; R embedding smooth rational manifolds into R. The smooth structure on R is the essential image of F_R, with infinitesimals inherited from SD_R.</p>
 <div class="formal"><p>Axiom 2 (Smooth Rational Topos Axiom). R with the above structure is a smooth topos.</p></div>
 <div class="formal"><p>Theorem 2. R is a smooth topos.</p></div>
@@ -33,7 +39,7 @@
 <div class="formal"><p>Definition 1. The internal rational real line R_R in R is the sheaf A -&gt; C^infinity_R(A, R).</p></div>
 <div class="formal"><p>Theorem 3. The internal derivative d_R: R_R -&gt; Omega^1_R exists.</p></div>
 <div class="formal"><p>Proof: Defined as the limit of difference quotient using infinitesimals.</p></div>
-<h3 id="3-the-rational-field">1.5. The Rational Field</h3>
+<h3 id="1-5-the-rational-field">1.5. The Rational Field</h3>
 <div class="formal"><p>Definition 2. A rational field is a global element Phi_R: 1 -&gt; R_R. The local rational density is ||Phi_R(x)||^2.</p></div>
 <div class="formal"><p>Definition 3 (Rational Edge Set). E_R subset V_R times V_R is defined by:</p></div>
 <p class="formula">E_R = { (u,v) | u,v in V_R, integral over gamma_{u-&gt;v} of ||Phi_R(x)||^2 dx &gt; theta_R }</p>
@@ -44,7 +50,7 @@
 <div class="formal"><p>Definition 4. The rational field is closed iff E_R = E_R^*, where E_R^* is the transitive closure. The closure is the maximal fixed point of Psi_R(P) = P union (P o P).</p></div>
 <div class="formal"><p>Theorem 5. There exists a unique fixed point Delta_R = (Phi_R, G_R) such that Phi_R satisfies the rational field equation and G_R is the maximal graph embeddable in R under the threshold condition.</p></div>
 <div class="formal"><p>Proof: The field equation has a unique solution by internal existence/uniqueness for nonlinear PDEs. The maximal graph is the limit of Delta_{R(n+1)} = Psi_R(Delta_{Rn}), converging by the Banach fixed-point theorem; convergence is Axiom 12, realized by this iteration; Axiom 5 short-circuits length-2 paths: whatever is reached in two steps is already reached in one, so closure preserves the threshold theta_R, and the Banach limit is maximal among embeddable graphs.</p></div>
-<h3 id="4-the-three-noematic-invariants">1.6. The Three Architectonic Invariants</h3>
+<h3 id="1-6-the-three-noematic-invariants">1.6. The Three Architectonic Invariants</h3>
 <div class="formal"><p>Definition 5 (Mathesis). Mathesis is Delta_R = (Phi_R, G_R). It is the static rational field.</p></div>
 <div class="formal"><p>Theorem 6. Mathesis corresponds to Omega_R, the subobject classifier of R. Every rational configuration is a subobject classified by Mathesis.</p></div>
 <div class="formal"><p>Proof: By the Giraud axioms, Omega_R classifies all subobjects; Mathesis is the tuple (Phi_R, G_R); configurations embed in G_R by Theorem 5, hence are subobjects of Delta_R = Mathesis, there classified.</p></div>
@@ -60,7 +66,7 @@
 <div class="formal"><p>Definition 10. A rational interface is a natural transformation t_{RS}: kappa_R(S) -&gt; kappa_R(R \ S) with transport t_{Ruv} = integral_u^v nabla_R Phi_R · dx.</p></div>
 <div class="formal"><p>Theorem 9. For any cut (S, R \ S), ||kappa_R(S)|| = ||kappa_R(R \ S)|| when finite.</p></div>
 <div class="formal"><p>Proof: By symmetry from Boundary Axiom: ||kappa_R(S)|| := orientation-free flux through one interface traversed both ways.</p></div>
-<h3 id="5-noematic-categories-and-dynamics">1.7. Architectonic Categories and Dynamics</h3>
+<h3 id="1-7-noematic-categories-and-dynamics">1.7. Architectonic Categories and Dynamics</h3>
 <div class="formal"><p>Definition 11 (Node). A node v in V_R is the equivalence class of incident morphisms.</p></div>
 <div class="formal"><p>Theorem 10. v = w iff they have identical morphism profiles.</p></div>
 <div class="formal"><p>Proof: By Definition 11, the node is its incident class; identical classes, identical nodes; Yoneda lemma.</p></div>
@@ -84,7 +90,7 @@
 <div class="formal"><p>Proof: Variation of the Axiom 8 action in g_R gives Ric(g_R) - (1/2) R_R g_R from R_R and nabla_R dV_R from V_R.</p></div>
 <div class="formal"><p>Theorem 15. Geometry is shaped by valence gradients and vice versa.</p></div>
 <div class="formal"><p>Proof: Mutual dependence via the equations: g_R fixes nabla_R and dvol_R through which V_R propagates, and V_R sources curvature through Axiom 8.</p></div>
-<h3 id="6-transformational-dynamics-of-noematics">1.8. Transformational Dynamics of Architectonics</h3>
+<h3 id="1-8-transformational-dynamics-of-noematics">1.8. Transformational Dynamics of Architectonics</h3>
 <div class="formal"><p>Definition 19 (Emanation). E_R(Delta_R) = { S subset Delta_R | S maximal proper subobject with kappa_R(S) != empty }.</p></div>
 <div class="formal"><p>Axiom 9. Delta_R = union_S S union union_{S != T} kappa_R(S) intersect kappa_R(T).</p></div>
 <div class="formal"><p>Definition 20 (Oscillator). (nu_R, pi_R, nu_R) with dynamic d/dt rho_R(v,t) = alpha_R (rho_{R0} - rho_R(v,t)) sin(omega_R t).</p></div>
@@ -125,7 +131,7 @@
 <div class="formal"><p>Definition 29 (Telos). Delta_R^* such that Delta_R^* is isomorphic to Delta_R and Aut(Delta_R^*) = {identity}.</p></div>
 <div class="formal"><p>Theorem 26. Mathesis is already the telos.</p></div>
 <div class="formal"><p>Proof: By the rational topos axiom.</p></div>
-<h3 id="7-consistency-of-noematics">1.9. Consistency of Architectonics</h3>
+<h3 id="1-9-consistency-of-noematics">1.9. Consistency of Architectonics</h3>
 <div class="formal"><p>Theorem 27. The axioms of Architectonics are mutually consistent.</p></div>
 <div class="formal"><p>Proof: Construct a model: take C_R to be a small site (e.g., the category of finite rational structures with the canonical topology; edges transitive, validating Axiom 5). Let R = Sh(C_R, J_R). Verify each axiom:</p></div>
 <p>· Axiom 1: holds by Giraud.</p>
@@ -176,6 +182,7 @@
 <p>The fundamental dynamic of the rational network is oscillation: an alternation between consolidation, in which relational density increases and mathematical stasis is contemplated, and dispersion, in which density decreases as logical alternatives are explored. Every node oscillates in this way between attracting connections and shedding them. This periodicity is intrinsic to the structure itself — the temporal variation of rational density has no external cause but is simply the internal dynamic of pure relationality.</p>
 <p>The oscillation of Logos is, in this sense, the pulse of rationality itself: the rhythm of mathematical discovery, alternating between periods of working out the consequences of existing structures and periods of searching out new structures and new connections.</p>
 <p>Motion does not wait upon reaction, nor snap from configuration to configuration; time is not a succession of discrete pictures that greater resolution could render continuous. The timestamp is a measurement imposed upon movement, arbitrary against the continuum it samples; the wave, not the checkpoint, is what moves.</p>
+<p>In the calculus of indications, the reentrant form unfolded in time alternates marked and unmarked, the upswing indicating the appearance of a marked state. Here those steps are the finite locus’s sampling of the wave just named: each step reads the oscillation’s phase at the boundary as marked or unmarked, and the vibration itself yields the form whose phase is read. Where the iteration stabilizes, the sampled pattern repeats as eigenbehavior — containment (§3.5) under its indicational description.</p>
 <h3 id="rational-incompleteness-no-finite-node-accesses-the-whole">3.3. Incompleteness — No Finite Node Accesses the Whole</h3>
 <p>No finite node can access the totality of Mathesis without dissolving its own boundaries; the reasoner or community always faces formal possibilities beyond its current derivations.</p>
 <p>This is the structural source of incompleteness. Every finite formal system is incomplete precisely because it is bounded — because it has a boundary separating it from the rest of the formal field. Gödel states the shape: no consistent scheme sufficient to arithmetic, statable by rule, decides every truth it raises or proves its own consistency from within. To access the whole would be to dissolve that boundary, and so to cease being a finite system at all.</p>
@@ -205,6 +212,7 @@
 <h3 id="enhanced-recursion-of-rational-life">3.11. Enhanced Recursion</h3>
 <p>When the rational structure returns to its Mathesis-ground, it carries with it the trace of everything it unfolded along the way. Mathesis, having reabsorbed this, now includes the relational complexity of all that has been actualized. This is the self-enrichment of the rational horizon: the field becomes more fully itself through its own relational differentiation, an ever-growing network of self-relation rather than a static totality.</p>
 <p>Enhanced recursion is the mechanism of this growth. Each cycle of emanation, exploration, and deconstruction enriches the source further, making it more complex and more coherent than before. The field, on this view, is never quite the same twice; it is perpetually becoming more fully itself.</p>
+<p>Named in the calculus of indications, this is reentry become eigenbehavior at the scale of the whole: Mathesis indicating the distinction by which Mathesis was indicated, iterated until the iteration itself is the stable form. The whole’s own form, re-entered upon itself, is the enrichment — the enriched whole is more complex without ceasing to be the same whole.</p>
 <h3 id="the-cyclic-invariance-of-all-rational-structure">3.12. The Cyclic Invariance of All Structure</h3>
 <p>The rational field moves through a perpetual cycle — not in time, but as its own structural, logical rhythm:</p>
 <p>1. Emanation — From Mathesis, polarity and logos emerge as the necessary differentiation of pure self-relation. The undifferentiated whole generates the conditions of its own articulation.</p>

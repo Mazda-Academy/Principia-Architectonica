@@ -39,6 +39,8 @@ Axiom 9 (Emanation cover). Δ_R = ⋃S ∪ ⋃_{S≠T} κ_R(S) ∩ κ_R(T).
 Axiom 10 (Stabilization). finite-period oscillator ⇒ contained structure.
 Axiom 11 (Collapse). X^S ⇒ X_? : fundamental transformation.
 Axiom 12 (Enrichment). ν_R ← ν_R^enh; converges to Δ_R.
+Axiom 13 (Position). ⌐⌐p = p : crossing twice returns the value crossed.
+Axiom 14 (Calling). ⌐p ⌐p = ⌐p : same indication twice in one space is one indication.
 
 Definition 1 (Line). R_R := sheaf(A ↦ C^∞_R(A, ℝ)).
 Definition 2 (Field). Φ_R : 1 → R_R; density ‖Φ_R(x)‖².
@@ -69,6 +71,11 @@ Definition 26 (Core). X_{R?} = ∩_{σ∈S} conv{c_{Ri_{σ(1)}}…c_{Ri_{σ(k)}}
 Definition 27 (Deconstruction). neg_R X = κ_R^{−1}(κ_R(X)) ⊕ M_R; M_R = ∫_{X_{R?}} ∇_R V_R ⊗ ∇_R V_R dq.
 Definition 28 (Enhanced Seed).
 Definition 29 (Telos). Δ_R^* ≅ Δ_R ∧ Aut(Δ_R^*) = {id}.
+Definition 30 (Distinction). cut separating marked from unmarked side : every formal object as marked distinction.
+Definition 31 (Indication). pointing at the marked side : that which can be operated upon.
+Definition 32 (Reentry). distinction ↺ its own indication : form re-entering the form it drew; iterated, eigenbehavior.
+Definition 33 (Mark). ⌐ encloses a region : enclosed side marked, remainder unmarked.
+Definition 34 (Cross). ⌐p : p enclosed — crossing into the marked side indicated.
 
 Theorem 1 (Giraud). Γ ⊢ R ⊨ finite limits · Cartesian closure · Ω_R classifier : pointwise limits, sheafified Hom, sieves.
 Theorem 2 (Smooth). Γ ⊢ SD_R smooth ∧ F_R preserves : R smooth.
@@ -97,6 +104,8 @@ Theorem 24 (Convergence). Γ ⊢ sequence → Δ_R : Gaussian trace contraction,
 Theorem 25 (Cycle). Γ ⊢ ν_R → ω_R → π_R → κ_R → X^n → X^S → X_{R?} → ν_R^enh : monad; adjunction composition.
 Theorem 26 (Telos). Γ ⊢ Mathesis already the telos : rational topos axiom.
 Theorem 27 (Consistency). Γ ⊢ site with transitive edges (Axiom 5) + model(C_R, J_R) ⊨ Axioms 1–12.
+Theorem 28 (Eigenbehavior). Γ ⊢ reentry iterated : stable form without final content; absoluteness as invariance across drawings.
+Theorem 29 (Evaluation). Γ ⊢ expression without self-containment : finite evaluation to marked or unmarked by Axioms 13–14.
 ```
 
 ### EPISTEMOLOGY
@@ -237,6 +246,8 @@ M(O) := regulation sustained → whole persists; regulation abolished → whole 
 Definition (Morphospace). space of possible organic forms; the actual never the whole of the possible.
 Definition (Development). irreversible succession seed → maturity → dissolution; enacted, not unfolded.
 Definition (Organism). morphospace position held through developmental traversal; boundary held against dissolution and open to influx.
+Definition (Organization). invariant relations among production processes : preserved while structure changes, or the unity ceases.
+Definition (Structure). concrete realization at a moment : components taken up, transformed, discarded under preserved organization.
 Definition (Mechanism). denies Organism : whole as chemistry, maintenance as appearance. Defeat : exhibit maintenance doing work no part does alone.
 Definition (Fixity). denies Evolution : types immutable, morphospace frozen. Defeat : exhibit lineage drift across generations.
 Definition (Chance). denies Function : form as accident, no work anywhere. Defeat : exhibit the part whose removal collapses the whole.
@@ -245,6 +256,7 @@ Theorem 1 (Boundary). Γ ⊢ boundary held both ways : pure closure starves, pur
 Theorem 2 (Inheritance). Γ ⊢ surroundings constructed persist : development undergone in a world partly made.
 Theorem 3 (Bias). Γ ⊢ ontogeny filters variation : development biases the direction of drift.
 Theorem 4 (Limit). Γ ⊢ inquiry ends where maintenance ends : corpse and crystal belong to chemistry.
+Theorem 5 (Organization). Γ ⊢ organization preserved ∧ structure transformed : closure of production, openness of material influx.
 
 Prediction 1 (Maintenance). Γ ⊢ regulation abolished → whole ceases with parts persisting.
 Test: By Axiom 1 and Theorem 1. Persistence of the whole without regulation counts against.
@@ -271,12 +283,14 @@ Definition (Interpretation). taking of arrivals in terms of standings : stimulus
 Definition (Perception). arrival of stimulus into position.
 Definition (Memory). positions retained across succession.
 Definition (Thought). traversal among retained positions toward interpretation.
+Definition (Trigger). arrival triggers transformation : transformation specified by network organization and coupling history.
 Definition (Projection). denies Perception : mind reads only itself. Defeat : exhibit reading forced by arrival against prior standings.
 Definition (Flux). denies Memory : each moment anew. Defeat : exhibit recognition only retained positions make possible.
 Definition (Behaviorism). denies Thought : input-output without traversal. Defeat : exhibit the taker changed where no output change accounts for it.
 
 Theorem 1 (Correction). Γ ⊢ standings predict, stimulus corrects : the model updates only where prediction fails.
 Theorem 2 (Limit). Γ ⊢ inquiry ends at the taken : firings enter only as taken.
+Theorem 3 (Trigger). Γ ⊢ arrival triggers : significance determined within closed network coupling history.
 
 Prediction 1 (Standing). Γ ⊢ matched stimulus + shifted standings → shifted takings.
 Test: By Axiom 1. Takings tracking influx alone count against.
@@ -472,11 +486,14 @@ Definition (Dilemma). ends colliding with no routine procedure; the generative s
 Definition (Character). sediment of decisions in revisable steadiness.
 Definition (Correction). deliberation turned back upon itself; capacity enriched by failure.
 Definition (First-person). meaning and thought accessible only from within : faculties the exterior of understanding, not its interior act.
+Definition (Autonomy). unity whose processes produce and maintain its components and boundary : operationally closed in process, materially open to influx.
+Definition (Structural determinism). trigger ≠ instruction : circumstance occasions change; the agent's organization determines the change undergone.
 
 Theorem 1 (Retrospective necessity). Γ ⊢ past fixity : future fixity does not follow.
 Theorem 2 (Authorship). Γ ⊢ timing of awareness : authorship not transferred.
 Theorem 3 (Interior inaccessibility). Γ ⊢ physicalist method : cannot deny agency.
 Theorem 4 (Judgment incompleteness). Γ ⊢ every refined procedure : meets cases requiring judgment, not routine.
+Theorem 5 (Authorship ground). Γ ⊢ trigger without instruction : authorship remains with deliberating organization.
 
 Social : upward reasoning over interaction orders.
 Political : institutions and justification examined under the deontological criterion.
@@ -546,11 +563,28 @@ Definition (Signal). cheap : costless, pooled by sincere and feigning alike; cos
 Definition (Commitment). binding of future conduct altering present calculation.
 Definition (Equilibrium). pooling : signals teach nothing; separating : signals reveal type.
 Definition (Passage). natural ⇄ moral conditions moved between through strategic interaction.
+Definition (Assurance). expectation that others comply : produced by enforcement, limited trust, federation, or monitored rules.
+Definition (Focal point). salient option coordinating expectation without communication.
+Definition (Position). structured place distributing options before any move.
+Definition (Commons). rivalrous, exclusion-costly resource : whole benefit of extra withdrawal; depletion shared.
+Definition (Graduated sanction). proportioned, escalating response with road back : usable because believed.
+Definition (Power). acting in concert : exists only in plurality assembled.
+Definition (Violence). instrumental compulsion : destroys power, creates none.
+Definition (Discipline). observation, normalizing judgment, examination constituting the observed.
+Definition (Recognition). standing conferred by another whose own standing conditions its value.
+Definition (Enemy). publicly constituted other whose existence negates the grouping's manner of life.
+Definition (Exception). suspension of norm ungoverned by norm : decision at Strategics' limit.
 
 Theorem 1 (Repetition). Γ ⊢ future weight + observability : cooperation stable among defectors.
 Theorem 2 (Separation). Γ ⊢ feignable acknowledgment : only cost separates feigned from sincere.
 Theorem 3 (Echo). Γ ⊢ retaliation without return : alternating defection without end.
 Theorem 4 (Bracket). Γ ⊢ no end justified here : verdict belongs to worth and obligation.
+Theorem 5 (Anticipation). Γ ⊢ no arbiter + equality of ability : diffidence makes first action rational.
+Theorem 6 (Assurance plurality). Γ ⊢ covenant, limited trust, federation, monitored rules : assurance producible without legitimacy verdict here.
+Theorem 7 (Conditional tragedy). Γ ⊢ commons without boundaries or monitoring : overuse stable; with design from within : self-governance stable.
+Theorem 8 (Aggregation limit). Γ ⊢ no neutral aggregation : ends granted, contested, or imposed — never derived by procedure here.
+Theorem 9 (Power ≠ violence). Γ ⊢ compliance by fear : power absent though obedience present.
+Theorem 10 (Limit). Γ ⊢ permanent exception : counsel collapses into decision and force.
 ```
 
 ### GNOSOLOGY

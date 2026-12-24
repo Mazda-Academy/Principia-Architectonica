@@ -17,14 +17,26 @@ Definition (Dilemma). ends colliding with no routine procedure; the generative s
 Definition (Character). sediment of decisions in revisable steadiness.
 Definition (Correction). deliberation turned back upon itself; capacity enriched by failure.
 Definition (First-person). meaning and thought accessible only from within : faculties the exterior of understanding, not its interior act.
+Definition (Autonomy). unity whose processes produce and maintain its components and boundary : operationally closed in process, materially open to influx.
+Definition (Structural determinism). trigger ≠ instruction : circumstance occasions change; the agent's organization determines the change undergone.
 
 Theorem 1 (Retrospective necessity). Γ ⊢ past fixity : future fixity does not follow.
 Theorem 2 (Authorship). Γ ⊢ timing of awareness : authorship not transferred.
 Theorem 3 (Interior inaccessibility). Γ ⊢ physicalist method : cannot deny agency.
 Theorem 4 (Judgment incompleteness). Γ ⊢ every refined procedure : meets cases requiring judgment, not routine.
+Theorem 5 (Authorship ground). Γ ⊢ trigger without instruction : authorship remains with deliberating organization.
 
 Social : upward reasoning over interaction orders.
 Political : institutions and justification examined under the deontological criterion.
 Economic : production and exchange within institutions and outside them.
 Sociology ⊥ → Social praxeology.   Political science ⊥ → Political praxeology.   Economics ⊥ → Economic praxeology.
+
+Prediction 1 (Veto). Γ ⊢ prepared impulse + refusal in the interval → no deed; + non-refusal → deed.
+Test: By Axiom 3. Deeds through refusal, or impulses deed-bound regardless, count against.
+Prediction 2 (Correction). Γ ⊢ failure examined → enriched subsequent capacity under matched means.
+Test: By Definition (Correction). No capacity difference counts against.
+Prediction 3 (Remainder). Γ ⊢ every refined procedure → cases unsettleable by routine.
+Test: By Theorem 4. A procedure settling all cases without remainder counts against.
+Prediction 4 (Avowal). Γ ⊢ reported timing shifted → avowal stands where non-refusal held.
+Test: By Theorem 2. Avowal tracking reported timing rather than non-refusal counts against.
 ```

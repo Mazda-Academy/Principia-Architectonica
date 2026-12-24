@@ -32,6 +32,15 @@ Topos is not a third form alongside them but the pure form of their synthesis---
 
 The mathematical formalization of architectonics is conducted within topos theory, equipped with smooth structure. The rational field is formalized as a rational topos, R--a category whose objects are rational positions (propositions, concepts, formal structures) and whose morphisms are rational relations (inferences, implications, derivations). Every equation that follows is derived from the internal structure of this topos; every theorem is proven within its internal logic. The consistency of the resulting system is established in the usual way for such constructions: by exhibiting a model and verifying, axiom by axiom, that it satisfies each one.
 
+The elementary calculus beneath these acts is Spencer-Brown’s calculus of indications in its primary form. A mark ⌐ encloses a region of indicational space; the enclosed side is the marked state, the unenclosed remainder the unmarked state. Juxtaposition reads containment in one space, and ⌐p encloses p: a cross indicating crossing into the marked side. Two initials govern every calculation:
+Axiom (Position). ⌐⌐p = p : crossing twice returns the value crossed.
+Axiom (Calling). ⌐p ⌐p = ⌐p : the same indication twice in one space is one indication.
+An expression is an arrangement of marks and crosses considered in one form. Evaluation applies the initials until neither applies; every expression that does not contain itself evaluates finitely to the marked state ⌐ or the unmarked state, and expressions evaluating to one value are equivalent. The boundary functor of §1.6 carries the same laws at field scale: crossing a cut twice returns the indicated side (Axiom 5), and a cut reads the same from either side (Theorem 9). A reentrant expression f = ⌐f stands outside this finitude — each evaluation crosses the value it assumes — and its temporal unfolding is the waveform §3.2 grounds in the continuous oscillation of Logos.
+
+Two further notions from the biology of autonomy ground the formalism’s elementary acts. A distinction is a cut that separates a marked side from an unmarked side; indication is the pointing at the marked side so that it can be operated upon. Every formal object in this architecture is such a marked distinction — a configuration classified, a boundary crossed, a position indicated. Reentry occurs when the distinction, carried back into itself, indicates the distinction of its own indication: the form re-entering the form it drew. Iterated without rest, reentry does not converge upon a final content; it generates eigenbehavior — stable values produced by the repeated application of an operation to itself, as oscillation stabilizes into containment (§3.5). Logos as oscillation (§3.2), deconstructive and enhanced recursion (§§3.10–3.11), and incompleteness (§3.3) are therefore not analogies to this calculus of indications but regional recurrences of its form: a form indicating itself, recursively.
+
+Distinctions are drawn at finite loci within this field, and drawn distinctions stand by the operations they enable. Mathesis names the invariant form of the field itself: every object is its relational position, and every drawing, by whichever locus, obeys that invariance. Absoluteness belongs to the invariance across drawings; finitude belongs to the locus drawing. The formalism operates at the level of drawn distinctions, whose validity is checked in operation, within the whole whose form no drawing steps outside.
+
 ### 1.3. The Rational Topos
 
 Let C_R be a small category with finite limits. Let J_R be a Grothendieck topology on C_R. The rational topos is defined as:
@@ -346,6 +355,8 @@ The oscillation of Logos is, in this sense, the pulse of rationality itself: the
 
 Motion does not wait upon reaction, nor snap from configuration to configuration; time is not a succession of discrete pictures that greater resolution could render continuous. The timestamp is a measurement imposed upon movement, arbitrary against the continuum it samples; the wave, not the checkpoint, is what moves.
 
+In the calculus of indications, the reentrant form unfolded in time alternates marked and unmarked, the upswing indicating the appearance of a marked state. Here those steps are the finite locus’s sampling of the wave just named: each step reads the oscillation’s phase at the boundary as marked or unmarked, and the vibration itself yields the form whose phase is read. Where the iteration stabilizes, the sampled pattern repeats as eigenbehavior — containment (§3.5) under its indicational description.
+
 ### 3.3. Incompleteness — No Finite Node Accesses the Whole
 
 No finite node can access the totality of Mathesis without dissolving its own boundaries; the reasoner or community always faces formal possibilities beyond its current derivations.
@@ -403,6 +414,8 @@ Deconstruction, in this sense, is the return to the source — the recognition t
 When the rational structure returns to its Mathesis-ground, it carries with it the trace of everything it unfolded along the way. Mathesis, having reabsorbed this, now includes the relational complexity of all that has been actualized. This is the self-enrichment of the rational horizon: the field becomes more fully itself through its own relational differentiation, an ever-growing network of self-relation rather than a static totality.
 
 Enhanced recursion is the mechanism of this growth. Each cycle of emanation, exploration, and deconstruction enriches the source further, making it more complex and more coherent than before. The field, on this view, is never quite the same twice; it is perpetually becoming more fully itself.
+
+Named in the calculus of indications, this is reentry become eigenbehavior at the scale of the whole: Mathesis indicating the distinction by which Mathesis was indicated, iterated until the iteration itself is the stable form. The whole’s own form, re-entered upon itself, is the enrichment — the enriched whole is more complex without ceasing to be the same whole.
 
 ### 3.12. The Cyclic Invariance of All Structure
 
